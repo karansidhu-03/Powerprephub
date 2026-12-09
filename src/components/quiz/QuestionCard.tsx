@@ -1,4 +1,9 @@
-import { CircleCheck as CheckCircle2, Circle as XCircle, Lightbulb, Flag } from "lucide-react";
+import {
+  CircleCheck as CheckCircle2,
+  Circle as XCircle,
+  Lightbulb,
+  Flag,
+} from "lucide-react";
 import type { Question } from "@/data/exams";
 import { cn } from "@/lib/utils";
 
@@ -35,7 +40,7 @@ export function QuestionCard({
           <p className="text-xs font-semibold uppercase tracking-[0.18em] text-accent">
             {question.topic ?? `Question ${index + 1}`}
           </p>
-          <h1 className="mt-2 text-xl leading-snug font-semibold text-card-foreground sm:text-2xl">
+          <h1 className="mt-2 whitespace-pre-line text-xl leading-snug font-semibold text-card-foreground sm:text-2xl">
             {question.question}
           </h1>
         </div>
@@ -96,7 +101,7 @@ export function QuestionCard({
               >
                 {LETTERS[i]}
               </span>
-              <span className="min-w-0 flex-1 text-sm leading-relaxed sm:text-base">
+              <span className="min-w-0 flex-1 whitespace-pre-line text-sm leading-relaxed sm:text-base">
                 {option}
               </span>
               {reveal && isCorrect && (
@@ -119,14 +124,14 @@ export function QuestionCard({
               : "border-l-destructive bg-danger-soft",
           )}
         >
-          <p className="flex items-center gap-2 text-sm font-semibold text-foreground">
+          <p className="flex items-start gap-2 whitespace-pre-line text-sm font-semibold text-foreground">
             <Lightbulb className="size-4 shrink-0 text-accent" />
             {selected === question.correctAnswer ? "Correct" : "Incorrect"} —
             the answer is {LETTERS[question.correctAnswer]}.{" "}
             {question.options[question.correctAnswer]}
           </p>
           {question.explanation && (
-            <p className="mt-2 text-sm leading-relaxed text-muted-foreground">
+            <p className="mt-2 whitespace-pre-line text-sm leading-relaxed text-muted-foreground">
               {question.explanation}
             </p>
           )}

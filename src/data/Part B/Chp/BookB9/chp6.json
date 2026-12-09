@@ -1,0 +1,282 @@
+[
+  {
+    "number": 1,
+    "heading": "Refrigeration Plant Safety",
+    "question": "Pressure vessels used in a refrigeration system may be designed to code:",
+    "options": {
+      "A": "ASME I",
+      "B": "ASME X",
+      "C": "CSA B31",
+      "D": "ASME VIII",
+      "E": "ASME IV"
+    },
+    "correctAnswer": "D",
+    "explanation": "Unfired refrigeration pressure vessels such as receivers and shells are typically constructed in accordance with ASME Boiler and Pressure Vessel Code Section VIII."
+  },
+  {
+    "number": 2,
+    "heading": "Refrigeration Plant Safety",
+    "question": "Ammonia refrigeration plants require an Environmental Emergency Response plan if the quantity of refrigerant is:",
+    "options": {
+      "A": "45 tonnes",
+      "B": "4.5 tonnes",
+      "C": "300 tonnes",
+      "D": "193 tonnes",
+      "E": "215 tonnes"
+    },
+    "correctAnswer": "B",
+    "explanation": "Under federal Environmental Emergency (E2) regulations, ammonia (anhydrous) has a threshold quantity of 4.5 tonnes requiring an environmental emergency plan."
+  },
+  {
+    "number": 3,
+    "heading": "Refrigeration Plant Safety",
+    "question": "CSA B52 requires safety limit controls to be set at no more than ____ % of the system high side design pressure.",
+    "options": {
+      "A": "101",
+      "B": "90",
+      "C": "100",
+      "D": "75",
+      "E": "106"
+    },
+    "correctAnswer": "B",
+    "explanation": "CSA B52 requires high-side safety limit cutouts/controls to be set at no more than 90% of the high-side design pressure (while relief valves are set at or below 100%)."
+  },
+  {
+    "number": 4,
+    "heading": "Refrigeration Plant Safety",
+    "question": "The location of a leak can be determined using all of these except:",
+    "options": {
+      "A": "Electronic sniffers",
+      "B": "Organic sniffer or your nose",
+      "C": "Moist red litmus paper",
+      "D": "Phenolphthalein paper",
+      "E": "Sulfur candles"
+    },
+    "correctAnswer": "B",
+    "explanation": "Sulfur candles (which form white smoke near ammonia), moist red litmus/phenolphthalein paper (which turn blue/pink with alkaline ammonia), and electronic sniffers detect ammonia leaks—not an 'organic sniffer' or relying on your nose in hazardous concentrations."
+  },
+  {
+    "number": 5,
+    "heading": "Refrigeration Plant Safety",
+    "question": "The degree of hazard related to the operation of a refrigeration plant does not include:",
+    "options": {
+      "A": "System pressure",
+      "B": "The lowest temperature",
+      "C": "Occupancy class",
+      "D": "The amount of refrigerant",
+      "E": "Toxicity or flammability"
+    },
+    "correctAnswer": "B",
+    "explanation": "Refrigeration hazard classification depends on refrigerant toxicity/flammability, refrigerant charge quantity, occupancy classification, and system pressures—not lowest operating temperature."
+  },
+  {
+    "number": 6,
+    "heading": "Refrigeration Plant Safety",
+    "question": "The emergency discharge piping shall be installed with the main discharge valve outside the building and:",
+    "options": {
+      "A": "The valve must be locked open",
+      "B": "A block valve installed at the receiver",
+      "C": "The valve must be locked closed",
+      "D": "No other valve in the piping",
+      "E": "A safety valve after the main valve"
+    },
+    "correctAnswer": "D",
+    "explanation": "Emergency refrigerant discharge lines must have no intervening/shutoff valves between the system and the exterior discharge point except the designated main emergency valve outside the building."
+  },
+  {
+    "number": 7,
+    "heading": "Refrigeration Plant Safety",
+    "question": "Building occupancy classes do not include:",
+    "options": {
+      "A": "Commercial and industrial",
+      "B": "Public assembly",
+      "C": "Institutional",
+      "D": "Outdoor storage areas",
+      "E": "Residential"
+    },
+    "correctAnswer": "D",
+    "explanation": "CSA B52 defines occupancy classifications such as institutional, public assembly, residential, commercial, and industrial—not outdoor storage areas."
+  },
+  {
+    "number": 8,
+    "heading": "Refrigeration Plant Safety",
+    "question": "Safety valves must be recertified or replaced every:",
+    "options": {
+      "A": "2 years",
+      "B": "10 years",
+      "C": "5 years",
+      "D": "5 months",
+      "E": "1 year"
+    },
+    "correctAnswer": "C",
+    "explanation": "Code/safety standards for refrigeration relief/safety valves require periodic recertification or replacement every 5 years."
+  },
+  {
+    "number": 9,
+    "heading": "Refrigeration Plant Safety",
+    "question": "Which of the following is not an advantage when piping is color coded:",
+    "options": {
+      "A": "Reduces operator error",
+      "B": "Reduces pipe sweating",
+      "C": "Indicates the contents of the pipes",
+      "D": "Lowers the chance of damaging pipe",
+      "E": "Helps ensure piping diagrams are up to date"
+    },
+    "correctAnswer": "B",
+    "explanation": "Color-coding piping aids identification, reduces misoperation, and keeps drawings current, but does not prevent thermal sweating/condensation on cold lines."
+  },
+  {
+    "number": 10,
+    "heading": "Refrigeration Plant Safety",
+    "question": "The doors of a Class T machinery room must be tight fitting, open outward, and:",
+    "options": {
+      "A": "Be over 2 meters high",
+      "B": "Be easily disabled",
+      "C": "Be self closing",
+      "D": "Be painted red",
+      "E": "Be more than 1.5 meters wide"
+    },
+    "correctAnswer": "C",
+    "explanation": "Doors to Class T machinery rooms (housing toxic/flammable refrigerants) must be tight-fitting, self-closing, and swing outward."
+  },
+  {
+    "number": 11,
+    "heading": "Refrigeration Plant Safety",
+    "question": "When leak testing, the best places to start looking are:",
+    "options": {
+      "A": "Valves",
+      "B": "Threaded connections",
+      "C": "Flanged connections",
+      "D": "Flared joints",
+      "E": "All of these are possible leak locations"
+    },
+    "correctAnswer": "E",
+    "explanation": "Leaks commonly develop at joints, seals, and moving stems, so valves, threaded fittings, flanges, and flare joints are all prime inspection points."
+  },
+  {
+    "number": 12,
+    "heading": "Refrigeration Plant Safety",
+    "question": "If ammonia is spilled on the skin, it should be flushed with clear water for at least:",
+    "options": {
+      "A": "2 hours",
+      "B": "1.5 hours",
+      "C": "15 minutes",
+      "D": "1 minute",
+      "E": "24 hours"
+    },
+    "correctAnswer": "C",
+    "explanation": "Immediate first aid for ammonia skin contact is flushing thoroughly with plenty of clean running water for at least 15 minutes."
+  },
+  {
+    "number": 13,
+    "heading": "Refrigeration Plant Safety",
+    "question": "Ammonia compressors tend to pump oil with:",
+    "options": {
+      "A": "The air",
+      "B": "The vapourized brine",
+      "C": "The liquid brine",
+      "D": "The ammonia gas",
+      "E": "The water"
+    },
+    "correctAnswer": "D",
+    "explanation": "Oil circulates with discharged ammonia vapor/gas from the compressor and must be separated and returned to maintain lubrication and heat transfer."
+  },
+  {
+    "number": 14,
+    "heading": "Refrigeration Plant Safety",
+    "question": "The maximum allowable surface temperature in a class T equipment room is:",
+    "options": {
+      "A": "Room temperature",
+      "B": "427°C",
+      "C": "Compressor discharge temperature",
+      "D": "45°C",
+      "E": "300°C"
+    },
+    "correctAnswer": "B",
+    "explanation": "Class T machinery rooms limit maximum exposed hot surface temperatures to 427°C to reduce ignition hazards."
+  },
+  {
+    "number": 15,
+    "heading": "Refrigeration Plant Safety",
+    "question": "The _______ code requires employers to provide employees with a Written emergency response plan.",
+    "options": {
+      "A": "ASME IV",
+      "B": "CSA B51",
+      "C": "ASME I",
+      "D": "CSA B52",
+      "E": "ASME VIII"
+    },
+    "correctAnswer": "D",
+    "explanation": "CSA B52 (Mechanical Refrigeration Code) sets safety requirements for refrigeration systems, including written emergency procedures/instructions."
+  },
+  {
+    "number": 16,
+    "heading": "Refrigeration Plant Safety",
+    "question": "The owner of a refrigeration plant must provide operating instructions in a conspicuous location when the system size is larger than:",
+    "options": {
+      "A": "32 TR",
+      "B": "25 TR",
+      "C": "125 W",
+      "D": "125 TR",
+      "E": "32 kW"
+    },
+    "correctAnswer": "A",
+    "explanation": "CSA B52 requires posted operating instructions in a conspicuous location for systems exceeding 32 TR (tons of refrigeration)."
+  },
+  {
+    "number": 17,
+    "heading": "Refrigeration Plant Safety",
+    "question": "Isolation stop valve should be used to isolate various parts of the refrigeration system for maintenance purposes. They are typically located in all of these except:",
+    "options": {
+      "A": "Between the compressor discharge and relief valve",
+      "B": "On the inlet of the liquid receiver",
+      "C": "On the suction line to the compressor",
+      "D": "On inlet and outlet of condensers",
+      "E": "On the outlet of the receiver"
+    },
+    "correctAnswer": "A",
+    "explanation": "Code prohibits stop/isolation valves between a pressure relief valve and the protected vessel/compressor discharge so relief protection can never be blocked."
+  },
+  {
+    "number": 18,
+    "heading": "Refrigeration Plant Safety",
+    "question": "An important piece of safety knowledge related to Ammonia is:",
+    "options": {
+      "A": "Ammonia does not damage the ozone layer",
+      "B": "Ammonia vapour is lighter than air",
+      "C": "Ammonia is commonly used in ice rinks",
+      "D": "Ammonia is a naturally occurring substance",
+      "E": "Liquid ammonia can be used as a refrigerant"
+    },
+    "correctAnswer": "B",
+    "explanation": "Anhydrous ammonia vapor is lighter than air (specific gravity around 0.59 relative to air), tending to rise toward ceilings and upper vents when released."
+  },
+  {
+    "number": 19,
+    "heading": "Refrigeration Plant Safety",
+    "question": "The refrigeration plant operator is responsible for all of these E2 responsibilities except:",
+    "options": {
+      "A": "Ultimate responsibility for compliance",
+      "B": "Carrying out the plan",
+      "C": "The responses to an emergency",
+      "D": "Documentation of tests and events",
+      "E": "Development of scenarios"
+    },
+    "correctAnswer": "A",
+    "explanation": "While operators execute emergency plans, respond to events, and log tests/incidents, ultimate legal/regulatory compliance rests with the owner/responsible party."
+  },
+  {
+    "number": 20,
+    "heading": "Refrigeration Plant Safety",
+    "question": "Indirect brine systems cooled by ammonia refrigeration is commonly used in:",
+    "options": {
+      "A": "Small commercial buildings",
+      "B": "High rise offices",
+      "C": "Private homes",
+      "D": "Curling rinks",
+      "E": "Residential buildings"
+    },
+    "correctAnswer": "D",
+    "explanation": "Indirect secondary brine or glycol loops cooled by ammonia refrigeration are widely used in ice rinks and curling rinks to keep ammonia confined to the machinery room."
+  }
+]

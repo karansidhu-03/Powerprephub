@@ -1,0 +1,282 @@
+[
+  {
+    "number": 1,
+    "heading": "Humidification",
+    "question": "Air washers used in air conditioning systems achieve cooling and dehumidification by:",
+    "options": {
+      "A": "Heating the entering air above its dry bulb temperature",
+      "B": "Cooling the entering air below its dry bulb temperature",
+      "C": "Heating the spray water to a temperature above the dry bulb temperature of the entering air",
+      "D": "Heating the spray water to a temperature above the dew point temperature of the entering air",
+      "E": "Cooling the spray water to a temperature below the dew point temperature of the entering air"
+    },
+    "correctAnswer": "E",
+    "explanation": "Cooling spray water below the entering air's dew point temperature chills the air below saturation so excess moisture condenses out (dehumidification) while cooling the airstream."
+  },
+  {
+    "number": 2,
+    "heading": "Humidification",
+    "question": "Steam grid humidifiers used in air conditioning systems achieve humidification by:",
+    "options": {
+      "A": "Injecting steam directly into the rooms to be humidified",
+      "B": "The installation of a steam coil in the entering air stream",
+      "C": "Injecting steam into the spray water of an air washer",
+      "D": "Injecting steam in the supply air stream",
+      "E": "The installation of a water coil in the entering air stream"
+    },
+    "correctAnswer": "D",
+    "explanation": "Steam grid humidifiers distribute dry steam directly into the supply air duct/plenum through perforated manifolds/grids to add moisture cleanly."
+  },
+  {
+    "number": 3,
+    "heading": "Humidification",
+    "question": "Humidification in residences equipped with ducted warm air heating systems:",
+    "options": {
+      "A": "Is accomplished by installing a second heating system, such as hot water",
+      "B": "Requires separate humidifiers for each heated area",
+      "C": "Is supplied sufficiently by normal living processes such as cooking, washing, and breathing",
+      "D": "Is provided for by placing a single humidifier in the furnace plenum or in the warm air duct",
+      "E": "Is not necessary because the humidity does not change with heating"
+    },
+    "correctAnswer": "D",
+    "explanation": "In forced warm air residences, a single central humidifier mounted in the warm air supply plenum or duct typically humidifies the whole house."
+  },
+  {
+    "number": 4,
+    "heading": "Humidification",
+    "question": "Dehumidification occurs in an air washer when which of the following occurs?",
+    "options": {
+      "A": "If the level in the bottom tank drops lower than the minimum level",
+      "B": "If spray water is cooled to a temperature below the dew point",
+      "C": "Heating of the spray water",
+      "D": "If water temperature is heated above the dry bulb temperature",
+      "E": "None of these"
+    },
+    "correctAnswer": "B",
+    "explanation": "Dehumidification in an air washer occurs when chilled spray water drops the air temperature below its dew point, causing water vapor to condense."
+  },
+  {
+    "number": 5,
+    "heading": "Humidification",
+    "question": "Air washers used in air conditioning systems:",
+    "options": {
+      "A": "Only clean the air",
+      "B": "Only humidify and dehumidify the air",
+      "C": "Humidify, heat, cool, dehumidify, and clean the air",
+      "D": "Only clean and cool the air",
+      "E": "Only humidify, cool and clean the air"
+    },
+    "correctAnswer": "C",
+    "explanation": "Air washers can clean dust/particulates, humidify, dehumidify, cool, or heat airstreams depending on spray water temperature and treatment."
+  },
+  {
+    "number": 6,
+    "heading": "Humidification",
+    "question": "Which type of humidifier breaks water up into a mist or fog?",
+    "options": {
+      "A": "A bypass humidifier",
+      "B": "An atomizing humidifier",
+      "C": "An air washing humidifier",
+      "D": "A welted element humidifier",
+      "E": "A steam grid humidifier"
+    },
+    "correctAnswer": "B",
+    "explanation": "Atomizing humidifiers break liquid water into fine droplets/mist using spray nozzles, spinning discs, or ultrasonic elements."
+  },
+  {
+    "number": 7,
+    "heading": "Humidification",
+    "question": "Pan type humidifiers with plates:",
+    "options": {
+      "A": "Consist of rotating plates in a pan partially filled with water",
+      "B": "Consist of a shallow pan partially filled with water in which absorbent plates are placed and the pan is installed in the supply plenum of smaller warm air furnaces",
+      "C": "Are placed in individual rooms to humidify the individual rooms",
+      "D": "Can be a power type or a bypass type",
+      "E": "Consist of plates in a pan through which water is sprayed by a spinning disc or cone"
+    },
+    "correctAnswer": "B",
+    "explanation": "Plate-type pan humidifiers use a shallow water pan in a warm air furnace plenum containing absorbent/evaporative plates to add moisture to passing warm air."
+  },
+  {
+    "number": 8,
+    "heading": "Humidification",
+    "question": "The types of humidifiers used for residential purposes are:",
+    "options": {
+      "A": "Pan, atomising, and air washers",
+      "B": "Air washers, wetted element, and atomising",
+      "C": "Pan, steam, an atomising",
+      "D": "Pan, hot water, and air washers",
+      "E": "Atomising, wetted element, and pan"
+    },
+    "correctAnswer": "E",
+    "explanation": "Common residential humidifier types include pan, wetted-element (evaporative), and atomizing humidifiers."
+  },
+  {
+    "number": 9,
+    "heading": "Humidification",
+    "question": "Which of the following statements about air washers is false?",
+    "options": {
+      "A": "Air washers can remove tobacco smoke",
+      "B": "Air washers can dehumidify air",
+      "C": "Air washers can cool air",
+      "D": "Air washers can heat air",
+      "E": "Air washers can clean air"
+    },
+    "correctAnswer": "A",
+    "explanation": "Air washers remove larger airborne dust and lint, but fine aerosols/vapors like tobacco smoke are not effectively removed by standard water spray washers."
+  },
+  {
+    "number": 10,
+    "heading": "Humidification",
+    "question": "Relative humidity:",
+    "options": {
+      "A": "Remains the same when the air temperature is raised",
+      "B": "Decreases when the air temperature is lowered without the addition of moisture to the air",
+      "C": "Increases when the air temperature is raised without the addition of moisture to the air",
+      "D": "Remains the same when the air temperature is lowered",
+      "E": "Decreases when the air temperature is raised without the addition of moisture to the air"
+    },
+    "correctAnswer": "E",
+    "explanation": "Raising air temperature without adding moisture increases the air's moisture-holding capacity, causing relative humidity to decrease."
+  },
+  {
+    "number": 11,
+    "heading": "Humidification",
+    "question": "In order to keep humidifiers in top working condition the plates of plate type units should be cleaned by soaking them in a slightly acidic solution and then washing them in soapy water to remove:",
+    "options": {
+      "A": "Soot",
+      "B": "Dirt",
+      "C": "Mineral salts",
+      "D": "Grease",
+      "E": "Corrosion on the plate"
+    },
+    "correctAnswer": "C",
+    "explanation": "Hard water minerals/scale accumulate on humidifier plates as water evaporates; mild acid soaking dissolves mineral deposits before washing."
+  },
+  {
+    "number": 12,
+    "heading": "Humidification",
+    "question": "The purpose of humidification is to:",
+    "options": {
+      "A": "Add moisture to the air during the cooling season",
+      "B": "Remove moisture from the air during the cooling season",
+      "C": "Remove moisture from the air during the heating season",
+      "D": "Add humidity to the air during the heating season",
+      "E": "Add humidity to the air during the cooling season"
+    },
+    "correctAnswer": "D",
+    "explanation": "Humidification adds water vapor to dry indoor air primarily during cold winter heating seasons when outdoor air holds little moisture."
+  },
+  {
+    "number": 13,
+    "heading": "Humidification",
+    "question": "During sensible heating, only the:",
+    "options": {
+      "A": "Specific volume decreases",
+      "B": "Dew point temperature increases",
+      "C": "Relative humidity decreases",
+      "D": "Relative humidity remains unchanged",
+      "E": "Relative humidity increases"
+    },
+    "correctAnswer": "C",
+    "explanation": "During sensible heating, dry-bulb temperature rises while moisture content (humidity ratio) stays constant, lowering relative humidity."
+  },
+  {
+    "number": 14,
+    "heading": "Humidification",
+    "question": "Relative humidity is:",
+    "options": {
+      "A": "A specific amount of air saturated with moisture",
+      "B": "The actual mass of moisture present in a specific amount of air",
+      "C": "The maximum mass of moisture that a specific amount of air can contain",
+      "D": "The ratio of the mass of air contained in a specific amount of moisture to the maximum amount of air this specific amount of moisture can contain",
+      "E": "The ratio of the mass of moisture contained in a specific amount of air to the maximum amount of moisture this specific amount of air can contain"
+    },
+    "correctAnswer": "E",
+    "explanation": "Relative humidity is the ratio of the actual mass of water vapor present in the air to the maximum mass of water vapor the air can hold at that temperature."
+  },
+  {
+    "number": 15,
+    "heading": "Humidification",
+    "question": "Atomising humidifiers:",
+    "options": {
+      "A": "Have a lower humidification rate than the pan type humidifiers",
+      "B": "Break up the water for humidification into small particles by either a spinning disc or spray nozzle",
+      "C": "Can be either the poser type or the bypass type",
+      "D": "Spray water through rotating pads to atomise the water",
+      "E": "Spray water through plates to atomise the water"
+    },
+    "correctAnswer": "B",
+    "explanation": "Atomizing humidifiers disperse water into fine droplets using mechanical spray nozzles or spinning discs for rapid evaporation."
+  },
+  {
+    "number": 16,
+    "heading": "Humidification",
+    "question": "Relative humidity is the amount of:",
+    "options": {
+      "A": "Air compared to the amount of moisture in the air at any temperature",
+      "B": "Moisture contained in the air compared to the maximum amount of moisture the air is capable of holding at the stated temperature",
+      "C": "Air contained in the air-moisture mixture compared to the maximum amount of air the air-mixture moisture is capable of holding at the stated temperature",
+      "D": "Moisture contained in the air at 0°C",
+      "E": "Moisture contained in the air compared to the maximum amount of moisture the air is capable of holding, air temperature being irrelevant"
+    },
+    "correctAnswer": "B",
+    "explanation": "Relative humidity compares the moisture currently held in the air against the maximum moisture capacity of that air at its given temperature."
+  },
+  {
+    "number": 17,
+    "heading": "Humidification",
+    "question": "A disadvantage of the atomising humidifier is:",
+    "options": {
+      "A": "Its evaporation plates clog up due to the salt left behind after evaporation",
+      "B": "It has a lower humidification rate than the pan type humidifier",
+      "C": "Its evaporation plates have to be replaced regularly",
+      "D": "It can be used only as an individual area or room humidifier",
+      "E": "The salts that were in the water before atomisation and evaporation settle as white dust in rooms and ducts"
+    },
+    "correctAnswer": "E",
+    "explanation": "When atomized water droplets evaporate in air or rooms, dissolved minerals remain suspended and can deposit as white mineral dust on surfaces and ducts."
+  },
+  {
+    "number": 18,
+    "heading": "Humidification",
+    "question": "Which of the following is not a result of very low humidity?",
+    "options": {
+      "A": "Static electricity build-up",
+      "B": "Throat and nose membranes drying up",
+      "C": "Wood furniture and floor squeaks and crack",
+      "D": "At sufficiently high room temperatures people still feel cool",
+      "E": "Evaporation of moisture on the skin decreases"
+    },
+    "correctAnswer": "E",
+    "explanation": "Low relative humidity increases evaporation rate from skin (not decreases it), making people feel cooler at a given temperature and causing dry skin/membranes and static."
+  },
+  {
+    "number": 19,
+    "heading": "Humidification",
+    "question": "During sensible cooling:",
+    "options": {
+      "A": "Wet bulb temperature increases",
+      "B": "Relative humidity decreases",
+      "C": "Enthalpy increases",
+      "D": "Relative humidity increases",
+      "E": "Dew point temperature increases"
+    },
+    "correctAnswer": "D",
+    "explanation": "During sensible cooling (above dew point), temperature and enthalpy drop while moisture content stays constant, causing relative humidity to rise."
+  },
+  {
+    "number": 20,
+    "heading": "Humidification",
+    "question": "Air washers used in air conditioning systems achieve heating and humidification by:",
+    "options": {
+      "A": "Cooling the spray water to a temperature below the dew point of the entering air",
+      "B": "Heating the spray water to a temperature above the dry bulb temperature of the entering air",
+      "C": "Cooling the entering air below its dry bulb temperature",
+      "D": "Cooling the spray water to a temperature below the dry bulb temperature",
+      "E": "Heating the entering air above its dry bulb temperature"
+    },
+    "correctAnswer": "B",
+    "explanation": "Heating spray water above the entering air's dry-bulb temperature transfers heat and moisture from the warm spray to the airstream."
+  }
+]

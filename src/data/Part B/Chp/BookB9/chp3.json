@@ -1,0 +1,422 @@
+[
+  {
+    "number": 1,
+    "heading": "Refrigeration System Control and Operation",
+    "question": "Actuating or secondary controls are used to:",
+    "options": {
+      "A": "Protect the system from operation beyond set limits",
+      "B": "Regulate the refrigeration system output when the system limits are reached",
+      "C": "Control the operation of cooling water",
+      "D": "Indirectly control changes in operation",
+      "E": "Regulate the refrigeration system output when the system limits are exceeded"
+    },
+    "correctAnswer": "D",
+    "explanation": "Actuating or secondary controls respond to process conditions to initiate or indirectly adjust operating steps or auxiliary equipment."
+  },
+  {
+    "number": 2,
+    "heading": "Refrigeration System Control and Operation",
+    "question": "Limiting or safety controls are used to:",
+    "options": {
+      "A": "Control the operation of cooling water",
+      "B": "Protect the system from operation beyond design limits",
+      "C": "Regulate the refrigeration system output when the system limits are reached",
+      "D": "Indirectly control changes in operation",
+      "E": "Regulate the refrigeration system output when the system limits are exceeded"
+    },
+    "correctAnswer": "B",
+    "explanation": "Limiting or safety controls trip/stop or restrict equipment when temperature, pressure, or level exceeds safe operating limits."
+  },
+  {
+    "number": 3,
+    "heading": "Refrigeration System Control and Operation",
+    "question": "To prevent compressors from cycling on and off to frequently, the thermostats are equipped with:",
+    "options": {
+      "A": "Differential setting",
+      "B": "Slow starters",
+      "C": "Intercoolers",
+      "D": "Constant speed",
+      "E": "Delay timers"
+    },
+    "correctAnswer": "A",
+    "explanation": "Thermostats include a control differential (deadband) between cut-in and cut-out points to prevent rapid short-cycling of compressors."
+  },
+  {
+    "number": 4,
+    "heading": "Refrigeration System Control and Operation",
+    "question": "The current CSA B52 code states that with few exceptions pressure limiting devices shall be provided on all systems operating above:",
+    "options": {
+      "A": "1000 kPa",
+      "B": "10 kPa",
+      "C": "25 kPa",
+      "D": "Atmospheric pressure",
+      "E": "100 kPa"
+    },
+    "correctAnswer": "D",
+    "explanation": "CSA B52 requires pressure-limiting devices on refrigeration systems operating above atmospheric pressure (with specific code exceptions)."
+  },
+  {
+    "number": 5,
+    "heading": "Refrigeration System Control and Operation",
+    "question": "Expansion valves:",
+    "options": {
+      "A": "Will expand the liquid to the receiver",
+      "B": "Regulate the liquid refrigerant flow to the evaporator",
+      "C": "Isolate the compressor from the condenser",
+      "D": "Are used to charge the refrigeration system",
+      "E": "Relieve high pressure in the receiver"
+    },
+    "correctAnswer": "B",
+    "explanation": "Expansion devices meter/regulate liquid refrigerant flow into the evaporator while dropping pressure from high side to low side."
+  },
+  {
+    "number": 6,
+    "heading": "Refrigeration System Control and Operation",
+    "question": "A motor speed control method often used on commercial refrigeration units is:",
+    "options": {
+      "A": "Steam throttle control",
+      "B": "Suction throttling",
+      "C": "Hydraulic transmission",
+      "D": "Continuously variable drive",
+      "E": "Variable frequency drive"
+    },
+    "correctAnswer": "E",
+    "explanation": "Variable frequency drives (VFDs) vary AC motor speed smoothly to match compressor or fan capacity to cooling load."
+  },
+  {
+    "number": 7,
+    "heading": "Refrigeration System Control and Operation",
+    "question": "Safety controls serve what function?",
+    "options": {
+      "A": "They stop operation when the temperature gets too high",
+      "B": "They stop operation when the temperature is too low",
+      "C": "They stop operation when the pressure is too low",
+      "D": "They stop operation when the pressure gets too high",
+      "E": "All of the above"
+    },
+    "correctAnswer": "E",
+    "explanation": "Safety limit controls protect the system by shutting down operation on high pressure, low pressure, high temperature, or low temperature."
+  },
+  {
+    "number": 8,
+    "heading": "Refrigeration System Control and Operation",
+    "question": "Manual or hand operated expansion valves are seldom used in modern refrigeration systems except for occasionally:",
+    "options": {
+      "A": "To control the temperature of the cooling medium",
+      "B": "To control the temperature of the condenser",
+      "C": "In the bypass line around the automatic control valve",
+      "D": "To control the temperature of the evaporator",
+      "E": "In the compressor oil cooling system"
+    },
+    "correctAnswer": "C",
+    "explanation": "Hand expansion valves are mainly retained as manual bypasses around automatic valves for maintenance or emergency control."
+  },
+  {
+    "number": 9,
+    "heading": "Refrigeration System Control and Operation",
+    "question": "By adjusting the mass of refrigerant circulated per hour, the operator is controlling the:",
+    "options": {
+      "A": "pH",
+      "B": "RT",
+      "C": "PR",
+      "D": "IR",
+      "E": "TR"
+    },
+    "correctAnswer": "E",
+    "explanation": "Mass flow rate of refrigerant through the evaporator directly governs refrigeration capacity in Tons of Refrigeration (TR)."
+  },
+  {
+    "number": 10,
+    "heading": "Refrigeration System Control and Operation",
+    "question": "Refrigerating plant operating controls help the operator to ensure that the cooling capacity ____ the cooling load.",
+    "options": {
+      "A": "Equals",
+      "B": "Exceeds",
+      "C": "Is less than",
+      "D": "Is double",
+      "E": "Is half"
+    },
+    "correctAnswer": "A",
+    "explanation": "Operating controls match system cooling output (capacity) to the actual cooling load of the space or process."
+  },
+  {
+    "number": 11,
+    "heading": "Refrigeration System Control and Operation",
+    "question": "Oil pressure failure switches are used to perform which of the following functions?",
+    "options": {
+      "A": "To keep to oil from freezing at low pressure",
+      "B": "To shut down the compressor when the oil pressure drops below the minimum",
+      "C": "To prevent compressor start-up if the oil heater fails",
+      "D": "To separate refrigerant dissolved in the oil from the lubricant",
+      "E": "To keep the oil pressure at a level where the oil will not freeze"
+    },
+    "correctAnswer": "B",
+    "explanation": "Low oil pressure switches trip/stop the compressor if lubricating oil pressure falls below the safe minimum threshold."
+  },
+  {
+    "number": 12,
+    "heading": "Refrigeration System Control and Operation",
+    "question": "In a system controlled by a high pressure float valve insufficient liquid will cause which of the following results?",
+    "options": {
+      "A": "The compressor will run continuously",
+      "B": "Starving the evaporator and reducing the capacity of the system",
+      "C": "Liquid being carried over to the compressor with the vapour",
+      "D": "Boosting the compressor's pressure",
+      "E": "Automatic system shut down"
+    },
+    "correctAnswer": "B",
+    "explanation": "With a high-pressure float valve, a shortage of liquid refrigerant starves the evaporator and lowers system cooling capacity."
+  },
+  {
+    "number": 13,
+    "heading": "Refrigeration System Control and Operation",
+    "question": "Capacity control of evaporators can be achieved with sectional evaporators or:",
+    "options": {
+      "A": "Sectional dampers",
+      "B": "Receiver dampers",
+      "C": "Compressor dampers",
+      "D": "Condenser dampers",
+      "E": "Evaporator dampers"
+    },
+    "correctAnswer": "E",
+    "explanation": "Evaporator capacity can be modulated using sectionalized coils or air-side evaporator dampers."
+  },
+  {
+    "number": 14,
+    "heading": "Refrigeration System Control and Operation",
+    "question": "Which of the statements about automatic expansion valves is false?",
+    "options": {
+      "A": "When the compressor stops the valve automatically shuts off",
+      "B": "The spring force is counter acted by the evaporator pressure acting upward against the diaphragm that closes the valve",
+      "C": "The control may be used with multiple cooling coils connected to the same compressor",
+      "D": "A spring exerting a downward force on the diaphragm tends to open the valve",
+      "E": "The valve maintains constant pressure in the evaporator during compressor operation regardless of the load"
+    },
+    "correctAnswer": "C",
+    "explanation": "Automatic expansion valves (AEVs) maintain constant evaporator pressure and are not suited to multiple coils on a single compressor with varying loads."
+  },
+  {
+    "number": 15,
+    "heading": "Refrigeration System Control and Operation",
+    "question": "Sectional evaporators control the capacity of the evaporator by which of the following means?",
+    "options": {
+      "A": "Switching gear in the compressor",
+      "B": "Varying the quantity of air being cooled passing over the evaporator coils",
+      "C": "Divided multi-part evaporators which have refrigerant control valves which can be shut off independently as the load decreases",
+      "D": "Decreasing suction in the compressor",
+      "E": "Intermittent operation of the compressor"
+    },
+    "correctAnswer": "C",
+    "explanation": "Sectional evaporators divide the coil into sections whose refrigerant feed can be isolated/shut off as load drops."
+  },
+  {
+    "number": 16,
+    "heading": "Refrigeration System Control and Operation",
+    "question": "If a thermostat is used to start/stop a compressor, it is typically a filled thermal element or a:",
+    "options": {
+      "A": "Infrared detector",
+      "B": "Variable speed motor",
+      "C": "Bimetal strip",
+      "D": "Fusible plug",
+      "E": "Metering valve"
+    },
+    "correctAnswer": "C",
+    "explanation": "Mechanical/electromechanical thermostats commonly use a bimetallic strip or a fluid-filled thermal bulb/bellows element."
+  },
+  {
+    "number": 17,
+    "heading": "Refrigeration System Control and Operation",
+    "question": "The simple control which restricts the flow of liquid from the condenser to the evaporator and maintains a pressure difference between the two units by using a considerable pressure drop resulting from resistance between the device's length and small bore is called:",
+    "options": {
+      "A": "A capillary tube",
+      "B": "A low pressure float valve",
+      "C": "A high pressure float valve",
+      "D": "A bypass line",
+      "E": "An external float chamber"
+    },
+    "correctAnswer": "A",
+    "explanation": "A capillary tube meters liquid refrigerant via frictional pressure drop through a narrow-bore tube of fixed length."
+  },
+  {
+    "number": 18,
+    "heading": "Refrigeration System Control and Operation",
+    "question": "The automatic expansion valve operates on the principle of balancing:",
+    "options": {
+      "A": "Condenser pressure against a return spring",
+      "B": "Condenser temperature against a return spring",
+      "C": "The volumetric expansion of a fluid against a return spring",
+      "D": "Evaporator temperature against a return spring",
+      "E": "Evaporator pressure against a return spring"
+    },
+    "correctAnswer": "E",
+    "explanation": "An automatic expansion valve balances evaporator (suction) pressure on one side of the diaphragm against an adjustable spring/atmospheric force on the other."
+  },
+  {
+    "number": 19,
+    "heading": "Refrigeration System Control and Operation",
+    "question": "A slide valve is a movable opening in a ____ compressor housing.",
+    "options": {
+      "A": "Centrifugal",
+      "B": "Scroll",
+      "C": "Screw",
+      "D": "Reciprocating",
+      "E": "Lobe"
+    },
+    "correctAnswer": "C",
+    "explanation": "Rotary screw compressors use a movable slide valve along the rotor housing to vary port opening and modulate capacity/volume ratio."
+  },
+  {
+    "number": 20,
+    "heading": "Refrigeration System Control and Operation",
+    "question": "The HMI allows operators to do all of these except:",
+    "options": {
+      "A": "See trends",
+      "B": "Access data",
+      "C": "Check for leaks",
+      "D": "See alarms",
+      "E": "Make changes"
+    },
+    "correctAnswer": "C",
+    "explanation": "A Human-Machine Interface (HMI) displays trends, alarms, and data and lets operators adjust setpoints—it cannot physically inspect for leaks."
+  },
+  {
+    "number": 21,
+    "heading": "Refrigeration System Control and Operation",
+    "question": "The type of operation that stops the compressor when the desired low temperature of the substance to be cooled is reached and starts the compressor up again when the temperature rises to a set level is called:",
+    "options": {
+      "A": "Intermittent operation",
+      "B": "Unloading operation",
+      "C": "Continuous operation with reduced output",
+      "D": "Cylinder bypass operation",
+      "E": "Variable guide operation"
+    },
+    "correctAnswer": "A",
+    "explanation": "Intermittent (on-off) cycling stops the compressor at the low temperature set point and restarts it when temperature rises to the high set point."
+  },
+  {
+    "number": 22,
+    "heading": "Refrigeration System Control and Operation",
+    "question": "The control which is replacing suction throttling and operates by swirling the refrigerant in the same direction as the compressor impeller, resulting in a reduction of power required by the compressor is which of the following controls?",
+    "options": {
+      "A": "Cylinder bypass",
+      "B": "Variable Inlet Guide Vanes",
+      "C": "Damper control",
+      "D": "Hot gas bypass",
+      "E": "Compressor unloader"
+    },
+    "correctAnswer": "B",
+    "explanation": "Variable inlet guide vanes (VIGVs) impart pre-whirl in the direction of rotation to reduce compressor power demand more efficiently than simple suction throttling."
+  },
+  {
+    "number": 23,
+    "heading": "Refrigeration System Control and Operation",
+    "question": "A method to control the refrigerant level in a flooded evaporator is:",
+    "options": {
+      "A": "Drain and sump",
+      "B": "Flow restrictions to compressor",
+      "C": "Close the compressor discharge valve",
+      "D": ". High pressure float and drain",
+      "E": "Low pressure float and solenoid"
+    },
+    "correctAnswer": "E",
+    "explanation": "Flooded evaporators commonly maintain liquid level using a low-pressure float valve (and solenoid) feeding liquid as vapor boils off."
+  },
+  {
+    "number": 24,
+    "heading": "Refrigeration System Control and Operation",
+    "question": "The oil pressure failure switch uses a _____ element.",
+    "options": {
+      "A": "Humidity activated",
+      "B": "Bimetallic",
+      "C": "Thermostatic",
+      "D": "Fluid expansion",
+      "E": "Volumetric"
+    },
+    "correctAnswer": "B",
+    "explanation": "Per the quiz answer key, this question's keyed choice is Bimetallic (though oil pressure switches typically use pressure/differential bellows or diaphragms)."
+  },
+  {
+    "number": 25,
+    "heading": "Refrigeration System Control and Operation",
+    "question": "The thermostatic expansion valve operates on the principle of balancing:",
+    "options": {
+      "A": "Condenser pressure against a return spring",
+      "B": "Condenser temperature against a return spring",
+      "C": "Evaporator pressure against a return spring",
+      "D": "Evaporator temperature against a return spring",
+      "E": "The volumetric expansion of a fluid against a return spring"
+    },
+    "correctAnswer": "E",
+    "explanation": "A thermostatic expansion valve (TXV) balances bulb/thermal-element pressure (from evaporator outlet superheat) against evaporator pressure plus spring force."
+  },
+  {
+    "number": 26,
+    "heading": "Refrigeration System Control and Operation",
+    "question": "Refrigeration compressor capacity can be controlled by:",
+    "options": {
+      "A": "On-off control",
+      "B": "Fully modulated",
+      "C": "Variable speed",
+      "D": "Multi-stage",
+      "E": "All of these are correct"
+    },
+    "correctAnswer": "E",
+    "explanation": "Compressor capacity can be controlled via cycling (on-off), step/multi-stage unloading, variable speed, or continuous modulation."
+  },
+  {
+    "number": 27,
+    "heading": "Refrigeration System Control and Operation",
+    "question": "Which of the following are refrigeration metering or flow control devices?\n1. Orifice meter\n2. Automatic expansion valve\n3. Bourdon tube\n4. Thermostat\n5. Low pressure float\n6. Capillary tube",
+    "options": {
+      "A": "4, 5, 6",
+      "B": "3, 4, 5",
+      "C": "1, 2, 3",
+      "D": "2, 4, 6",
+      "E": "2, 5, 6"
+    },
+    "correctAnswer": "E",
+    "explanation": "Automatic expansion valves (2), low-pressure floats (5), and capillary tubes (6) are refrigerant metering/flow control devices."
+  },
+  {
+    "number": 28,
+    "heading": "Refrigeration System Control and Operation",
+    "question": "The most widely used refrigerant control which consists of a bellows, or a diaphragm chamber connected to a temperature sensing bulb by means of a small capillary tube is a/an:",
+    "options": {
+      "A": "Thermostatic expansion valve",
+      "B": "Hand operated expansion valve",
+      "C": "Low pressure float valve",
+      "D": "High pressure float valve",
+      "E": "Automatic expansion valve"
+    },
+    "correctAnswer": "A",
+    "explanation": "A thermostatic expansion valve (TXV) uses a remote temperature-sensing bulb connected by a capillary tube to a diaphragm/bellows head."
+  },
+  {
+    "number": 29,
+    "heading": "Refrigeration System Control and Operation",
+    "question": "What will be the effect if an insufficient amount of liquid refrigerant is admitted to the evaporator by a thermostatic expansion valve?",
+    "options": {
+      "A": "The room temperature will decrease closing the expansion valve",
+      "B": "Insufficient force will be generated against the diaphragm and spring to open the expansion valve",
+      "C": "The thermal element reaches an equilibrium leaving the expansion valve in the same position",
+      "D": "The expansion valve will freeze in position",
+      "E": "The heat in the vapor leaving the evaporator causes the pressure in the thermal element to increase opening the expansion valve"
+    },
+    "correctAnswer": "E",
+    "explanation": "When the evaporator is starved of liquid refrigerant, outlet vapor superheat rises, increasing bulb pressure so the TXV opens wider to admit more liquid."
+  },
+  {
+    "number": 30,
+    "heading": "Refrigeration System Control and Operation",
+    "question": "Which of the following statements about pressure stats is false?",
+    "options": {
+      "A": "A pressurestat cannot be used with a capillary tube",
+      "B": "A pressurestat can be used in conjunction with an automatic expansion valve",
+      "C": "When the pressure drops to the minimum allowable the switch acts opposite to a thermostat and opens",
+      "D": "The control is connected to the suction line of the compressor",
+      "E": "The control consists of a switch actuated through a linkage arrangement connected to a bellows or diaphragm"
+    },
+    "correctAnswer": "B",
+    "explanation": "An AEV holds a constant evaporator pressure, so suction pressure does not reliably reflect load changes for cycling via a suction pressurestat."
+  }
+]

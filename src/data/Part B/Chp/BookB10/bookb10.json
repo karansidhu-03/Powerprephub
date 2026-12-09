@@ -1,0 +1,1682 @@
+[
+  {
+    "number": 1,
+    "heading": "Conditioning the Air",
+    "question": "Dew point can be best defined as the:",
+    "options": {
+      "A": "Temperature that air will begin to evaporate moisture",
+      "B": "Absolute temperature at which air upon cooling will vaporize moisture",
+      "C": "Temperature at which air upon cooling becomes saturated and will begin to condense out water vapour below this temperature",
+      "D": "Absolute temperature at which air upon heating will evaporate moisture",
+      "E": "Atmospheric pressure at which air will condense moisture"
+    },
+    "correctAnswer": "C",
+    "explanation": "Dew point is the temperature at which moist air cooled at constant pressure reaches 100% saturation and begins condensing water vapor into liquid dew."
+  },
+  {
+    "number": 2,
+    "heading": "Conditioning the Air",
+    "question": "Wet-bulb temperature is:",
+    "options": {
+      "A": "The temperature indicated by a thermometer having it's bulb covered by a water-wetted wick or cloth and the bulb is exposed to a rapidly moving stream of air",
+      "B": "Not required to find the relative humidity",
+      "C": "The dew point temperature",
+      "D": "Always less than the dry-bulb temperature",
+      "E": "The same as the dry-bulb temperature if the relative humidity is less than 100%"
+    },
+    "correctAnswer": "A",
+    "explanation": "Wet-bulb temperature is measured using a thermometer whose bulb is wrapped in a moistened wick exposed to moving air, cooling via evaporative heat loss."
+  },
+  {
+    "number": 3,
+    "heading": "Conditioning the Air",
+    "question": "The comfort of human beings is affected by the atmospheric conditions that surround them, which of the following is not an atmospheric condition that affects comfort?",
+    "options": {
+      "A": "Saturation temperature",
+      "B": "Relative humidity",
+      "C": "Air movement",
+      "D": "Temperature",
+      "E": "Air cleanliness"
+    },
+    "correctAnswer": "A",
+    "explanation": "Saturation temperature (dew point) is a thermodynamic state property rather than a direct environmental comfort parameter like temperature, humidity, air movement, and cleanliness."
+  },
+  {
+    "number": 4,
+    "heading": "Conditioning the Air",
+    "question": "A measure of comfort that involves the combined effects of the dry bulb temperature, relative humidity and air movement is defined as:",
+    "options": {
+      "A": "Comfort zone",
+      "B": "Shock effect",
+      "C": "Effective temperature",
+      "D": "Psychrometric climate",
+      "E": "Comfort condition"
+    },
+    "correctAnswer": "C",
+    "explanation": "Effective temperature combines dry-bulb temperature, relative humidity, and air motion into a single perceived warmth/comfort index."
+  },
+  {
+    "number": 5,
+    "heading": "Conditioning the Air",
+    "question": "Dry-bulb temperature is:",
+    "options": {
+      "A": "The same as the wet-bulb temperature if the relative humidity is less than 100%",
+      "B": "Not required to find the relative humidity",
+      "C": "The dew point temperature",
+      "D": "The absolute temperature corresponding to the atmospheric pressure",
+      "E": "The temperature of the air measured with an ordinary thermometer"
+    },
+    "correctAnswer": "E",
+    "explanation": "Dry-bulb temperature is the standard ambient air temperature read by a regular thermometer shielded from radiation and moisture."
+  },
+  {
+    "number": 6,
+    "heading": "Conditioning the Air",
+    "question": "The difference between the wet and dry bulb readings is called the:",
+    "options": {
+      "A": "Relative humidity",
+      "B": "Correction factor",
+      "C": "Dew point",
+      "D": "Dry bulb depression",
+      "E": "Wet bulb depression"
+    },
+    "correctAnswer": "E",
+    "explanation": "The temperature difference between the dry-bulb and wet-bulb readings is defined as the wet-bulb depression."
+  },
+  {
+    "number": 7,
+    "heading": "Conditioning the Air",
+    "question": "A factor that does not influence human comfort is:",
+    "options": {
+      "A": "Air density",
+      "B": "Air quality",
+      "C": "Temperature",
+      "D": "Humidity",
+      "E": "Air movement"
+    },
+    "correctAnswer": "A",
+    "explanation": "Ambient air density variation does not directly govern perceived thermal comfort compared with air temperature, humidity, air velocity, and air quality."
+  },
+  {
+    "number": 8,
+    "heading": "Conditioning the Air",
+    "question": "What is wet-bulb depression?",
+    "options": {
+      "A": "Decrease in relative humidity",
+      "B": "The difference between the dry-bulb temperature and the wet-bulb temperature",
+      "C": "Decrease in absolute humidity",
+      "D": "The sum of the wet-bulb temperature and the dry-bulb temperature",
+      "E": "Lowering the thermometer bulb into water"
+    },
+    "correctAnswer": "B",
+    "explanation": "Wet-bulb depression equals dry-bulb temperature minus wet-bulb temperature and reflects evaporative cooling potential (and dryness of the air)."
+  },
+  {
+    "number": 9,
+    "heading": "Conditioning the Air",
+    "question": "The composition of dry air is generally taken to be:",
+    "options": {
+      "A": "21% oxygen and 79% carbon dioxide by volume",
+      "B": "24% oxygen and 76% nitrogen by volume",
+      "C": "23.2% oxygen and 76.8% nitrogen by volume",
+      "D": "21% oxygen and 79% nitrogen by weight",
+      "E": "23.2% oxygen and 76.8% nitrogen by mass"
+    },
+    "correctAnswer": "E",
+    "explanation": "By mass (weight), dry air is approximated as 23.2% oxygen and 76.8% nitrogen (whereas by volume it is roughly 21% oxygen and 78–79% nitrogen)."
+  },
+  {
+    "number": 10,
+    "heading": "Conditioning the Air",
+    "question": "A typical air handling unit will have all of these except:",
+    "options": {
+      "A": "Fan and filters",
+      "B": "Back flow preventer",
+      "C": "Dampers",
+      "D": "Humidifier",
+      "E": "Heating and cooling"
+    },
+    "correctAnswer": "B",
+    "explanation": "A backflow preventer is a plumbing/water check device, not an air-side component of a standard HVAC air handling unit."
+  },
+  {
+    "number": 11,
+    "heading": "Conditioning the Air",
+    "question": "Air that is fully saturated has a relative humidity of:",
+    "options": {
+      "A": "100%",
+      "B": "90%",
+      "C": "96.8%",
+      "D": "10%",
+      "E": "101%"
+    },
+    "correctAnswer": "A",
+    "explanation": "Saturated air holds the maximum possible water vapor for its temperature, corresponding to 100% relative humidity."
+  },
+  {
+    "number": 12,
+    "heading": "Conditioning the Air",
+    "question": "Absolute or specific humidity is:",
+    "options": {
+      "A": "The actual mass of moisture present in a specific amount of air",
+      "B": "The mass of moisture present in a specific amount of air at that absolute temperature",
+      "C": "The ratio of the mass of moisture contained in a specific amount of air to the maximum amount of moisture this specific amount of air can contain",
+      "D": "A specific amount of air saturated with moisture",
+      "E": "The maximum mass of moisture that a specific amount of air can hold"
+    },
+    "correctAnswer": "A",
+    "explanation": "Specific/absolute humidity is the actual mass of water vapor present in a given mass/volume of air."
+  },
+  {
+    "number": 13,
+    "heading": "Conditioning the Air",
+    "question": "The term \"relative humidity\" applies to the:",
+    "options": {
+      "A": "Amount of moisture in the air",
+      "B": "Amount of humidity in the air",
+      "C": "Weight of moisture in the air",
+      "D": "Dryness fraction of the air",
+      "E": "Percentage of moisture in the air as compared to the amount of moisture the air can hold at a specific temperature"
+    },
+    "correctAnswer": "E",
+    "explanation": "Relative humidity expresses the moisture contained in air as a percentage of the maximum moisture the air can hold at that same temperature."
+  },
+  {
+    "number": 14,
+    "heading": "Conditioning the Air",
+    "question": "Air conditioning involves:",
+    "options": {
+      "A": "Only the cooling of the air in a conditioned space",
+      "B": "Control of the air temperature, humidity, circulation, and removal of contaminants",
+      "C": "Only the control of humidity and temperature",
+      "D": "Only air purification",
+      "E": "Only the control of air temperature"
+    },
+    "correctAnswer": "B",
+    "explanation": "Full air conditioning encompasses controlling temperature, humidity, air circulation/distribution, and air cleanliness (contaminant removal)."
+  },
+  {
+    "number": 15,
+    "heading": "Conditioning the Air",
+    "question": "The main categories of air conditioning systems are Central, Combined and:",
+    "options": {
+      "A": "Roof top",
+      "B": "Cojoined",
+      "C": "Decentralized",
+      "D": "Unitary",
+      "E": "Separated"
+    },
+    "correctAnswer": "D",
+    "explanation": "HVAC air conditioning systems are broadly classified into Central, Unitary, and Combined systems."
+  },
+  {
+    "number": 16,
+    "heading": "Conditioning the Air",
+    "question": "This air handling unit will vary the ratio of recirculated to mixed air depending on the local weather.",
+    "options": {
+      "A": "Continuous makeup",
+      "B": "Mixed percentage",
+      "C": "Fixed percentage",
+      "D": "Full recirculation",
+      "E": "Constant flow"
+    },
+    "correctAnswer": "B",
+    "explanation": "Mixed-percentage air handling units modulate outdoor and recirculated return air ratios in response to outdoor weather/economizer conditions."
+  },
+  {
+    "number": 17,
+    "heading": "Conditioning the Air",
+    "question": "The outside temperature at -25°C is saturated (Air at -25°C holds a maximum of 0.0005 kg of moisture/kg of water). This air is drawn into the building and heated to 21°C (air at 21°C holds a maximum of 0.015 kg of moisture/kg of water). What is the relative humidity of the air inside?",
+    "options": {
+      "A": "4.5%",
+      "B": "3.3%",
+      "C": "0.5%",
+      "D": "10.6%",
+      "E": "0.015%"
+    },
+    "correctAnswer": "B",
+    "explanation": "RH = (0.0005 / 0.015) × 100% = 3.33% ≈ 3.3%."
+  },
+  {
+    "number": 18,
+    "heading": "Conditioning the Air",
+    "question": "Mixed air is:",
+    "options": {
+      "A": "A mixture of wet and dry air",
+      "B": "Stratified air",
+      "C": "A mixture of return and makeup air",
+      "D": "A mixture of hot and cold air",
+      "E": "Turbulent air"
+    },
+    "correctAnswer": "C",
+    "explanation": "Mixed air (MA) in an air handler is the blend of recirculated return air (RA) and incoming outdoor makeup air (OA)."
+  },
+  {
+    "number": 19,
+    "heading": "Conditioning the Air",
+    "question": "Shock effect is:",
+    "options": {
+      "A": "A constant effective temperature of 15°C",
+      "B": "More apparent in the winter",
+      "C": "A constant dry bulb temperature of 25°C",
+      "D": "A constant wet bulb temperature of 25°C",
+      "E": "The discomfort felt when a person moves from a much hotter space to a much cooler place or vice versa"
+    },
+    "correctAnswer": "E",
+    "explanation": "Shock effect describes the abrupt thermal discomfort experienced when moving rapidly between strongly contrasting indoor and outdoor temperatures/humidities."
+  },
+  {
+    "number": 20,
+    "heading": "Conditioning the Air",
+    "question": "Air used for ventilating purposes in an office building should be kept within a certain range of relative humidity as indicated below:",
+    "options": {
+      "A": "40 to 50%",
+      "B": "30 to 70%",
+      "C": "30 to 50%",
+      "D": "50 to 60%",
+      "E": "10 to 30%"
+    },
+    "correctAnswer": "B",
+    "explanation": "Indoor relative humidity for comfort and ventilation in offices is generally maintained within a broad acceptable band of about 30% to 70%."
+  },
+  {
+    "number": 21,
+    "heading": "Humidification",
+    "question": "Air washers used in air conditioning systems achieve cooling and dehumidification by:",
+    "options": {
+      "A": "Heating the entering air above its dry bulb temperature",
+      "B": "Cooling the entering air below its dry bulb temperature",
+      "C": "Heating the spray water to a temperature above the dry bulb temperature of the entering air",
+      "D": "Heating the spray water to a temperature above the dew point temperature of the entering air",
+      "E": "Cooling the spray water to a temperature below the dew point temperature of the entering air"
+    },
+    "correctAnswer": "E",
+    "explanation": "Cooling spray water below the entering air's dew point temperature chills the air below saturation so excess moisture condenses out (dehumidification) while cooling the airstream."
+  },
+  {
+    "number": 22,
+    "heading": "Humidification",
+    "question": "Steam grid humidifiers used in air conditioning systems achieve humidification by:",
+    "options": {
+      "A": "Injecting steam directly into the rooms to be humidified",
+      "B": "The installation of a steam coil in the entering air stream",
+      "C": "Injecting steam into the spray water of an air washer",
+      "D": "Injecting steam in the supply air stream",
+      "E": "The installation of a water coil in the entering air stream"
+    },
+    "correctAnswer": "D",
+    "explanation": "Steam grid humidifiers distribute dry steam directly into the supply air duct/plenum through perforated manifolds/grids to add moisture cleanly."
+  },
+  {
+    "number": 23,
+    "heading": "Humidification",
+    "question": "Humidification in residences equipped with ducted warm air heating systems:",
+    "options": {
+      "A": "Is accomplished by installing a second heating system, such as hot water",
+      "B": "Requires separate humidifiers for each heated area",
+      "C": "Is supplied sufficiently by normal living processes such as cooking, washing, and breathing",
+      "D": "Is provided for by placing a single humidifier in the furnace plenum or in the warm air duct",
+      "E": "Is not necessary because the humidity does not change with heating"
+    },
+    "correctAnswer": "D",
+    "explanation": "In forced warm air residences, a single central humidifier mounted in the warm air supply plenum or duct typically humidifies the whole house."
+  },
+  {
+    "number": 24,
+    "heading": "Humidification",
+    "question": "Dehumidification occurs in an air washer when which of the following occurs?",
+    "options": {
+      "A": "If the level in the bottom tank drops lower than the minimum level",
+      "B": "If spray water is cooled to a temperature below the dew point",
+      "C": "Heating of the spray water",
+      "D": "If water temperature is heated above the dry bulb temperature",
+      "E": "None of these"
+    },
+    "correctAnswer": "B",
+    "explanation": "Dehumidification in an air washer occurs when chilled spray water drops the air temperature below its dew point, causing water vapor to condense."
+  },
+  {
+    "number": 25,
+    "heading": "Humidification",
+    "question": "Air washers used in air conditioning systems:",
+    "options": {
+      "A": "Only clean the air",
+      "B": "Only humidify and dehumidify the air",
+      "C": "Humidify, heat, cool, dehumidify, and clean the air",
+      "D": "Only clean and cool the air",
+      "E": "Only humidify, cool and clean the air"
+    },
+    "correctAnswer": "C",
+    "explanation": "Air washers can clean dust/particulates, humidify, dehumidify, cool, or heat airstreams depending on spray water temperature and treatment."
+  },
+  {
+    "number": 26,
+    "heading": "Humidification",
+    "question": "Which type of humidifier breaks water up into a mist or fog?",
+    "options": {
+      "A": "A bypass humidifier",
+      "B": "An atomizing humidifier",
+      "C": "An air washing humidifier",
+      "D": "A welted element humidifier",
+      "E": "A steam grid humidifier"
+    },
+    "correctAnswer": "B",
+    "explanation": "Atomizing humidifiers break liquid water into fine droplets/mist using spray nozzles, spinning discs, or ultrasonic elements."
+  },
+  {
+    "number": 27,
+    "heading": "Humidification",
+    "question": "Pan type humidifiers with plates:",
+    "options": {
+      "A": "Consist of rotating plates in a pan partially filled with water",
+      "B": "Consist of a shallow pan partially filled with water in which absorbent plates are placed and the pan is installed in the supply plenum of smaller warm air furnaces",
+      "C": "Are placed in individual rooms to humidify the individual rooms",
+      "D": "Can be a power type or a bypass type",
+      "E": "Consist of plates in a pan through which water is sprayed by a spinning disc or cone"
+    },
+    "correctAnswer": "B",
+    "explanation": "Plate-type pan humidifiers use a shallow water pan in a warm air furnace plenum containing absorbent/evaporative plates to add moisture to passing warm air."
+  },
+  {
+    "number": 28,
+    "heading": "Humidification",
+    "question": "The types of humidifiers used for residential purposes are:",
+    "options": {
+      "A": "Pan, atomising, and air washers",
+      "B": "Air washers, wetted element, and atomising",
+      "C": "Pan, steam, an atomising",
+      "D": "Pan, hot water, and air washers",
+      "E": "Atomising, wetted element, and pan"
+    },
+    "correctAnswer": "E",
+    "explanation": "Common residential humidifier types include pan, wetted-element (evaporative), and atomizing humidifiers."
+  },
+  {
+    "number": 29,
+    "heading": "Humidification",
+    "question": "Which of the following statements about air washers is false?",
+    "options": {
+      "A": "Air washers can remove tobacco smoke",
+      "B": "Air washers can dehumidify air",
+      "C": "Air washers can cool air",
+      "D": "Air washers can heat air",
+      "E": "Air washers can clean air"
+    },
+    "correctAnswer": "A",
+    "explanation": "Air washers remove larger airborne dust and lint, but fine aerosols/vapors like tobacco smoke are not effectively removed by standard water spray washers."
+  },
+  {
+    "number": 30,
+    "heading": "Humidification",
+    "question": "Relative humidity:",
+    "options": {
+      "A": "Remains the same when the air temperature is raised",
+      "B": "Decreases when the air temperature is lowered without the addition of moisture to the air",
+      "C": "Increases when the air temperature is raised without the addition of moisture to the air",
+      "D": "Remains the same when the air temperature is lowered",
+      "E": "Decreases when the air temperature is raised without the addition of moisture to the air"
+    },
+    "correctAnswer": "E",
+    "explanation": "Raising air temperature without adding moisture increases the air's moisture-holding capacity, causing relative humidity to decrease."
+  },
+  {
+    "number": 31,
+    "heading": "Humidification",
+    "question": "In order to keep humidifiers in top working condition the plates of plate type units should be cleaned by soaking them in a slightly acidic solution and then washing them in soapy water to remove:",
+    "options": {
+      "A": "Soot",
+      "B": "Dirt",
+      "C": "Mineral salts",
+      "D": "Grease",
+      "E": "Corrosion on the plate"
+    },
+    "correctAnswer": "C",
+    "explanation": "Hard water minerals/scale accumulate on humidifier plates as water evaporates; mild acid soaking dissolves mineral deposits before washing."
+  },
+  {
+    "number": 32,
+    "heading": "Humidification",
+    "question": "The purpose of humidification is to:",
+    "options": {
+      "A": "Add moisture to the air during the cooling season",
+      "B": "Remove moisture from the air during the cooling season",
+      "C": "Remove moisture from the air during the heating season",
+      "D": "Add humidity to the air during the heating season",
+      "E": "Add humidity to the air during the cooling season"
+    },
+    "correctAnswer": "D",
+    "explanation": "Humidification adds water vapor to dry indoor air primarily during cold winter heating seasons when outdoor air holds little moisture."
+  },
+  {
+    "number": 33,
+    "heading": "Humidification",
+    "question": "During sensible heating, only the:",
+    "options": {
+      "A": "Specific volume decreases",
+      "B": "Dew point temperature increases",
+      "C": "Relative humidity decreases",
+      "D": "Relative humidity remains unchanged",
+      "E": "Relative humidity increases"
+    },
+    "correctAnswer": "C",
+    "explanation": "During sensible heating, dry-bulb temperature rises while moisture content (humidity ratio) stays constant, lowering relative humidity."
+  },
+  {
+    "number": 34,
+    "heading": "Humidification",
+    "question": "Relative humidity is:",
+    "options": {
+      "A": "A specific amount of air saturated with moisture",
+      "B": "The actual mass of moisture present in a specific amount of air",
+      "C": "The maximum mass of moisture that a specific amount of air can contain",
+      "D": "The ratio of the mass of air contained in a specific amount of moisture to the maximum amount of air this specific amount of moisture can contain",
+      "E": "The ratio of the mass of moisture contained in a specific amount of air to the maximum amount of moisture this specific amount of air can contain"
+    },
+    "correctAnswer": "E",
+    "explanation": "Relative humidity is the ratio of the actual mass of water vapor present in the air to the maximum mass of water vapor the air can hold at that temperature."
+  },
+  {
+    "number": 35,
+    "heading": "Humidification",
+    "question": "Atomising humidifiers:",
+    "options": {
+      "A": "Have a lower humidification rate than the pan type humidifiers",
+      "B": "Break up the water for humidification into small particles by either a spinning disc or spray nozzle",
+      "C": "Can be either the poser type or the bypass type",
+      "D": "Spray water through rotating pads to atomise the water",
+      "E": "Spray water through plates to atomise the water"
+    },
+    "correctAnswer": "B",
+    "explanation": "Atomizing humidifiers disperse water into fine droplets using mechanical spray nozzles or spinning discs for rapid evaporation."
+  },
+  {
+    "number": 36,
+    "heading": "Humidification",
+    "question": "Relative humidity is the amount of:",
+    "options": {
+      "A": "Air compared to the amount of moisture in the air at any temperature",
+      "B": "Moisture contained in the air compared to the maximum amount of moisture the air is capable of holding at the stated temperature",
+      "C": "Air contained in the air-moisture mixture compared to the maximum amount of air the air-mixture moisture is capable of holding at the stated temperature",
+      "D": "Moisture contained in the air at 0°C",
+      "E": "Moisture contained in the air compared to the maximum amount of moisture the air is capable of holding, air temperature being irrelevant"
+    },
+    "correctAnswer": "B",
+    "explanation": "Relative humidity compares the moisture currently held in the air against the maximum moisture capacity of that air at its given temperature."
+  },
+  {
+    "number": 37,
+    "heading": "Humidification",
+    "question": "A disadvantage of the atomising humidifier is:",
+    "options": {
+      "A": "Its evaporation plates clog up due to the salt left behind after evaporation",
+      "B": "It has a lower humidification rate than the pan type humidifier",
+      "C": "Its evaporation plates have to be replaced regularly",
+      "D": "It can be used only as an individual area or room humidifier",
+      "E": "The salts that were in the water before atomisation and evaporation settle as white dust in rooms and ducts"
+    },
+    "correctAnswer": "E",
+    "explanation": "When atomized water droplets evaporate in air or rooms, dissolved minerals remain suspended and can deposit as white mineral dust on surfaces and ducts."
+  },
+  {
+    "number": 38,
+    "heading": "Humidification",
+    "question": "Which of the following is not a result of very low humidity?",
+    "options": {
+      "A": "Static electricity build-up",
+      "B": "Throat and nose membranes drying up",
+      "C": "Wood furniture and floor squeaks and crack",
+      "D": "At sufficiently high room temperatures people still feel cool",
+      "E": "Evaporation of moisture on the skin decreases"
+    },
+    "correctAnswer": "E",
+    "explanation": "Low relative humidity increases evaporation rate from skin (not decreases it), making people feel cooler at a given temperature and causing dry skin/membranes and static."
+  },
+  {
+    "number": 39,
+    "heading": "Humidification",
+    "question": "During sensible cooling:",
+    "options": {
+      "A": "Wet bulb temperature increases",
+      "B": "Relative humidity decreases",
+      "C": "Enthalpy increases",
+      "D": "Relative humidity increases",
+      "E": "Dew point temperature increases"
+    },
+    "correctAnswer": "D",
+    "explanation": "During sensible cooling (above dew point), temperature and enthalpy drop while moisture content stays constant, causing relative humidity to rise."
+  },
+  {
+    "number": 40,
+    "heading": "Humidification",
+    "question": "Air washers used in air conditioning systems achieve heating and humidification by:",
+    "options": {
+      "A": "Cooling the spray water to a temperature below the dew point of the entering air",
+      "B": "Heating the spray water to a temperature above the dry bulb temperature of the entering air",
+      "C": "Cooling the entering air below its dry bulb temperature",
+      "D": "Cooling the spray water to a temperature below the dry bulb temperature",
+      "E": "Heating the entering air above its dry bulb temperature"
+    },
+    "correctAnswer": "B",
+    "explanation": "Heating spray water above the entering air's dry-bulb temperature transfers heat and moisture from the warm spray to the airstream."
+  },
+  {
+    "number": 41,
+    "heading": "Fans for Air Distribution Systems",
+    "question": "Centrifugal fans are classified as:",
+    "options": {
+      "A": "Backward inclined with airfoil blades",
+      "B": "Backward inclined",
+      "C": "Forward curved",
+      "D": "Straight",
+      "E": "All of these are correct"
+    },
+    "correctAnswer": "E",
+    "explanation": "Centrifugal fan wheels are built with radial (straight), forward-curved, backward-inclined, or backward-inclined airfoil blades."
+  },
+  {
+    "number": 42,
+    "heading": "Fans for Air Distribution Systems",
+    "question": "Axial flow fans are classified as:",
+    "options": {
+      "A": "Centrifugal and turbine",
+      "B": "Tube axial and rotary positive displacement",
+      "C": "Vane axial and centrifugal",
+      "D": "Vane axial, tube axial, and propeller",
+      "E": "Centrifugal and propeller"
+    },
+    "correctAnswer": "D",
+    "explanation": "Axial flow fans move air parallel to the fan shaft axis and are classified as propeller, tube-axial, and vane-axial fans."
+  },
+  {
+    "number": 43,
+    "heading": "Fans for Air Distribution Systems",
+    "question": "Two fan wheels are rotating at the same speed One wheel has forward curved blades and the other has backward inclined blades. The velocity of the air leaving the forward curved blades is considerably higher for which of the following reasons?",
+    "options": {
+      "A": "The inclination of the blades in the forward curved fan increases the resultant force vector while the backward inclined blade inclination decreases the resultant vector",
+      "B": "The forward motion of the forward curved blades is higher",
+      "C": "The air resistance of the backward inclined blades is much lower",
+      "D": "The centrifugal force of the forward curved blades is higher",
+      "E": "All of the above"
+    },
+    "correctAnswer": "A",
+    "explanation": "Forward-curved blades tip in the direction of rotation, adding blade tip velocity to the air velocity vector for a higher discharge air velocity at the same wheel speed."
+  },
+  {
+    "number": 44,
+    "heading": "Fans for Air Distribution Systems",
+    "question": "The propeller axial flow fan:",
+    "options": {
+      "A": "Requires the least power at minimum air deliver",
+      "B": "Is used in ducted air distribution systems",
+      "C": "Is the least economical fan used to produce high capacity low pressure air",
+      "D": "Finds application in unit heaters, air-cooled condensers, and as an exhaust fan for ventilation purposes",
+      "E": "Is used in commercial air conditioning ducting"
+    },
+    "correctAnswer": "D",
+    "explanation": "Propeller fans move high air volumes at low static pressures and are widely used for space exhaust, unit heaters, and air-cooled heat exchangers/condensers."
+  },
+  {
+    "number": 45,
+    "heading": "Fans for Air Distribution Systems",
+    "question": "Static pressure exerted by air is measured by connecting a:",
+    "options": {
+      "A": "Bourdon tube pressure gauge to the air duct",
+      "B": "Manometer with the opening facing the air flow",
+      "C": "Manometer at right angles to the air duct",
+      "D": "Manometer to the fan",
+      "E": "Pressure gauge with the opening with the opening facing air flow"
+    },
+    "correctAnswer": "C",
+    "explanation": "Static pressure is measured perpendicular (at right angles) to the airflow direction using a flush wall tap or static pressure tube connected to a manometer."
+  },
+  {
+    "number": 46,
+    "heading": "Fans for Air Distribution Systems",
+    "question": "Axial flow fans:",
+    "options": {
+      "A": "Are quieter than centrifugal fans",
+      "B": "Are not the logical choice to move large volumes of air at low pressures",
+      "C": "Are the least economical fans used to produce high capacity, low pressure air movement",
+      "D": "Have maximum horsepower requirements at maximum or free air delivery",
+      "E": "Have minimum horsepower at maximum air delivery"
+    },
+    "correctAnswer": "E",
+    "explanation": "In axial flow fans, power demand reaches its minimum at free air delivery (zero static pressure) and increases as static pressure rises toward shutoff."
+  },
+  {
+    "number": 47,
+    "heading": "Fans for Air Distribution Systems",
+    "question": "Information found on the Fan curves does not include:",
+    "options": {
+      "A": "Static pressure",
+      "B": "Static Efficiency",
+      "C": "Air volume",
+      "D": "Dynamic pressure",
+      "E": "Horsepower"
+    },
+    "correctAnswer": "D",
+    "explanation": "Standard fan curves plot static pressure, brake horsepower, and static efficiency against air volume (CFM or m³/s)—not dynamic pressure."
+  },
+  {
+    "number": 48,
+    "heading": "Fans for Air Distribution Systems",
+    "question": "Fan performance curves are used by operators to:",
+    "options": {
+      "A": "Solve electrical problems",
+      "B": "Troubleshoot fan performance issues",
+      "C": "Maximum air flow systems",
+      "D": "Increase ventilation",
+      "E": "Prevent freezing"
+    },
+    "correctAnswer": "B",
+    "explanation": "Operators compare measured airflow and pressure against fan performance curves to diagnose airflow restrictions, belt slip, speed issues, or system resistance changes."
+  },
+  {
+    "number": 49,
+    "heading": "Fans for Air Distribution Systems",
+    "question": "Which of the following devices has a de-clutching feature?",
+    "options": {
+      "A": "A fluid drive",
+      "B": "An outlet damper control",
+      "C": "A V-belt drive",
+      "D": "A variable speed motor control",
+      "E": "A variable inlet vane control"
+    },
+    "correctAnswer": "A",
+    "explanation": "Fluid couplings (fluid drives) transmit torque hydraulically and can declutch/disconnect driven load smoothly when fluid is drained."
+  },
+  {
+    "number": 50,
+    "heading": "Fans for Air Distribution Systems",
+    "question": "Motors used on electrical fans are typically ______ above the needed brake power.",
+    "options": {
+      "A": "15 kW",
+      "B": "50%",
+      "C": "100%",
+      "D": "5 horsepower",
+      "E": "15%"
+    },
+    "correctAnswer": "E",
+    "explanation": "Electric fan motors are typically selected with a safety margin of around 15% above the required brake power to handle operating variations and startup."
+  },
+  {
+    "number": 51,
+    "heading": "Fans for Air Distribution Systems",
+    "question": "Which of the following statements about fan performance curves is false:",
+    "options": {
+      "A": "The curve is a plot of static pressure against air volume delivery",
+      "B": "The curve is a plot of horsepower against air volume delivery",
+      "C": "The curve range is from shutoff to free delivery",
+      "D": "The curve is a plot of static efficiency against air volume delivery",
+      "E": "They are plotted from theoretical calculations"
+    },
+    "correctAnswer": "E",
+    "explanation": "Fan performance curves are established from actual laboratory test measurements across operating points from shutoff (zero flow) to free delivery, rather than pure theory alone."
+  },
+  {
+    "number": 52,
+    "heading": "Fans for Air Distribution Systems",
+    "question": "Forward curved fans:",
+    "options": {
+      "A": "Are desirable when air handling units have two or more fans mounted on a common shaft",
+      "B": "Require larger size shafts than backward inclined fans",
+      "C": "Are quieter than backward inclined fans",
+      "D": "Are more desirable for large fans",
+      "E": "Operate at higher speeds than backward inclined fans"
+    },
+    "correctAnswer": "A",
+    "explanation": "Forward-curved fans have lower shaft/bearing stress and smooth low-speed characteristics suitable for multi-fan common-shaft arrangements in air handlers."
+  },
+  {
+    "number": 53,
+    "heading": "Fans for Air Distribution Systems",
+    "question": "The devices that are used to minimise vibration problems and premature wearing of the belts are called:",
+    "options": {
+      "A": "Fluid drives",
+      "B": "Direct drives",
+      "C": "Balanced sheaves",
+      "D": "V-belt drives",
+      "E": "Outlet damper controls"
+    },
+    "correctAnswer": "C",
+    "explanation": "Dynamically balanced sheaves (pulleys) reduce rotational unbalance, minimizing vibration and premature belt wear."
+  },
+  {
+    "number": 54,
+    "heading": "Fans for Air Distribution Systems",
+    "question": "The fan that discharges maximum air delivery at the lowest power requirement and is used mainly to produce large air movements at low pressures is the:",
+    "options": {
+      "A": "Radial blade fan",
+      "B": "Tube axial fan",
+      "C": "Propeller fan",
+      "D": "Forward curved blade fan",
+      "E": "Backward inclined blade fan"
+    },
+    "correctAnswer": "C",
+    "explanation": "Propeller fans deliver high airflow at low pressure with low power input for free or low-resistance air movement."
+  },
+  {
+    "number": 55,
+    "heading": "Fans for Air Distribution Systems",
+    "question": "The two general groups of fans are:",
+    "options": {
+      "A": "Positive displacement and axial flow",
+      "B": "Rotary positive displacement and centrifugal",
+      "C": "Reciprocating and centrifugal",
+      "D": "Reciprocating and axial flow",
+      "E": "Centrifugal and axial flow"
+    },
+    "correctAnswer": "E",
+    "explanation": "Air distribution fans are broadly grouped into centrifugal fans and axial flow fans."
+  },
+  {
+    "number": 56,
+    "heading": "Fans for Air Distribution Systems",
+    "question": "Velocity pressure exerted by the air is measured by connecting a:",
+    "options": {
+      "A": "Pressure gauge at right angles to the air duct",
+      "B": "Manometer to the fan",
+      "C": "Manometer at right angles to the air duct",
+      "D": "Manometer in the air duct with the inlet opening facing into the air flow and the outlet opening at right angles to the air duct",
+      "E": "Bourdon tube pressure gauge to the air duct"
+    },
+    "correctAnswer": "D",
+    "explanation": "Velocity pressure is the difference between total pressure (facing into airflow) and static pressure (perpendicular to airflow), measured with a Pitot/impact tap and static tap across a manometer."
+  },
+  {
+    "number": 57,
+    "heading": "Fans for Air Distribution Systems",
+    "question": "The group of fans that consist of a rotor or wheel having several radial blades, which are mounted on a shaft within the fan housing are called:",
+    "options": {
+      "A": "Axial flow fans",
+      "B": "Arched cage fans",
+      "C": "Centrifugal fans",
+      "D": "Both axial flow and centrifugal fans",
+      "E": "None of the above"
+    },
+    "correctAnswer": "C",
+    "explanation": "Centrifugal fans feature a bladed impeller/wheel inside a scroll housing that discharges air radially outward."
+  },
+  {
+    "number": 58,
+    "heading": "Fans for Air Distribution Systems",
+    "question": "When comparing the tube axial fan with the vane axial fan, the main difference between the two is the:",
+    "options": {
+      "A": "Noise output",
+      "B": "Size of the two units",
+      "C": "Location of the fan bearings",
+      "D": "Motion of the discharge air",
+      "E": "Location of the fans in the system"
+    },
+    "correctAnswer": "D",
+    "explanation": "Vane-axial fans include stationary guide vanes downstream/upstream of the impeller to straighten swirling discharge air into axial flow, unlike tube-axial fans."
+  },
+  {
+    "number": 59,
+    "heading": "Fans for Air Distribution Systems",
+    "question": "Backward inclined airfoil fans:",
+    "options": {
+      "A": "Have a lower initial cost than the plain backward inclined fan",
+      "B": "Are mostly used for high capacity, high pressure applications",
+      "C": "Are mostly used for low capacity, high pressure applications",
+      "D": "Are mostly used for high capacity, low pressure applications",
+      "E": "Are less efficient than the plain backward inclined fan"
+    },
+    "correctAnswer": "B",
+    "explanation": "Backward-inclined airfoil-bladed centrifugal fans offer high mechanical efficiency and are favored for high-capacity, higher-pressure commercial and industrial HVAC duties."
+  },
+  {
+    "number": 60,
+    "heading": "Fans for Air Distribution Systems",
+    "question": "Total pressure exerted by the air is the sum of:",
+    "options": {
+      "A": "Head pressure and suction pressure",
+      "B": "Head pressure and velocity pressure",
+      "C": "Head pressure, suction pressure, and velocity pressure",
+      "D": "Suction pressure and velocity pressure",
+      "E": "Static pressure and velocity pressure"
+    },
+    "correctAnswer": "E",
+    "explanation": "Total pressure (TP) at any point in a duct is the sum of static pressure (SP) and velocity pressure (VP)."
+  },
+  {
+    "number": 61,
+    "heading": "Ventilation and Air Filters",
+    "question": "Mechanical filters can be divided into two broad classes:",
+    "options": {
+      "A": "Rotating and stationary",
+      "B": "Throwaway and renewable",
+      "C": "Wet and dry",
+      "D": "Corrugated and smooth",
+      "E": "Dry and viscous"
+    },
+    "correctAnswer": "B",
+    "explanation": "Mechanical air filters are broadly classified into throwaway (disposable) filters and renewable filters (where media is cleaned or replaced on a roll/frame)."
+  },
+  {
+    "number": 62,
+    "heading": "Ventilation and Air Filters",
+    "question": "Electrostatic filters are highly efficient in the removal of:",
+    "options": {
+      "A": "Dust and pollen",
+      "B": "Lint",
+      "C": "Bacteria and spores",
+      "D": "Mists and fogs",
+      "E": "Fine dust, smoke and fumes"
+    },
+    "correctAnswer": "E",
+    "explanation": "Electronic/electrostatic air cleaners capture very small airborne particles such as fine dust, smoke, and fumes that ordinary mechanical filters miss."
+  },
+  {
+    "number": 63,
+    "heading": "Ventilation and Air Filters",
+    "question": "In duct sterilization used to maintain bacteria free air in hospitals is usually done with:",
+    "options": {
+      "A": "Activated carbon filters",
+      "B": "Injecting biocide",
+      "C": "Disposable filters",
+      "D": "Hepa filters",
+      "E": "Ultraviolet light"
+    },
+    "correctAnswer": "E",
+    "explanation": "Ultraviolet germicidal irradiation (UVGI / UV light) is commonly applied in ducts and critical spaces like hospitals to inactivate airborne bacteria and microorganisms."
+  },
+  {
+    "number": 64,
+    "heading": "Ventilation and Air Filters",
+    "question": "The advantage of a mechanical ventilation system is:",
+    "options": {
+      "A": "The system required no electrical power",
+      "B": "The system supplies a controlled amount of filtered and heated air",
+      "C": "There are no duct works required",
+      "D": "The entire system only required one fan",
+      "E": "The system generates its own heat"
+    },
+    "correctAnswer": "B",
+    "explanation": "Mechanical ventilation provides controlled outdoor airflow rates that can be filtered, heated, cooled, and distributed reliably regardless of weather or wind."
+  },
+  {
+    "number": 65,
+    "heading": "Ventilation and Air Filters",
+    "question": "Ventilation can be divided into two basic methods:",
+    "options": {
+      "A": "Mechanical and natural",
+      "B": "Natural and warmed air",
+      "C": "Natural and cold air",
+      "D": "Forced and mechanical",
+      "E": "Forced and natural"
+    },
+    "correctAnswer": "A",
+    "explanation": "Building ventilation methods fall into two basic categories: natural ventilation and mechanical ventilation."
+  },
+  {
+    "number": 66,
+    "heading": "Ventilation and Air Filters",
+    "question": "Mechanical ventilation can be divided into which types?",
+    "options": {
+      "A": "Natural air intake, mechanical exhaust",
+      "B": "Mechanical air intake, mechanical exhaust",
+      "C": "Mechanical air intake, natural exhaust",
+      "D": "All of these are correct",
+      "E": "None of these are correct"
+    },
+    "correctAnswer": "D",
+    "explanation": "Mechanical ventilation arrangements include mechanical supply with natural exhaust, natural supply with mechanical exhaust, and mechanical supply with mechanical exhaust."
+  },
+  {
+    "number": 67,
+    "heading": "Ventilation and Air Filters",
+    "question": "The disadvantage of a natural air intake, mechanical exhaust ventilation system is the intake air:",
+    "options": {
+      "A": "Is heated",
+      "B": "Volume is too low",
+      "C": "Has too much moisture",
+      "D": "Volume is too large",
+      "E": "Is neither filtered or heated"
+    },
+    "correctAnswer": "E",
+    "explanation": "When outside air enters naturally through openings/infiltration while air is mechanically exhausted, incoming air is unheated and unfiltered."
+  },
+  {
+    "number": 68,
+    "heading": "Ventilation and Air Filters",
+    "question": "Activated carbons are the most common way to absorb odors and other objectionable gases. The carbon will absorb these gases up to _____ of its own weight before it has to be replaced.",
+    "options": {
+      "A": "10%",
+      "B": "50%",
+      "C": "30%",
+      "D": "20%",
+      "E": "40%"
+    },
+    "correctAnswer": "D",
+    "explanation": "Activated carbon adsorbs gases and odors up to roughly 20% of its own weight before reaching saturation and requiring reactivation or replacement."
+  },
+  {
+    "number": 69,
+    "heading": "Ventilation and Air Filters",
+    "question": "A HEPA filter is capable of removing contaminants as small as:",
+    "options": {
+      "A": "99 micron",
+      "B": "0.3 mm",
+      "C": "30 micron",
+      "D": "5 micron",
+      "E": "0.3 micron"
+    },
+    "correctAnswer": "E",
+    "explanation": "HEPA (High-Efficiency Particulate Air) filters are rated to trap at least 99.97% of particles down to 0.3 microns in diameter."
+  },
+  {
+    "number": 70,
+    "heading": "Ventilation and Air Filters",
+    "question": "In a mechanical air intake, natural exhaust ventilation system, the pressure in the building is:",
+    "options": {
+      "A": "At atmospheric pressure",
+      "B": "Slightly above atmospheric pressure",
+      "C": "Slightly below atmospheric pressure",
+      "D": "Well above atmospheric pressure",
+      "E": "Well below atmospheric pressure"
+    },
+    "correctAnswer": "B",
+    "explanation": "Bringing air in mechanically while relying on natural exhaust creates slight positive static pressure inside the building relative to outdoors."
+  },
+  {
+    "number": 71,
+    "heading": "Ventilation and Air Filters",
+    "question": "Electronic air cleaners are divided into two of the following classes:\n1. Electrical centrifuge\n2. Electrostatic precipitators\n3. Electrode - mechanical\n4. Charged-media electronic air cleaners",
+    "options": {
+      "A": "1, 2",
+      "B": "3, 4",
+      "C": "2, 4",
+      "D": "1, 4",
+      "E": "1, 3"
+    },
+    "correctAnswer": "C",
+    "explanation": "Electronic air cleaners are classified into electrostatic precipitators (2) and charged-media electronic air cleaners (4)."
+  },
+  {
+    "number": 72,
+    "heading": "Ventilation and Air Filters",
+    "question": "Living organisms that must be removed from the air are:",
+    "options": {
+      "A": "Insects and pollen",
+      "B": "Pollen and spores",
+      "C": "Pollen and bacteria",
+      "D": "Bacteria and spores",
+      "E": "Bacteria and insects"
+    },
+    "correctAnswer": "D",
+    "explanation": "Biological/living airborne contaminants of concern in HVAC air cleaning include bacteria and fungal spores."
+  },
+  {
+    "number": 73,
+    "heading": "Ventilation and Air Filters",
+    "question": "Actual ventilation rates may vary per person from:",
+    "options": {
+      "A": "0.2 m³/m to 1.2 m³/min",
+      "B": "1.0 m³/min to 1.5 m³/min",
+      "C": "0.5 m³/min to 0.6 m³/min",
+      "D": "0.5 m³/min to 0.75 m³/min",
+      "E": "0.14 m³/min to 1.5 m³/min"
+    },
+    "correctAnswer": "E",
+    "explanation": "Standard ventilation rates per occupant typically range from about 0.14 m³/min up to 1.5 m³/min depending on space activity and occupancy guidelines."
+  },
+  {
+    "number": 74,
+    "heading": "Ventilation and Air Filters",
+    "question": "Ultraviolet light is used to remove _____ from the air.",
+    "options": {
+      "A": "Fine dust and smoke",
+      "B": "Mists and fog",
+      "C": "Bacteria and spores",
+      "D": "Lint",
+      "E": "Dust and pollen"
+    },
+    "correctAnswer": "C",
+    "explanation": "Ultraviolet (UV-C) light damages microbial DNA/RNA to neutralize living organisms such as bacteria and mold spores in airstreams."
+  },
+  {
+    "number": 75,
+    "heading": "Ventilation and Air Filters",
+    "question": "The majority of disposable dry filters are constructed using a:",
+    "options": {
+      "A": "Activated carbon",
+      "B": "Stainless steel",
+      "C": "High voltage frame",
+      "D": "Wire frame",
+      "E": "A permanent frame"
+    },
+    "correctAnswer": "D",
+    "explanation": "Disposable throwaway dry media filters commonly use a light wire or cardboard/metal support frame to hold the pleated or blanket filter media."
+  },
+  {
+    "number": 76,
+    "heading": "Ventilation and Air Filters",
+    "question": "Viscous filters are highly efficient in the removal of:",
+    "options": {
+      "A": "Bacteria and spores",
+      "B": "Fine dust, fumes, and smoke",
+      "C": "Dust and pollen",
+      "D": "Cooking odors",
+      "E": "Mists and fogs"
+    },
+    "correctAnswer": "C",
+    "explanation": "Viscous impingement filters coated with a sticky/viscous substance are effective at trapping heavier particulate matter like dust and pollen."
+  },
+  {
+    "number": 77,
+    "heading": "Ventilation and Air Filters",
+    "question": "Which one of the following air cleaning devices can be used for the removal of gases and vapor?",
+    "options": {
+      "A": "Air washers",
+      "B": "Electronic air cleaners",
+      "C": "Dry filters",
+      "D": "Activated alumina chemisorbent media",
+      "E": "Charcoal absorbers"
+    },
+    "correctAnswer": "E",
+    "explanation": "Activated charcoal (carbon) adsorbers capture gaseous contaminants, odors, and vapors onto their porous surface."
+  },
+  {
+    "number": 78,
+    "heading": "Ventilation and Air Filters",
+    "question": "The activated carbon used for absorbing odors can be sometimes reactivated by:",
+    "options": {
+      "A": "Charged with negative ions",
+      "B": "Charged with positive ions",
+      "C": "Heating",
+      "D": "Washing with water",
+      "E": "Cooling"
+    },
+    "correctAnswer": "C",
+    "explanation": "Adsorbed gases can sometimes be driven off by heating (thermal desorption/regeneration) to restore activated carbon capacity."
+  },
+  {
+    "number": 79,
+    "heading": "Ventilation and Air Filters",
+    "question": "Proper ventilation in a building is required to:",
+    "options": {
+      "A": "Increase the humidity",
+      "B": "Give proper lighting",
+      "C": "Prevent condensation on walls",
+      "D": "Prevent air circulation",
+      "E": "Reduce air flow"
+    },
+    "correctAnswer": "C",
+    "explanation": "Proper ventilation dilutes indoor moisture and stale air, helping prevent moisture buildup and condensation on cold interior surfaces and walls."
+  },
+  {
+    "number": 80,
+    "heading": "Ventilation and Air Filters",
+    "question": "Which of the following are the contaminants suspended in the air?\n1. Dust\n2. Smoke\n3. Fumes\n4. Insects\n5. Moisture",
+    "options": {
+      "A": "1, 2, 3, 4",
+      "B": "1, 3, 5",
+      "C": "1, 2, 5",
+      "D": "2, 3, 5",
+      "E": "3, 4, 5"
+    },
+    "correctAnswer": "A",
+    "explanation": "Suspended air contaminants in HVAC systems include dust (1), smoke (2), fumes (3), and insects (4)."
+  },
+  {
+    "number": 81,
+    "heading": "HVAC Duct Systems",
+    "question": "Which of the following is not a function of terminal air distribution devices?",
+    "options": {
+      "A": "To create local still pockets of air",
+      "B": "Provide adequate air motion",
+      "C": "Control or counteract the effects of conduction, convection and radiation",
+      "D": "Distribute the air to the spaces",
+      "E": "Provide uniform space temperatures"
+    },
+    "correctAnswer": "A",
+    "explanation": "Terminal air distribution devices (diffusers, grilles, registers) are designed to evenly distribute conditioned air, maintain uniform temperatures, and prevent stagnant air pockets."
+  },
+  {
+    "number": 82,
+    "heading": "HVAC Duct Systems",
+    "question": "Short radius elbows should be provided with what?",
+    "options": {
+      "A": "Positive lock dampers",
+      "B": "Turning vanes",
+      "C": "Mitre elbows",
+      "D": "Stiffeners",
+      "E": "Flexible connections"
+    },
+    "correctAnswer": "B",
+    "explanation": "Turning vanes are installed inside short-radius and square/miter elbows to guide airflow smoothly around the bend and minimize turbulence and pressure drop."
+  },
+  {
+    "number": 83,
+    "heading": "HVAC Duct Systems",
+    "question": "The main function of an air conditioning duct system is to:",
+    "options": {
+      "A": "Only transmit return air from the space to be conditioned",
+      "B": "Only transmit air to the refrigeration compressor",
+      "C": "Only transmit supply air from the air handling apparatus",
+      "D": "Transmit supply and return air between the air handling apparatus and the space to be conditioned",
+      "E": "Transmit air form the refrigeration compressor to the condenser"
+    },
+    "correctAnswer": "D",
+    "explanation": "An air conditioning duct system conveys conditioned supply air from the air-handling unit to occupied spaces and returns room air back to the air-handling apparatus."
+  },
+  {
+    "number": 84,
+    "heading": "HVAC Duct Systems",
+    "question": "Air louvers are:",
+    "options": {
+      "A": "Used in fresh air intake openings to minimise the amount of water and snow entering the air handling system",
+      "B": "Often used for mixing boxes",
+      "C": "Suited for two position damper operation",
+      "D": "Used as relief dampers",
+      "E": "Always used for fire and smoke dampers"
+    },
+    "correctAnswer": "A",
+    "explanation": "Outdoor air louvers feature angled blades at fresh air intakes to shed rain and snow while permitting intake airflow."
+  },
+  {
+    "number": 85,
+    "heading": "HVAC Duct Systems",
+    "question": "Supply air duct leakage loss calculations include:",
+    "options": {
+      "A": "10% leakage loss when some of the supply air duct is outside the conditioned space and some inside",
+      "B": "5% leakage loss when the supply air duct is outside the conditioned space",
+      "C": "10% leakage loss when the supply air duct is outside the conditioned space",
+      "D": "Losses from bare supply air ducts within the conditioned space",
+      "E": "20% leakage loss when the supply air duct is outside the conditioned space"
+    },
+    "correctAnswer": "C",
+    "explanation": "When supply air ductwork runs outside the conditioned space, standard load calculations assume a 10% supply air leakage loss."
+  },
+  {
+    "number": 86,
+    "heading": "HVAC Duct Systems",
+    "question": "When the entire supply air duct is outside the conditioned space there is a certain leakage This leakage must be calculated how?",
+    "options": {
+      "A": "It need not be considered in loss calculation",
+      "B": "It must be added to the calculated room specific latent humidity load",
+      "C": "An assumed 10% leakage must be added to the calculated room sensible heat load",
+      "D": "It must be subtracted from the return air duct leakage",
+      "E": "It must be added to the return air duct leakage"
+    },
+    "correctAnswer": "C",
+    "explanation": "If the entire supply duct is located outside the conditioned zone, an assumed 10% leakage allowance is added to the calculated room sensible heat load."
+  },
+  {
+    "number": 87,
+    "heading": "HVAC Duct Systems",
+    "question": "Semi-rigid fibrous glass blankets attached to the insides of the ducts are in place to mainly serve which function?",
+    "options": {
+      "A": "To stop leakage in the seams of the duct work",
+      "B": "To insulate",
+      "C": "To restrict spread of smoke",
+      "D": "To act as a fire retardant",
+      "E": "To attenuate airborne noises"
+    },
+    "correctAnswer": "E",
+    "explanation": "Internal semi-rigid fibrous glass acoustic duct liner absorbs fan and airflow noise transmitted through the ductwork."
+  },
+  {
+    "number": 88,
+    "heading": "HVAC Duct Systems",
+    "question": "A mixing box is an example of which kind of damper?",
+    "options": {
+      "A": "A manual damper",
+      "B": "A modulating damper",
+      "C": "A louver",
+      "D": "A relief damper",
+      "E": "A two-position damper"
+    },
+    "correctAnswer": "B",
+    "explanation": "Mixing boxes use interconnected modulating dampers to continuously proportion outside air and return air streams to achieve the desired mixed air temperature."
+  },
+  {
+    "number": 89,
+    "heading": "HVAC Duct Systems",
+    "question": "Materials used in sheet metal ducts are:",
+    "options": {
+      "A": "Only copper",
+      "B": "Only aluminium",
+      "C": "Galvanised or black steel, aluminium, copper, and stainless steel",
+      "D": "Only galvanised or black steel",
+      "E": "Only stainless steel"
+    },
+    "correctAnswer": "C",
+    "explanation": "Sheet metal ductwork is fabricated from galvanized steel, black steel, aluminum, copper, or stainless steel depending on corrosion, hygiene, and pressure requirements."
+  },
+  {
+    "number": 90,
+    "heading": "HVAC Duct Systems",
+    "question": "Parallel blade dampers:",
+    "options": {
+      "A": "Are used only in small sizes with low velocity air",
+      "B": "Are not suited for two position damper operation",
+      "C": "Are used when modulation of air flow is required",
+      "D": "Have blades linked so adjacent blades rotate in opposite directions",
+      "E": "Are often used on mixing boxes where air must be mixed to avoid stratification"
+    },
+    "correctAnswer": "E",
+    "explanation": "Parallel blade dampers deflect airstreams toward one another when partially open, making them effective in mixing boxes to blend warm and cold airstreams and prevent stratification."
+  },
+  {
+    "number": 91,
+    "heading": "HVAC Duct Systems",
+    "question": "Damper designs include:",
+    "options": {
+      "A": "Only opposed blade types",
+      "B": "Opposed blade, parallel blade, and single blade types",
+      "C": "Only single blade types",
+      "D": "Only parallel blade types",
+      "E": "None of the above"
+    },
+    "correctAnswer": "B",
+    "explanation": "HVAC dampers are manufactured in three primary blade configurations: single-blade, parallel-blade, and opposed-blade designs."
+  },
+  {
+    "number": 92,
+    "heading": "HVAC Duct Systems",
+    "question": "Ducts of large dimensions must be diagonally creased for what reason?",
+    "options": {
+      "A": "To decrease air friction in the duct work",
+      "B": "To decrease duct weight",
+      "C": "To increase air velocity",
+      "D": "To provide stiffness",
+      "E": "To allow gradual duct size change"
+    },
+    "correctAnswer": "D",
+    "explanation": "Large flat sheet metal duct panels are diagonally creased (cross-broken) to add structural rigidity and prevent vibration or 'oil-canning' noise."
+  },
+  {
+    "number": 93,
+    "heading": "HVAC Duct Systems",
+    "question": "A ventilation system leading from a fume hood in a chemistry lab would have which duct material used for its ductwork?",
+    "options": {
+      "A": "Cement asbestos",
+      "B": "Fiberglass",
+      "C": "Black steel sheet metal",
+      "D": "Galvanised steel sheet metal",
+      "E": "Aluminium sheet metal"
+    },
+    "correctAnswer": "A",
+    "explanation": "Historically, cement-asbestos (transite) ductwork was specified in chemical laboratory fume hood exhausts for high corrosion and fire resistance against chemical vapors."
+  },
+  {
+    "number": 94,
+    "heading": "HVAC Duct Systems",
+    "question": "Medium and high pressure duct systems require less space than low pressure duct systems, but this feature is partly offset by:",
+    "options": {
+      "A": "More costly fabrication and installation of ductwork",
+      "B": "Higher first cost for special equipment is required to reduce the air velocity before distribution to the air space",
+      "C": "Costly special control devices and costly noise suppressing devices",
+      "D": "Higher operating cost and higher initial cost of air handling apparatus",
+      "E": "All of these are correct"
+    },
+    "correctAnswer": "E",
+    "explanation": "Medium- and high-pressure duct systems save building shaft/ceiling space, but incur higher fabrication costs, higher fan energy costs, and require terminal pressure-reducing/attenuating boxes."
+  },
+  {
+    "number": 95,
+    "heading": "HVAC Duct Systems",
+    "question": "Return air duct leakage calculations include:",
+    "options": {
+      "A": "3% seepage if the return air duct is outside the conditioned space",
+      "B": "10% leakage if the return air duct is inside the conditioned space",
+      "C": "5% seepage if the return air duct is outside the conditioned space",
+      "D": "3% leakage if the return air duct is inside the conditioned space",
+      "E": "3% seepage if the return air duct is both inside and outside the conditioned space"
+    },
+    "correctAnswer": "A",
+    "explanation": "Standard duct leakage allowances include 3% outward/inward seepage when return air ductwork passes outside the conditioned space."
+  },
+  {
+    "number": 96,
+    "heading": "HVAC Duct Systems",
+    "question": "Relief dampers:",
+    "options": {
+      "A": "Allow air mixing",
+      "B": "Are the same as bypass dampers",
+      "C": "Are the same as face dampers",
+      "D": "Allow air flow in both directions",
+      "E": "Allow air flow in one direction only"
+    },
+    "correctAnswer": "E",
+    "explanation": "Relief (barometric) dampers act as backdraft dampers that open under positive pressure to allow airflow in one direction only while preventing reverse flow."
+  },
+  {
+    "number": 97,
+    "heading": "HVAC Duct Systems",
+    "question": "Dampers in air handling systems may only be:",
+    "options": {
+      "A": "Manual and modulating",
+      "B": "Modulating",
+      "C": "Two position",
+      "D": "Manual and two position",
+      "E": "Modulating, manual and two position"
+    },
+    "correctAnswer": "E",
+    "explanation": "HVAC dampers are categorized operationally as manual (balancing), two-position (open/closed isolation), or modulating (proportional control)."
+  },
+  {
+    "number": 98,
+    "heading": "HVAC Duct Systems",
+    "question": "The purpose of dampers in an air handling system is to:",
+    "options": {
+      "A": "Control the flow of air",
+      "B": "Regulate the fire in heating boilers",
+      "C": "Control the flow of water in a hot water heating system",
+      "D": "Control the flow of cooling water in a system",
+      "E": "Regulate refrigeration compressor speed"
+    },
+    "correctAnswer": "A",
+    "explanation": "Dampers are movable plates or louvers installed inside ductwork or air handlers to regulate, balance, or shut off airflow."
+  },
+  {
+    "number": 99,
+    "heading": "HVAC Duct Systems",
+    "question": "The function of a check valve is similar to the function of which type of damper?",
+    "options": {
+      "A": "A two-position damper",
+      "B": "A louver",
+      "C": "A manual damper",
+      "D": "A relief damper",
+      "E": "A modulating damper"
+    },
+    "correctAnswer": "D",
+    "explanation": "A relief (backdraft) damper functions like a check valve in piping, permitting one-way flow and closing automatically to block backflow."
+  },
+  {
+    "number": 100,
+    "heading": "HVAC Duct Systems",
+    "question": "Fibreglass ducts are used:",
+    "options": {
+      "A": "In high pressure systems",
+      "B": "To handle air with high moisture levels or oil and grease",
+      "C": "Where its heavy weight is not a problem",
+      "D": "In some low pressure systems",
+      "E": "Where high strength is required"
+    },
+    "correctAnswer": "D",
+    "explanation": "Preformed fiberglass duct board is lightweight and acoustically absorbent, making it suitable for some low-pressure HVAC systems where moisture or grease is not present."
+  },
+  {
+    "number": 101,
+    "heading": "Types of Coils and Operation",
+    "question": "Steam coils with a short tube length of 1.1 m or less are:",
+    "options": {
+      "A": "Less likely to freeze if the steam trap is properly chosen and the coil is properly piped",
+      "B": "Not recommended because they are more likely to freeze",
+      "C": "More likely to freeze, even if the steam trap is properly chosen",
+      "D": "More likely to freeze, even if the coil is properly piped and sloped",
+      "E": "Less likely to freeze regardless of steam trap choice and coil piping"
+    },
+    "correctAnswer": "A",
+    "explanation": "Short steam coil tubes (1.1 m or less) have less temperature drop across their length and resist freezing well when properly trapped, pitched, and piped."
+  },
+  {
+    "number": 102,
+    "heading": "Types of Coils and Operation",
+    "question": "The purpose of the flow switch or sail switch used with hot water coils is to:",
+    "options": {
+      "A": "Stop the fan and close the outside air dampers if the low limit temperature controller malfunctions or the heat source fails",
+      "B": "Increase the hot water flow through the coil if the outside air temperature is too low",
+      "C": "Open the outside air dampers wide when the outside air temperature rises",
+      "D": "Close the outside air dampers and stop the fan if the flow of water is interrupted due to pump failure or closing of the hand valves",
+      "E": "Increase the heat source temperature if the outside air temperature decreases"
+    },
+    "correctAnswer": "D",
+    "explanation": "Flow/sail switches detect water flow in the coil circuit and trip the fan and close outside air dampers if flow is lost due to pump failure or closed isolation valves."
+  },
+  {
+    "number": 103,
+    "heading": "Types of Coils and Operation",
+    "question": "The use of ethylene glycol solution will result in which of the following:\n1. Lower heat transfer rate\n2. Better protection against freezing\n3. Increased friction losses in the coil and piping\n4. The requirement of a larger pump with more horsepower",
+    "options": {
+      "A": "1, 2, 3, 4",
+      "B": "1, 3",
+      "C": "2, 4",
+      "D": "3",
+      "E": "1, 4"
+    },
+    "correctAnswer": "A",
+    "explanation": "Adding ethylene glycol increases fluid viscosity and lowers specific heat capacity, reducing heat transfer rates, increasing pressure drop/friction, and requiring larger pump power for freeze protection."
+  },
+  {
+    "number": 104,
+    "heading": "Types of Coils and Operation",
+    "question": "Steam coils:",
+    "options": {
+      "A": "Are installed exactly the same as are glycol coils",
+      "B": "Do not require a vacuum breaker",
+      "C": "Do not require air venting",
+      "D": "Should be installed with tubes in a vertical position to ensure positive condensate drainage",
+      "E": "When installed in the horizontal position, do not have to be pitched toward the return"
+    },
+    "correctAnswer": "D",
+    "explanation": "Vertical tube orientation in steam coils promotes positive, unimpeded gravity drainage of condensate away from freezing air streams."
+  },
+  {
+    "number": 105,
+    "heading": "Types of Coils and Operation",
+    "question": "Air vents are:",
+    "options": {
+      "A": "Not required anywhere if a F & T trap is used at the steam coil",
+      "B": "Not required on the steam mains if an inverted bucket steam trap is used at the steam coil",
+      "C": "Not required when an inverted bucket steam trap is used",
+      "D": "Required only with hot water coils",
+      "E": "Not required at the steam coil if a float and thermostatic (F & T) trap is used at the steam coil with an atmospheric return and the steam main is adequately vented"
+    },
+    "correctAnswer": "E",
+    "explanation": "A float and thermostatic (F & T) trap continuously vents air and non-condensables at the coil when discharging to an atmospheric return and the main is properly vented."
+  },
+  {
+    "number": 106,
+    "heading": "Types of Coils and Operation",
+    "question": "The inverted bucket steam trap is:",
+    "options": {
+      "A": "Recommended when condensate flows by gravity into a return main at atmospheric pressure",
+      "B": "Used when the flow is modulated",
+      "C": "Used when the coil steam pressure is lower than 172 kPa or 25 psig",
+      "D": "Used when the coil steam pressure is higher than 172 kPa or 25 psig",
+      "E": "More expensive than the F & T trap"
+    },
+    "correctAnswer": "D",
+    "explanation": "Inverted bucket traps handle higher steam pressures (typically above 172 kPa / 25 psig) and resist water hammer, whereas F & T traps excel at low-pressure modulating coils."
+  },
+  {
+    "number": 107,
+    "heading": "Types of Coils and Operation",
+    "question": "It is good design practice to select a steam coil size so that:",
+    "options": {
+      "A": "It is twice the size that is required to handle the heating load",
+      "B": "At least 80% of the coil capacity is needed when the air temperature at the coil inlet is -1°C",
+      "C": "At least 40% of the coil capacity is used when the air temperature entering the coil is -1°C",
+      "D": "At least 10% of the coil capacity is needed when the air temperature at the coil inlet is -5°C",
+      "E": "100% of the coil capacity is needed when the air temperature entering the coil is -1°C"
+    },
+    "correctAnswer": "C",
+    "explanation": "Sizing a steam coil so that roughly 40% of capacity is utilized at -1°C entering air prevents gross oversizing and helps maintain steam velocity/trapping stability at light loads."
+  },
+  {
+    "number": 108,
+    "heading": "Types of Coils and Operation",
+    "question": "Glycol coils using ethylene glycol:",
+    "options": {
+      "A": "Do not use steam-glycol converters as their heat source",
+      "B": "Are used only for heating purposes and are not used for cooling purposes",
+      "C": "Use direct fired boilers as their heat source",
+      "D": "Give reasonable heat transfer efficiency at low glycol velocity",
+      "E": "Are not recommended for use in heating and air conditioning systems in the food industry"
+    },
+    "correctAnswer": "E",
+    "explanation": "Ethylene glycol is toxic and not recommended for HVAC systems in food processing/handling areas where accidental leaks could contaminate food (propylene glycol is preferred instead)."
+  },
+  {
+    "number": 109,
+    "heading": "Types of Coils and Operation",
+    "question": "Steam coil piping and trapping:",
+    "options": {
+      "A": "Only handles steam and non-condensable gases",
+      "B": "Can be supported directly by the coils",
+      "C": "Is the same for hot water and glycol coils",
+      "D": "Are installed in the horizontal position whenever possible",
+      "E": "Differs from the hot water and glycol coil because it carries four fluids: steam, air, water, and non-condensable gases"
+    },
+    "correctAnswer": "E",
+    "explanation": "Steam coil piping must manage steam, condensate water, air, and non-condensable gases simultaneously, unlike single-phase water or glycol coils."
+  },
+  {
+    "number": 110,
+    "heading": "Types of Coils and Operation",
+    "question": "The flow arrangement best suited for hot water coils used to heat sub-freezing air is:",
+    "options": {
+      "A": "The half serpentine",
+      "B": "The parallel flow arrangement because it gives better protection against freezing",
+      "C": "One in which the cold air enters the coil where the coldest water is flowing",
+      "D": "The triple bypass flow arrangement",
+      "E": "The counter flow arrangement because it is more efficient"
+    },
+    "correctAnswer": "B",
+    "explanation": "Parallel flow exposes the coldest incoming air to the hottest entering water first, giving superior freeze protection compared to counter flow when heating sub-freezing air."
+  },
+  {
+    "number": 111,
+    "heading": "Types of Coils and Operation",
+    "question": "Which of the following steam traps are preferred for use with steam coils operating at low and medium steam pressure?",
+    "options": {
+      "A": "Dynamic",
+      "B": "Thermostatic only",
+      "C": "Inverted bucket",
+      "D": "F & T trap (float and thermostatic trap)",
+      "E": "None of the above"
+    },
+    "correctAnswer": "D",
+    "explanation": "Float and thermostatic (F & T) traps provide continuous condensate discharge and air venting, making them preferred for low- and medium-pressure steam heating coils."
+  },
+  {
+    "number": 112,
+    "heading": "Types of Coils and Operation",
+    "question": "The purpose of the \"freeze-stat\" temperature controller used with hot water coils is to:",
+    "options": {
+      "A": "Open the outside air dampers wide when the outside air temperature rises",
+      "B": "Increase the hot water flow through the coil if outside air temperature is too low",
+      "C": "Close the outside air dampers and stop the fan if the heat source fails or the low limit temperature controller malfunctions",
+      "D": "Increase the heat source temperature if the outside air temperature decreases",
+      "E": "Increase the fan output if the return air temperature is too low"
+    },
+    "correctAnswer": "C",
+    "explanation": "A freeze-stat (low-limit thermostat) acts as a safety shutdown device that closes outdoor air dampers and stops the fan if coil/air temperatures drop dangerously low."
+  },
+  {
+    "number": 113,
+    "heading": "Types of Coils and Operation",
+    "question": "In a hot water coil, which of the following is not included for providing a good guideline for the correct application of the system with minimal possibility of freeze-up?",
+    "options": {
+      "A": "Positive air venting of the coil is essential",
+      "B": "The water velocity should exceed 0.9 m/s",
+      "C": "A constant flow of water should be fed to the coil",
+      "D": "The air velocity should exceed 10 m/s",
+      "E": "The water temperature should be maintained at a reasonable pre-set temperature"
+    },
+    "correctAnswer": "D",
+    "explanation": "High water velocity (>0.9 m/s), continuous flow, proper venting, and adequate water temperature prevent freeze-ups; air velocity above 10 m/s is not a freeze-prevention guideline (and can cause water carryover/noise)."
+  },
+  {
+    "number": 114,
+    "heading": "Types of Coils and Operation",
+    "question": "To prevent freezing of the steam coil when steam pressure at the coil inlet is too low or is lost:",
+    "options": {
+      "A": "A two-position steam control valve is installed at the coil inlet",
+      "B": "The fan output is increased",
+      "C": "A second preheat coil is installed at the outside air inlet",
+      "D": "Provisions are made to stop the fan and close the outdoor air dampers",
+      "E": "A modulating steam control valve is installed at the coil inlet"
+    },
+    "correctAnswer": "D",
+    "explanation": "If coil steam pressure drops or is lost in freezing weather, stopping the supply fan and closing outdoor dampers prevents cold air from freezing the coil tubes."
+  },
+  {
+    "number": 115,
+    "heading": "Types of Coils and Operation",
+    "question": "Which of the following statements about vacuum breakers is false?",
+    "options": {
+      "A": "Check valves used as vacuum breakers may be left open to the atmosphere",
+      "B": "They are used to prevent freeze-ups caused by negative pressure in the coil",
+      "C": "The vacuum breaker must be installed before the control valve and as near as possible to the outlet connection of the coil",
+      "D": "Vacuum breakers are essential for satisfactory functioning of the steam trap",
+      "E": "Check valves used as vacuum breakers may be connected to the return header"
+    },
+    "correctAnswer": "C",
+    "explanation": "A vacuum breaker must be installed on the return/condensate side (after the coil outlet, not before the steam control valve) to admit air and break vacuum so condensate can drain."
+  },
+  {
+    "number": 116,
+    "heading": "Types of Coils and Operation",
+    "question": "Which of the following is not a cause of freezing in hot water coils?",
+    "options": {
+      "A": "Failure of the heat source",
+      "B": "Very high circulating water velocity",
+      "C": "Failure of the circulating pump",
+      "D": "Poor air venting of the coil",
+      "E": "Very low circulating water velocity"
+    },
+    "correctAnswer": "B",
+    "explanation": "High circulating water velocity promotes turbulent heat transfer and prevents stagnation, so it does not cause coil freezing (unlike low/no flow, heat loss, or air binding)."
+  },
+  {
+    "number": 117,
+    "heading": "Types of Coils and Operation",
+    "question": "A modulating control valve:",
+    "options": {
+      "A": "Is not used to control steam coils at any air inlet temperature",
+      "B": "Is used for steam coils where the condensate is lifted to an overhead return",
+      "C": "Can be used to control steam coils when the entering air temperature is above 1.5°C",
+      "D": "Can be oversized",
+      "E": "Is used for steam coils when the entering air temperature is below 1.5°C"
+    },
+    "correctAnswer": "C",
+    "explanation": "Modulating steam control valves are generally acceptable when entering air temperatures are above about 1.5°C, whereas below 1.5°C full-steam or face-and-bypass control is favored to prevent partial-load freezing."
+  },
+  {
+    "number": 118,
+    "heading": "Types of Coils and Operation",
+    "question": "The greatest fears in hot water coil installations handling subfreezing air are:\n1. Pipe expansively\n2. Outside air temperature being too low\n3. The failure of the circulating pump\n4. Water viscosity being too high\n5. The failure of the heat source",
+    "options": {
+      "A": "3, 5",
+      "B": "1, 2, 3",
+      "C": "3",
+      "D": "1, 4, 5",
+      "E": "1, 2, 4"
+    },
+    "correctAnswer": "A",
+    "explanation": "The primary operational hazards for water coils handling sub-freezing air are loss of circulating water flow (pump failure, 3) and loss of heat supply (heat source failure, 5)."
+  },
+  {
+    "number": 119,
+    "heading": "Types of Coils and Operation",
+    "question": "Steam coils with long tube lengths:",
+    "options": {
+      "A": "Are less likely to freeze than steam coils with short tube lengths",
+      "B": "Are not likely to freeze at any temperature",
+      "C": "Have the greatest freezing problems at extremely low temperatures such as -35°C",
+      "D": "Have freezing problems at any temperature",
+      "E": "Have the greatest freezing problems at temperatures of about -2°C to -1°C"
+    },
+    "correctAnswer": "E",
+    "explanation": "Long steam coil tubes experience greater temperature drop and slower condensate velocity near light heating loads around -2°C to -1°C, where partial condensing can cause freezing."
+  },
+  {
+    "number": 120,
+    "heading": "Types of Coils and Operation",
+    "question": "Which of the following is not an installation recommendation for steam traps?",
+    "options": {
+      "A": "Locate the steam trap so that its outlet is at least 300 mm above the coil return connection",
+      "B": "Trap each coil separately",
+      "C": "Base steam trap selection on the pressure difference across the trap and a minimum capacity corresponding to three times the coil condensate rate",
+      "D": "Drip the steam supply main through a steam trap into the return condensate main",
+      "E": "Install a strainer near the inlet of each trap"
+    },
+    "correctAnswer": "A",
+    "explanation": "Steam traps must be installed below the coil return outlet to drain by gravity—locating the trap outlet 300 mm above the coil return connection would trap condensate inside the coil."
+  }
+]

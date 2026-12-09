@@ -1,0 +1,282 @@
+[
+  {
+    "number": 1,
+    "heading": "Fans for Air Distribution Systems",
+    "question": "Centrifugal fans are classified as:",
+    "options": {
+      "A": "Backward inclined with airfoil blades",
+      "B": "Backward inclined",
+      "C": "Forward curved",
+      "D": "Straight",
+      "E": "All of these are correct"
+    },
+    "correctAnswer": "E",
+    "explanation": "Centrifugal fan wheels are built with radial (straight), forward-curved, backward-inclined, or backward-inclined airfoil blades."
+  },
+  {
+    "number": 2,
+    "heading": "Fans for Air Distribution Systems",
+    "question": "Axial flow fans are classified as:",
+    "options": {
+      "A": "Centrifugal and turbine",
+      "B": "Tube axial and rotary positive displacement",
+      "C": "Vane axial and centrifugal",
+      "D": "Vane axial, tube axial, and propeller",
+      "E": "Centrifugal and propeller"
+    },
+    "correctAnswer": "D",
+    "explanation": "Axial flow fans move air parallel to the fan shaft axis and are classified as propeller, tube-axial, and vane-axial fans."
+  },
+  {
+    "number": 3,
+    "heading": "Fans for Air Distribution Systems",
+    "question": "Two fan wheels are rotating at the same speed One wheel has forward curved blades and the other has backward inclined blades. The velocity of the air leaving the forward curved blades is considerably higher for which of the following reasons?",
+    "options": {
+      "A": "The inclination of the blades in the forward curved fan increases the resultant force vector while the backward inclined blade inclination decreases the resultant vector",
+      "B": "The forward motion of the forward curved blades is higher",
+      "C": "The air resistance of the backward inclined blades is much lower",
+      "D": "The centrifugal force of the forward curved blades is higher",
+      "E": "All of the above"
+    },
+    "correctAnswer": "A",
+    "explanation": "Forward-curved blades tip in the direction of rotation, adding blade tip velocity to the air velocity vector for a higher discharge air velocity at the same wheel speed."
+  },
+  {
+    "number": 4,
+    "heading": "Fans for Air Distribution Systems",
+    "question": "The propeller axial flow fan:",
+    "options": {
+      "A": "Requires the least power at minimum air deliver",
+      "B": "Is used in ducted air distribution systems",
+      "C": "Is the least economical fan used to produce high capacity low pressure air",
+      "D": "Finds application in unit heaters, air-cooled condensers, and as an exhaust fan for ventilation purposes",
+      "E": "Is used in commercial air conditioning ducting"
+    },
+    "correctAnswer": "D",
+    "explanation": "Propeller fans move high air volumes at low static pressures and are widely used for space exhaust, unit heaters, and air-cooled heat exchangers/condensers."
+  },
+  {
+    "number": 5,
+    "heading": "Fans for Air Distribution Systems",
+    "question": "Static pressure exerted by air is measured by connecting a:",
+    "options": {
+      "A": "Bourdon tube pressure gauge to the air duct",
+      "B": "Manometer with the opening facing the air flow",
+      "C": "Manometer at right angles to the air duct",
+      "D": "Manometer to the fan",
+      "E": "Pressure gauge with the opening with the opening facing air flow"
+    },
+    "correctAnswer": "C",
+    "explanation": "Static pressure is measured perpendicular (at right angles) to the airflow direction using a flush wall tap or static pressure tube connected to a manometer."
+  },
+  {
+    "number": 6,
+    "heading": "Fans for Air Distribution Systems",
+    "question": "Axial flow fans:",
+    "options": {
+      "A": "Are quieter than centrifugal fans",
+      "B": "Are not the logical choice to move large volumes of air at low pressures",
+      "C": "Are the least economical fans used to produce high capacity, low pressure air movement",
+      "D": "Have maximum horsepower requirements at maximum or free air delivery",
+      "E": "Have minimum horsepower at maximum air delivery"
+    },
+    "correctAnswer": "E",
+    "explanation": "In axial flow fans, power demand reaches its minimum at free air delivery (zero static pressure) and increases as static pressure rises toward shutoff."
+  },
+  {
+    "number": 7,
+    "heading": "Fans for Air Distribution Systems",
+    "question": "Information found on the Fan curves does not include:",
+    "options": {
+      "A": "Static pressure",
+      "B": "Static Efficiency",
+      "C": "Air volume",
+      "D": "Dynamic pressure",
+      "E": "Horsepower"
+    },
+    "correctAnswer": "D",
+    "explanation": "Standard fan curves plot static pressure, brake horsepower, and static efficiency against air volume (CFM or m³/s)—not dynamic pressure."
+  },
+  {
+    "number": 8,
+    "heading": "Fans for Air Distribution Systems",
+    "question": "Fan performance curves are used by operators to:",
+    "options": {
+      "A": "Solve electrical problems",
+      "B": "Troubleshoot fan performance issues",
+      "C": "Maximum air flow systems",
+      "D": "Increase ventilation",
+      "E": "Prevent freezing"
+    },
+    "correctAnswer": "B",
+    "explanation": "Operators compare measured airflow and pressure against fan performance curves to diagnose airflow restrictions, belt slip, speed issues, or system resistance changes."
+  },
+  {
+    "number": 9,
+    "heading": "Fans for Air Distribution Systems",
+    "question": "Which of the following devices has a de-clutching feature?",
+    "options": {
+      "A": "A fluid drive",
+      "B": "An outlet damper control",
+      "C": "A V-belt drive",
+      "D": "A variable speed motor control",
+      "E": "A variable inlet vane control"
+    },
+    "correctAnswer": "A",
+    "explanation": "Fluid couplings (fluid drives) transmit torque hydraulically and can declutch/disconnect driven load smoothly when fluid is drained."
+  },
+  {
+    "number": 10,
+    "heading": "Fans for Air Distribution Systems",
+    "question": "Motors used on electrical fans are typically ______ above the needed brake power.",
+    "options": {
+      "A": "15 kW",
+      "B": "50%",
+      "C": "100%",
+      "D": "5 horsepower",
+      "E": "15%"
+    },
+    "correctAnswer": "E",
+    "explanation": "Electric fan motors are typically selected with a safety margin of around 15% above the required brake power to handle operating variations and startup."
+  },
+  {
+    "number": 11,
+    "heading": "Fans for Air Distribution Systems",
+    "question": "Which of the following statements about fan performance curves is false:",
+    "options": {
+      "A": "The curve is a plot of static pressure against air volume delivery",
+      "B": "The curve is a plot of horsepower against air volume delivery",
+      "C": "The curve range is from shutoff to free delivery",
+      "D": "The curve is a plot of static efficiency against air volume delivery",
+      "E": "They are plotted from theoretical calculations"
+    },
+    "correctAnswer": "E",
+    "explanation": "Fan performance curves are established from actual laboratory test measurements across operating points from shutoff (zero flow) to free delivery, rather than pure theory alone."
+  },
+  {
+    "number": 12,
+    "heading": "Fans for Air Distribution Systems",
+    "question": "Forward curved fans:",
+    "options": {
+      "A": "Are desirable when air handling units have two or more fans mounted on a common shaft",
+      "B": "Require larger size shafts than backward inclined fans",
+      "C": "Are quieter than backward inclined fans",
+      "D": "Are more desirable for large fans",
+      "E": "Operate at higher speeds than backward inclined fans"
+    },
+    "correctAnswer": "A",
+    "explanation": "Forward-curved fans have lower shaft/bearing stress and smooth low-speed characteristics suitable for multi-fan common-shaft arrangements in air handlers."
+  },
+  {
+    "number": 13,
+    "heading": "Fans for Air Distribution Systems",
+    "question": "The devices that are used to minimise vibration problems and premature wearing of the belts are called:",
+    "options": {
+      "A": "Fluid drives",
+      "B": "Direct drives",
+      "C": "Balanced sheaves",
+      "D": "V-belt drives",
+      "E": "Outlet damper controls"
+    },
+    "correctAnswer": "C",
+    "explanation": "Dynamically balanced sheaves (pulleys) reduce rotational unbalance, minimizing vibration and premature belt wear."
+  },
+  {
+    "number": 14,
+    "heading": "Fans for Air Distribution Systems",
+    "question": "The fan that discharges maximum air delivery at the lowest power requirement and is used mainly to produce large air movements at low pressures is the:",
+    "options": {
+      "A": "Radial blade fan",
+      "B": "Tube axial fan",
+      "C": "Propeller fan",
+      "D": "Forward curved blade fan",
+      "E": "Backward inclined blade fan"
+    },
+    "correctAnswer": "C",
+    "explanation": "Propeller fans deliver high airflow at low pressure with low power input for free or low-resistance air movement."
+  },
+  {
+    "number": 15,
+    "heading": "Fans for Air Distribution Systems",
+    "question": "The two general groups of fans are:",
+    "options": {
+      "A": "Positive displacement and axial flow",
+      "B": "Rotary positive displacement and centrifugal",
+      "C": "Reciprocating and centrifugal",
+      "D": "Reciprocating and axial flow",
+      "E": "Centrifugal and axial flow"
+    },
+    "correctAnswer": "E",
+    "explanation": "Air distribution fans are broadly grouped into centrifugal fans and axial flow fans."
+  },
+  {
+    "number": 16,
+    "heading": "Fans for Air Distribution Systems",
+    "question": "Velocity pressure exerted by the air is measured by connecting a:",
+    "options": {
+      "A": "Pressure gauge at right angles to the air duct",
+      "B": "Manometer to the fan",
+      "C": "Manometer at right angles to the air duct",
+      "D": "Manometer in the air duct with the inlet opening facing into the air flow and the outlet opening at right angles to the air duct",
+      "E": "Bourdon tube pressure gauge to the air duct"
+    },
+    "correctAnswer": "D",
+    "explanation": "Velocity pressure is the difference between total pressure (facing into airflow) and static pressure (perpendicular to airflow), measured with a Pitot/impact tap and static tap across a manometer."
+  },
+  {
+    "number": 17,
+    "heading": "Fans for Air Distribution Systems",
+    "question": "The group of fans that consist of a rotor or wheel having several radial blades, which are mounted on a shaft within the fan housing are called:",
+    "options": {
+      "A": "Axial flow fans",
+      "B": "Arched cage fans",
+      "C": "Centrifugal fans",
+      "D": "Both axial flow and centrifugal fans",
+      "E": "None of the above"
+    },
+    "correctAnswer": "C",
+    "explanation": "Centrifugal fans feature a bladed impeller/wheel inside a scroll housing that discharges air radially outward."
+  },
+  {
+    "number": 18,
+    "heading": "Fans for Air Distribution Systems",
+    "question": "When comparing the tube axial fan with the vane axial fan, the main difference between the two is the:",
+    "options": {
+      "A": "Noise output",
+      "B": "Size of the two units",
+      "C": "Location of the fan bearings",
+      "D": "Motion of the discharge air",
+      "E": "Location of the fans in the system"
+    },
+    "correctAnswer": "D",
+    "explanation": "Vane-axial fans include stationary guide vanes downstream/upstream of the impeller to straighten swirling discharge air into axial flow, unlike tube-axial fans."
+  },
+  {
+    "number": 19,
+    "heading": "Fans for Air Distribution Systems",
+    "question": "Backward inclined airfoil fans:",
+    "options": {
+      "A": "Have a lower initial cost than the plain backward inclined fan",
+      "B": "Are mostly used for high capacity, high pressure applications",
+      "C": "Are mostly used for low capacity, high pressure applications",
+      "D": "Are mostly used for high capacity, low pressure applications",
+      "E": "Are less efficient than the plain backward inclined fan"
+    },
+    "correctAnswer": "B",
+    "explanation": "Backward-inclined airfoil-bladed centrifugal fans offer high mechanical efficiency and are favored for high-capacity, higher-pressure commercial and industrial HVAC duties."
+  },
+  {
+    "number": 20,
+    "heading": "Fans for Air Distribution Systems",
+    "question": "Total pressure exerted by the air is the sum of:",
+    "options": {
+      "A": "Head pressure and suction pressure",
+      "B": "Head pressure and velocity pressure",
+      "C": "Head pressure, suction pressure, and velocity pressure",
+      "D": "Suction pressure and velocity pressure",
+      "E": "Static pressure and velocity pressure"
+    },
+    "correctAnswer": "E",
+    "explanation": "Total pressure (TP) at any point in a duct is the sum of static pressure (SP) and velocity pressure (VP)."
+  }
+]

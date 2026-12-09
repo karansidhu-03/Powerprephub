@@ -1,0 +1,282 @@
+[
+  {
+    "number": 1,
+    "heading": "Absorption Refrigeration Systems",
+    "question": "In the lithium bromide absorption refrigeration system the generator is used to convert the _____ solution to a _____ solution.",
+    "options": {
+      "A": "Hot, cold",
+      "B": "Strong, weak",
+      "C": "Cold, hot",
+      "D": "Weak, strong",
+      "E": "Black, white"
+    },
+    "correctAnswer": "D",
+    "explanation": "In a lithium bromide absorption chiller, the generator applies heat to boil off water vapor from the dilute ('weak') lithium bromide solution, concentrating it into a 'strong' absorbent solution."
+  },
+  {
+    "number": 2,
+    "heading": "Absorption Refrigeration Systems",
+    "question": "The _____ lithium bromide solution has the ability to absorb water vapor readily.",
+    "options": {
+      "A": "Hot",
+      "B": "Weak",
+      "C": "Strong",
+      "D": "Cold",
+      "E": "White"
+    },
+    "correctAnswer": "C",
+    "explanation": "A 'strong' (more concentrated) lithium bromide solution has a high affinity for water vapor and readily absorbs it in the absorber."
+  },
+  {
+    "number": 3,
+    "heading": "Absorption Refrigeration Systems",
+    "question": "In a closed tank, the salt solution is said to be in equilibrium when the:",
+    "options": {
+      "A": "Ratio of water and salt does not change",
+      "B": "Amount of water in the solution decreases",
+      "C": "Ratio of salt in the solution increases",
+      "D": "Amount of salt in the solution decreases",
+      "E": "Ratio of water in the solution increases"
+    },
+    "correctAnswer": "A",
+    "explanation": "Equilibrium in a closed solution tank occurs when evaporation/absorption rates balance so the relative proportion (ratio) of water to salt remains steady."
+  },
+  {
+    "number": 4,
+    "heading": "Absorption Refrigeration Systems",
+    "question": "The concentration of lithium bromide in an absorption refrigerating system will change during which of the following steps?",
+    "options": {
+      "A": "Absorbing water vapour in the absorber",
+      "B": "Going through the expansion valve",
+      "C": "Going through the discharge valve",
+      "D": "Cooling through the heat exchanger",
+      "E": "Going through the suction valve"
+    },
+    "correctAnswer": "A",
+    "explanation": "In the absorber, the strong lithium bromide solution absorbs water vapor from the evaporator, diluting the salt concentration ('weak' solution)."
+  },
+  {
+    "number": 5,
+    "heading": "Absorption Refrigeration Systems",
+    "question": "In order to lower the boiling point of the refrigerant in the lithium bromide system, it is important that the system maintain what?",
+    "options": {
+      "A": "Very fast refrigerant flow",
+      "B": "Very low temperatures",
+      "C": "Very high pressure",
+      "D": "High absorbent circulation",
+      "E": "An extremely high vacuum"
+    },
+    "correctAnswer": "E",
+    "explanation": "Because water is used as the refrigerant, the evaporator and absorber must operate under a very deep vacuum so water boils at low chilled-water temperatures."
+  },
+  {
+    "number": 6,
+    "heading": "Absorption Refrigeration Systems",
+    "question": "Ammonia systems are seldom used for air conditioning purposes in large building mainly because ammonia:",
+    "options": {
+      "A": "Systems require too much maintenance",
+      "B": "Systems are too expensive",
+      "C": "Is too toxic",
+      "D": "Does not provide sufficient cooling power for large operations",
+      "E": "Systems require a separate power supply not available in most large buildings"
+    },
+    "correctAnswer": "C",
+    "explanation": "Ammonia's toxicity and irritant properties restrict its direct use in occupied commercial/public building air conditioning systems."
+  },
+  {
+    "number": 7,
+    "heading": "Absorption Refrigeration Systems",
+    "question": "Absorption refrigeration systems are a good choice when:",
+    "options": {
+      "A": "Waste heat is available",
+      "B": "Dependability of cooling is not essential",
+      "C": "The cost of electricity is low",
+      "D": "The boilers are shut down in the summer",
+      "E": "No source of heat is available"
+    },
+    "correctAnswer": "A",
+    "explanation": "Absorption chillers are economically attractive when low-cost thermal energy or waste heat (steam or hot water) is available to drive the generator."
+  },
+  {
+    "number": 8,
+    "heading": "Absorption Refrigeration Systems",
+    "question": "The concentration of the lithium bromide solution can be most easily controlled by controlling the:",
+    "options": {
+      "A": "Temperature in the generator",
+      "B": "Pressure in the vacuum between the evaporator and the absorber",
+      "C": "Volume of water sprayed into the absorber",
+      "D": "Temperature in the cooling tower",
+      "E": "Amount of weak lithium bromide pumped into the generator"
+    },
+    "correctAnswer": "A",
+    "explanation": "Adjusting heat input/temperature in the generator controls how much water boils off, directly governing lithium bromide solution concentration."
+  },
+  {
+    "number": 9,
+    "heading": "Absorption Refrigeration Systems",
+    "question": "The _____ ammonia is absorbed by the _____ aqua.",
+    "options": {
+      "A": "Liquid, weak",
+      "B": "Liquid, strong",
+      "C": "Vaporized, strong",
+      "D": "Vaporized, weak",
+      "E": "Fluid, hot"
+    },
+    "correctAnswer": "C",
+    "explanation": "In an ammonia-water absorption system, vaporized ammonia from the evaporator is absorbed by strong aqua ammonia (with higher ammonia concentration) in the absorber."
+  },
+  {
+    "number": 10,
+    "heading": "Absorption Refrigeration Systems",
+    "question": "The absorber in the lithium bromide refrigeration system is equipped with a pump for which of the following reasons?",
+    "options": {
+      "A": "To speed the absorption of water vapour",
+      "B": "To decrease contact between absorbent and refrigerant",
+      "C": "To decrease the refrigerant evaporation point",
+      "D": "To force water into a finely divided state",
+      "E": "To keep the cycle pressure constant"
+    },
+    "correctAnswer": "A",
+    "explanation": "Recirculating solution with the absorber pump sprays/wets surfaces to accelerate water vapor absorption and maintain mass/heat transfer."
+  },
+  {
+    "number": 11,
+    "heading": "Absorption Refrigeration Systems",
+    "question": "Octyl alcohol is added to the lithium bromide solution to:",
+    "options": {
+      "A": "Act as a drying agent",
+      "B": "Act as a dispersing agent",
+      "C": "Act as a wetting agent",
+      "D": "Help the lithium bromide solution absorb ammonia",
+      "E": "Help the lithium bromide solution absorb non-condensables"
+    },
+    "correctAnswer": "C",
+    "explanation": "Octyl alcohol acts as a surfactant/wetting agent in lithium bromide systems to reduce surface tension and improve water vapor absorption."
+  },
+  {
+    "number": 12,
+    "heading": "Absorption Refrigeration Systems",
+    "question": "To prevent air infiltration at the pump seals, they are all:",
+    "options": {
+      "A": "Reciprocating",
+      "B": "Hermetic",
+      "C": "Using mechanical seals",
+      "D": "Centrifugal",
+      "E": "Diaphragm pumps"
+    },
+    "correctAnswer": "B",
+    "explanation": "Because lithium bromide units operate under high vacuum, hermetic/canned pumps prevent air leakage into the vacuum circuit."
+  },
+  {
+    "number": 13,
+    "heading": "Absorption Refrigeration Systems",
+    "question": "Absorption refrigeration systems must be purged of:",
+    "options": {
+      "A": "Ammonia vapour",
+      "B": "Condensable gases",
+      "C": "Non-condensable gases",
+      "D": "Nitrogen",
+      "E": "Air"
+    },
+    "correctAnswer": "C",
+    "explanation": "Non-condensable gases (such as air or hydrogen from corrosion) accumulate in vacuum/condenser spaces and degrade heat transfer and vacuum if not purged."
+  },
+  {
+    "number": 14,
+    "heading": "Absorption Refrigeration Systems",
+    "question": "An automatic purge system used in a absorption systems is a welded, air sealed assembly of:",
+    "options": {
+      "A": "Four Pumps",
+      "B": "Three Tanks",
+      "C": "Three vessels",
+      "D": "Three valves",
+      "E": "Two cylinders"
+    },
+    "correctAnswer": "C",
+    "explanation": "Automatic purge units on absorption systems typically consist of a welded, vacuum-tight three-vessel assembly."
+  },
+  {
+    "number": 15,
+    "heading": "Absorption Refrigeration Systems",
+    "question": "Which of the following is not found on the low side of an ammonia absorption refrigeration system?",
+    "options": {
+      "A": "Generator",
+      "B": "Evaporator",
+      "C": "Low pressure ammonia vapour",
+      "D": "Cooling water",
+      "E": "Absorber"
+    },
+    "correctAnswer": "A",
+    "explanation": "The generator operates on the high-pressure side of the absorption cycle alongside the condenser, whereas the evaporator and absorber are on the low-pressure side."
+  },
+  {
+    "number": 16,
+    "heading": "Absorption Refrigeration Systems",
+    "question": "Most absorbency systems are put in place where there is cheap excess or waste heat available. What is this heat primarily used for?",
+    "options": {
+      "A": "To run the pumps which force the water through the sprayers",
+      "B": "To decrease the evaporation point of the refrigerant",
+      "C": "To pressurize the system",
+      "D": "To maintain the continuous vacuum",
+      "E": "To evaporate the water out of the weak Lithium Bromide"
+    },
+    "correctAnswer": "E",
+    "explanation": "Generator heat boils water out of the dilute ('weak') lithium bromide solution so the concentrated absorbent can return to the absorber."
+  },
+  {
+    "number": 17,
+    "heading": "Absorption Refrigeration Systems",
+    "question": "In comparing absorption and compression systems, which of the following comparisons is true?",
+    "options": {
+      "A": "More equipment and piping are required for a compression system",
+      "B": "Absorption systems require less space than compression systems",
+      "C": "Slugs of liquid carried over from the evaporator do not damage the compression system but can ruin an absorption system",
+      "D": "Cooling water requirements are larger for an absorption system than for a compression system",
+      "E": "Pumps in absorption systems require more electrical power"
+    },
+    "correctAnswer": "D",
+    "explanation": "Absorption chillers reject both evaporator and generator heat, requiring significantly higher cooling water flow/heat rejection than vapor-compression chillers of equal tonnage."
+  },
+  {
+    "number": 18,
+    "heading": "Absorption Refrigeration Systems",
+    "question": "Which of the following is not a step in the seasonal pre-start service?",
+    "options": {
+      "A": "Check the magnetic strainers",
+      "B": "Turn on energy sources",
+      "C": "Clean all cooling and chilled water strainers",
+      "D": "Check the purge pump",
+      "E": "Add water treatment chemicals"
+    },
+    "correctAnswer": "B",
+    "explanation": "Turning on main energy/heat sources is a start-up step after pre-start inspections, strainer cleaning, purge checks, and water treatment verification are completed."
+  },
+  {
+    "number": 19,
+    "heading": "Absorption Refrigeration Systems",
+    "question": "In an ammonia absorption system, what is used as the absorbent?",
+    "options": {
+      "A": "Water",
+      "B": "Air",
+      "C": "Lithium Bromide",
+      "D": "Freon",
+      "E": "Ammonia"
+    },
+    "correctAnswer": "A",
+    "explanation": "In an ammonia absorption system, water serves as the absorbent for the ammonia refrigerant."
+  },
+  {
+    "number": 20,
+    "heading": "Absorption Refrigeration Systems",
+    "question": "In a lithium bromide system, which of the following is the refrigerant?",
+    "options": {
+      "A": "Strong aqua",
+      "B": "Lithium Bromide",
+      "C": "Water",
+      "D": "Ammonia",
+      "E": "Freon-22"
+    },
+    "correctAnswer": "C",
+    "explanation": "In a lithium bromide-water absorption refrigeration system, water acts as the refrigerant while lithium bromide salt solution acts as the absorbent."
+  }
+]

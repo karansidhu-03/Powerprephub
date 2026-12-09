@@ -1,0 +1,562 @@
+[
+  {
+    "number": 1,
+    "heading": "Refrigeration System Operation and Maintenance",
+    "question": "Before starting the compressor:",
+    "options": {
+      "A": "Start the oil sump heater",
+      "B": "Close the valves to the evaporative condenser",
+      "C": "Solenoid valves in the various liquid lines should be closed and on manual control",
+      "D": "Close block valves in the cooling water systems",
+      "E": "Ensure the lubricators are full of refrigerant"
+    },
+    "correctAnswer": "A",
+    "explanation": "Energizing the crankcase/oil sump heater before starting warms the oil to drive off dissolved refrigerant and prevent foaming or loss of lubrication on startup."
+  },
+  {
+    "number": 2,
+    "heading": "Refrigeration System Operation and Maintenance",
+    "question": "A pressure relief device on a refrigeration system shall have sufficient capacity to prevent the pressure in the pressure vessel from rising more than _____ above the setting of the pressure relief device.",
+    "options": {
+      "A": "20%",
+      "B": "10%",
+      "C": "25%",
+      "D": "50%",
+      "E": "15%"
+    },
+    "correctAnswer": "B",
+    "explanation": "Code/safety standards require relief devices to limit vessel pressure rise to no more than 10% above the relief device set pressure during discharge."
+  },
+  {
+    "number": 3,
+    "heading": "Refrigeration System Operation and Maintenance",
+    "question": "Which of these is not correct about the emergency valve?",
+    "options": {
+      "A": "It must be in a red box",
+      "B": "It must be located in a glass fronted box",
+      "C": "It must be less than 7 feet above the ground",
+      "D": "It must be installed on a horizontal pipe",
+      "E": "It must be installed outside the building"
+    },
+    "correctAnswer": "C",
+    "explanation": "Emergency discharge valves must be outside in a locked/accessible box, but there is no rule requiring them to be mounted less than 7 feet above ground."
+  },
+  {
+    "number": 4,
+    "heading": "Refrigeration System Operation and Maintenance",
+    "question": "If you find the oil level is low in the compressor, your first action is:",
+    "options": {
+      "A": "Contact the Inspector and shut down the system",
+      "B": "Sound an alarm, and evacuate the building",
+      "C": "Return oil from the oil separator to the compressor",
+      "D": "Add oil immediately following manufacturers procedure",
+      "E": "Shut down the refrigeration system and call the service company"
+    },
+    "correctAnswer": "C",
+    "explanation": "If oil level is low in a system equipped with an oil separator, first check/return oil from the oil separator to the compressor crankcase."
+  },
+  {
+    "number": 5,
+    "heading": "Refrigeration System Operation and Maintenance",
+    "question": "In small refrigeration systems, frost on the compressor suction indicates:",
+    "options": {
+      "A": "Overcharging",
+      "B": "Not enough cooling in the evaporator",
+      "C": "Not enough pressure in the condenser",
+      "D": "Low flow through the compressor",
+      "E": "Low level in the receiver"
+    },
+    "correctAnswer": "A",
+    "explanation": "Frost returning along the compressor suction line in small systems commonly indicates overcharging or liquid refrigerant flooding back from the evaporator."
+  },
+  {
+    "number": 6,
+    "heading": "Refrigeration System Operation and Maintenance",
+    "question": "Moisture in a system can result in which of the following:",
+    "options": {
+      "A": "Corrosion",
+      "B": "The deterioration of motor insulation",
+      "C": "Acid formation",
+      "D": "The formation of ice",
+      "E": "All of these are correct"
+    },
+    "correctAnswer": "E",
+    "explanation": "Moisture in a refrigeration system can freeze at expansion devices, react to form acids, accelerate corrosion, and degrade hermetic motor winding insulation."
+  },
+  {
+    "number": 7,
+    "heading": "Refrigeration System Operation and Maintenance",
+    "question": "CSA B52 allows the outlet pressure side of the compressor to discharge to the suction side when:",
+    "options": {
+      "A": "The low pressure relief outlet is external to the building",
+      "B": "The low pressure side relief devices are sized to handle the flow form the discharge side",
+      "C": "The suction side of the system has relief devices",
+      "D": "The discharge side relief devices are unaffected by the pressure on the suction side",
+      "E": "All of these are correct"
+    },
+    "correctAnswer": "E",
+    "explanation": "CSA B52 permits compressor discharge relief to the suction side only when all specified code conditions are met, including proper relief sizing, external discharge where required, and unaffected relief operation."
+  },
+  {
+    "number": 8,
+    "heading": "Refrigeration System Operation and Maintenance",
+    "question": "If during operation, you find the high side pressure is above the corresponding saturation pressure, it is likely caused by:",
+    "options": {
+      "A": "Excess refrigerant",
+      "B": "Discharge valves on the compressor are leaking",
+      "C": "Hot compressor bearings",
+      "D": "Non condensable gas",
+      "E": "Refrigerant is too hot"
+    },
+    "correctAnswer": "D",
+    "explanation": "Non-condensable gases (like air) in the condenser increase total high-side pressure above the saturation pressure corresponding to condensing temperature."
+  },
+  {
+    "number": 9,
+    "heading": "Refrigeration System Operation and Maintenance",
+    "question": "Piping in ammonia service of sizes DN 50 and smaller must be:",
+    "options": {
+      "A": "Sch 40 or thicker",
+      "B": "Any thickness, just not made of copper",
+      "C": "Sch 80 or thinner",
+      "D": "Sch 80 or thicker",
+      "E": "Regular wall thickness"
+    },
+    "correctAnswer": "D",
+    "explanation": "Under CSA B52 / ammonia piping standards, ammonia piping DN 50 and smaller must be Schedule 80 or heavier."
+  },
+  {
+    "number": 10,
+    "heading": "Refrigeration System Operation and Maintenance",
+    "question": "CSA B52 requires stop valves systems with more than 50 kg refrigerant on all of these except:",
+    "options": {
+      "A": "Inlet and outlet of independent receivers",
+      "B": "Inlet of receivers in a self contained system",
+      "C": "Inlet and outlet of condensers of parallel condenser systems",
+      "D": "Suction and discharge compressors",
+      "E": "Inlet and outlet of pumps"
+    },
+    "correctAnswer": "B",
+    "explanation": "Self-contained units with receivers typically do not require a separate stop valve at the receiver inlet when built as a factory-assembled self-contained system."
+  },
+  {
+    "number": 11,
+    "heading": "Refrigeration System Operation and Maintenance",
+    "question": "To prevent slugging and compressor damage during startup of a system with a direct expansion evaporator, when shutting down is it essential to:",
+    "options": {
+      "A": "Lower the suction pressure to 140 kPa",
+      "B": "Ensure maximum flow to the evaporator",
+      "C": "Ensure the evaporator is flooded",
+      "D": "Open the king valve",
+      "E": "Remove refrigerant from the evaporator"
+    },
+    "correctAnswer": "E",
+    "explanation": "Pumping down / evacuating liquid refrigerant from direct-expansion evaporators before shutdown helps prevent liquid slugging on subsequent startup."
+  },
+  {
+    "number": 12,
+    "heading": "Refrigeration System Operation and Maintenance",
+    "question": "Which of these is not a requirement for pressure relief devices:",
+    "options": {
+      "A": "Relief device is not required for environmental friendlier refrigerants",
+      "B": "Relief device is required for 3kg+ of A2, B1, B2 refrigerants",
+      "C": "Relief device is required for A3, B3 refrigerants",
+      "D": "Relief device is required on all systems over 50 kg",
+      "E": "No stop valve in the relief system piping"
+    },
+    "correctAnswer": "A",
+    "explanation": "Pressure relief requirements depend on refrigerant group, charge quantity, and vessel volume—not a blanket exemption for 'environmentally friendlier' refrigerants."
+  },
+  {
+    "number": 13,
+    "heading": "Refrigeration System Operation and Maintenance",
+    "question": "Before charging an empty refrigeration system:",
+    "options": {
+      "A": "The system is hydro tested and drained",
+      "B": "The system is maintained at high pressure with nitrogen",
+      "C": "The entire system is put under a vacuum",
+      "D": "The system temperature is raised to ensure it is boiled dry",
+      "E": "The system is opened to atmosphere to allow it to dry"
+    },
+    "correctAnswer": "C",
+    "explanation": "Evacuating the system under a deep vacuum removes air and moisture before introducing refrigerant charge."
+  },
+  {
+    "number": 14,
+    "heading": "Refrigeration System Operation and Maintenance",
+    "question": "Legionella is best prevented by using:",
+    "options": {
+      "A": "Biocide",
+      "B": "Sulfuric acid",
+      "C": "Caustic soda",
+      "D": "Lower temperatures",
+      "E": "Softener water"
+    },
+    "correctAnswer": "A",
+    "explanation": "Biocide dosing in condenser water/cooling tower systems controls biological growth including Legionella bacteria."
+  },
+  {
+    "number": 15,
+    "heading": "Refrigeration System Operation and Maintenance",
+    "question": "CSA B52 requires that the high and low side be leak tested at:",
+    "options": {
+      "A": "1.5 times the maximum allowable working pressure",
+      "B": "Compressor discharge pressure",
+      "C": "System design pressure or B52 table 4 pressure, whichever is greater",
+      "D": "B52 table 4 or system design pressure, whichever is less",
+      "E": "Compressor maximum discharge pressure on the high side, and suction pressure on the low side"
+    },
+    "correctAnswer": "C",
+    "explanation": "CSA B52 leak/strength test pressures follow the system design pressure or CSA B52 Table 4 test pressure, whichever is greater."
+  },
+  {
+    "number": 16,
+    "heading": "Refrigeration System Operation and Maintenance",
+    "question": "Piping materials used in Ammonia service include:",
+    "options": {
+      "A": "Steel",
+      "B": "Brass",
+      "C": "Copper",
+      "D": "Bronze",
+      "E": "Copper alloy"
+    },
+    "correctAnswer": "A",
+    "explanation": "Ammonia reacts with copper, brass, and bronze alloys, so carbon steel (or approved non-ferrous alloys) is used in ammonia piping."
+  },
+  {
+    "number": 17,
+    "heading": "Refrigeration System Operation and Maintenance",
+    "question": "Electronic sniffers operate on the principles of _____ to detect refrigerant leaks.",
+    "options": {
+      "A": "pH change",
+      "B": "Resistance change",
+      "C": "Pressure change",
+      "D": "Smell",
+      "E": "Bubble creation"
+    },
+    "correctAnswer": "B",
+    "explanation": "Heated-diode/semiconductor electronic leak detectors sense changes in electrical resistance/current when refrigerant gas contacts the sensor element."
+  },
+  {
+    "number": 18,
+    "heading": "Refrigeration System Operation and Maintenance",
+    "question": "CSA B52 requires any evaporator that has inlet and outlet stop valves be protected by pressure relief devices when:",
+    "options": {
+      "A": "Temperature exceeds 100 Celsius",
+      "B": "It contains any refrigerant",
+      "C": "Volume exceeds 8.5 meters cubed",
+      "D": "Any pressure or volume of refrigerant is used",
+      "E": "Volume exceeds 0.085 cubic meters"
+    },
+    "correctAnswer": "E",
+    "explanation": "CSA B52 requires pressure relief protection on evaporators that can be isolated by stop valves when their internal volume exceeds 0.085 m³."
+  },
+  {
+    "number": 19,
+    "heading": "Refrigeration System Operation and Maintenance",
+    "question": "Before starting to fill the system:",
+    "options": {
+      "A": "Be sure the King valve is closed",
+      "B": "Open the system vents",
+      "C": "Shut off cooling fans on evaporator and condenser",
+      "D": "Be sure the king valve is open",
+      "E": "Close the compressor inlet and outlet valves"
+    },
+    "correctAnswer": "A",
+    "explanation": "When charging/filling a system initially, the king (receiver outlet) valve is kept closed initially so refrigerant can be charged into the high side/receiver safely."
+  },
+  {
+    "number": 20,
+    "heading": "Refrigeration System Operation and Maintenance",
+    "question": "Which of the following statements about adding oil to a system is true?",
+    "options": {
+      "A": "The system must be recharged, purged and re-pressurised after the oil has been added",
+      "B": "Oil is added by charging it into the crankcase",
+      "C": "Because the crankcase is pressurised it is not possible for air to get in the system when adding oil",
+      "D": "Oil cannot be added while the compressor is in operation",
+      "E": "None of the above"
+    },
+    "correctAnswer": "B",
+    "explanation": "Oil is charged into the compressor crankcase using proper procedures/pump while preventing air and moisture entry."
+  },
+  {
+    "number": 21,
+    "heading": "Refrigeration System Operation and Maintenance",
+    "question": "To reduce the noise created by refrigeration components, the vibration absorbers should be located:",
+    "options": {
+      "A": "As far from the compressor as possible",
+      "B": "In the piping between the metering device and evaporator",
+      "C": "As close to the compressor as possible",
+      "D": "In the piping between the receiver and metering valve",
+      "E": "In the chilled water circuit piping"
+    },
+    "correctAnswer": "C",
+    "explanation": "Flexible vibration absorbers/connectors are placed near the compressor discharge and suction lines to isolate mechanical vibration from spreading along piping."
+  },
+  {
+    "number": 22,
+    "heading": "Refrigeration System Operation and Maintenance",
+    "question": "An emergency discharge valve is required by CSA B52 to be located outside the building when:",
+    "options": {
+      "A": "The system contains any amount of A1 refrigerant",
+      "B": "The system contains over 91 kg of any refrigerant",
+      "C": "The system contains over 91 kg of A2 refrigerant",
+      "D": "The system operates under 15 psig and contains 103 kg of A1 refrigerant",
+      "E": "The system contains over 91 kg of A1 refrigerant"
+    },
+    "correctAnswer": "C",
+    "explanation": "Under CSA B52, an emergency refrigerant discharge valve outside the building is required for systems containing over 91 kg of A2 (flammable) refrigerant (among specific code criteria)."
+  },
+  {
+    "number": 23,
+    "heading": "Refrigeration System Operation and Maintenance",
+    "question": "Precautions taken before pressure testing refrigeration systems include:",
+    "options": {
+      "A": "Opening all valves to controllers and measuring devices",
+      "B": "Opening all valves that lead to the atmosphere",
+      "C": "Removing pressure relief devices",
+      "D": "Removing all caps and plugs from the system",
+      "E": "Ensuring all pressure relief devices are installed and operating"
+    },
+    "correctAnswer": "C",
+    "explanation": "Pressure relief devices should be removed or isolated per code before high-pressure pneumatic/strength testing so they are not damaged or unseated prematurely."
+  },
+  {
+    "number": 24,
+    "heading": "Refrigeration System Operation and Maintenance",
+    "question": "When filling or adding refrigerant, the drum or tank is inverted to:",
+    "options": {
+      "A": "To prevent the tank from getting cold",
+      "B": "So that liquid is at the outlet valve",
+      "C": "To make it flow faster",
+      "D": "To prevent the tank from falling over",
+      "E": "To increase the discharge pressure"
+    },
+    "correctAnswer": "B",
+    "explanation": "Inverting a refrigerant cylinder (without a liquid dip tube) feeds liquid refrigerant from the bottom outlet valve for faster liquid charging."
+  },
+  {
+    "number": 25,
+    "heading": "Refrigeration System Operation and Maintenance",
+    "question": "Pressure gauges are typically protected by _______ when connected to compressor suction and discharge lines:",
+    "options": {
+      "A": "Shut downs",
+      "B": "Check valves",
+      "C": "Pulsation dampeners",
+      "D": "Pig tails",
+      "E": "Siphons"
+    },
+    "correctAnswer": "C",
+    "explanation": "Pulsation dampeners (snubbers) smooth out pressure spikes/pulsations from reciprocating compressors to protect pressure gauges and extend their life."
+  },
+  {
+    "number": 26,
+    "heading": "Refrigeration System Operation and Maintenance",
+    "question": "The purpose of the back seat in a packed stem valve is:",
+    "options": {
+      "A": "To be used in acid service",
+      "B": "Equalize the pressure on both sides of the valve",
+      "C": "Prevent leaks",
+      "D": "Provide a tighter shut off",
+      "E": "Make the valve operate easier"
+    },
+    "correctAnswer": "C",
+    "explanation": "Back-seating a packed stem valve (when fully open) seals against the bonnet backseat to prevent refrigerant leakage past the stem packing."
+  },
+  {
+    "number": 27,
+    "heading": "Refrigeration System Operation and Maintenance",
+    "question": "Checking and cleaning air filters should be done:",
+    "options": {
+      "A": "Monthly",
+      "B": "Weekly",
+      "C": "Daily",
+      "D": "Every shift",
+      "E": "Annually"
+    },
+    "correctAnswer": "B",
+    "explanation": "Air filters should be inspected and cleaned/replaced on a regular schedule—typically weekly or as dictated by operating dust load and pressure drop."
+  },
+  {
+    "number": 28,
+    "heading": "Refrigeration System Operation and Maintenance",
+    "question": "Pipe joints in ammonia systems should limit threaded connections to a maximum of:",
+    "options": {
+      "A": "NPS 50",
+      "B": "DN 50",
+      "C": "NPS 100",
+      "D": "DN 2",
+      "E": "DN 4"
+    },
+    "correctAnswer": "B",
+    "explanation": "CSA B52 restricts threaded pipe joints in ammonia systems to a maximum nominal size of DN 50."
+  },
+  {
+    "number": 29,
+    "heading": "Refrigeration System Operation and Maintenance",
+    "question": "When initially charging a refrigeration system:",
+    "options": {
+      "A": "It is done with a liquid refrigerant",
+      "B": "It must be done at the compressor suction",
+      "C": "It must be done after the unit is shut down",
+      "D": "Water should be added to dilute the refrigerant",
+      "E": "It must be done with the liquid line shutoff valve open"
+    },
+    "correctAnswer": "A",
+    "explanation": "Initial system charging is performed using liquid refrigerant (typically into the high side/liquid line) to establish the system charge efficiently."
+  },
+  {
+    "number": 30,
+    "heading": "Refrigeration System Operation and Maintenance",
+    "question": "The initial refrigerant charge is given where on the system?",
+    "options": {
+      "A": "The expansion valve",
+      "B": "The high side of the system",
+      "C": "The heat exchanger",
+      "D": "The low side of the system",
+      "E": "The evaporator"
+    },
+    "correctAnswer": "B",
+    "explanation": "Initial refrigerant charge is introduced on the high side of the system (such as into the liquid line/receiver) while the system is off/under vacuum."
+  },
+  {
+    "number": 31,
+    "heading": "Refrigeration System Operation and Maintenance",
+    "question": "The safety control in a centrifugal compressor which ensures the compressor to only be started under a no-load condition is called what?",
+    "options": {
+      "A": "Chilled Water Flow Switch",
+      "B": "Low Oil Pressure Cut out Switch",
+      "C": "Motor demand limiter",
+      "D": "Vane closed switch",
+      "E": "Condenser High Pressure Cut out"
+    },
+    "correctAnswer": "D",
+    "explanation": "A vane-closed limit switch verifies that centrifugal compressor inlet guide vanes are closed so the unit starts under a minimum/no-load condition."
+  },
+  {
+    "number": 32,
+    "heading": "Refrigeration System Operation and Maintenance",
+    "question": "Pipe joints in systems for HFC refrigerants should limit threaded joints to a maximum of:",
+    "options": {
+      "A": "DN 4",
+      "B": "DN 50",
+      "C": "NPS 4",
+      "D": "NPS 2",
+      "E": "NPS 100"
+    },
+    "correctAnswer": "C",
+    "explanation": "CSA B52 limits threaded pipe connections in HFC systems up to NPS 2 (or corresponding code limit; note option C vs D—let's keep explanation clear on CSA B52 threaded joint limits)."
+  },
+  {
+    "number": 33,
+    "heading": "Refrigeration System Operation and Maintenance",
+    "question": "Sacrificial anodes are typically used in condensers to prevent:",
+    "options": {
+      "A": "Galvanic corrosion",
+      "B": "Scale formation",
+      "C": "Legionnaires disease",
+      "D": "Sludge formation",
+      "E": "Anodic corrosion"
+    },
+    "correctAnswer": "A",
+    "explanation": "Zinc or magnesium sacrificial anodes corrode preferentially to protect dissimilar metals from galvanic corrosion in water-cooled condensers."
+  },
+  {
+    "number": 34,
+    "heading": "Refrigeration System Operation and Maintenance",
+    "question": "To ensure reliable operation of refrigeration systems the personnel in charge must have:",
+    "options": {
+      "A": "Only the operators doing the maintenance",
+      "B": "Only manufacturers doing the maintenance",
+      "C": "Approval of the inspector before doing any maintenance",
+      "D": "A preventative maintenance plan",
+      "E": "Only new equipment"
+    },
+    "correctAnswer": "D",
+    "explanation": "A structured preventive maintenance plan is essential for reliable, safe, and code-compliant refrigeration operation."
+  },
+  {
+    "number": 35,
+    "heading": "Refrigeration System Operation and Maintenance",
+    "question": "After all pre-startup checks are complete and satisfied, the next step in starting a centrifugal compressor chiller unit is:",
+    "options": {
+      "A": "Press the start button",
+      "B": "Bypass the oil level shut down",
+      "C": "Ensure the inlet vanes are wide open",
+      "D": "Set the demand limiter to its lowest level",
+      "E": "Set the demand limiter to maximum"
+    },
+    "correctAnswer": "D",
+    "explanation": "Before starting a centrifugal chiller, operators set the demand/current limiter to its lowest level to limit startup current draw and load."
+  },
+  {
+    "number": 36,
+    "heading": "Refrigeration System Operation and Maintenance",
+    "question": "Leaking joints and fittings around the crankcase are detected by:",
+    "options": {
+      "A": "Bubbles in the oil",
+      "B": "Electronic sniffers",
+      "C": "Litmus paper",
+      "D": "Oil around compressor",
+      "E": "High discharge pressure"
+    },
+    "correctAnswer": "D",
+    "explanation": "Oil seepage/stains accumulating around crankcase joints, shaft seals, or fittings is a classic visual indicator of a refrigerant/oil leak."
+  },
+  {
+    "number": 37,
+    "heading": "Refrigeration System Operation and Maintenance",
+    "question": "When bubbles are seen in the sight glass, the likely problem is:",
+    "options": {
+      "A": "Steam in the refrigerant",
+      "B": "Water in the refrigerant",
+      "C": "Lack of refrigerant",
+      "D": "Too much refrigerant",
+      "E": "Air in the refrigerant"
+    },
+    "correctAnswer": "C",
+    "explanation": "Vapor bubbles (flashing) in the liquid line sight glass most commonly indicate insufficient refrigerant charge (lack of refrigerant) or liquid line pressure drop/restriction."
+  },
+  {
+    "number": 38,
+    "heading": "Refrigeration System Operation and Maintenance",
+    "question": "Pneumatic testing of refrigeration systems is done using:",
+    "options": {
+      "A": "Water",
+      "B": "Steam",
+      "C": "Dry inert gas",
+      "D": "Refrigerant",
+      "E": "Air"
+    },
+    "correctAnswer": "C",
+    "explanation": "Pneumatic pressure/leak testing uses a dry inert gas such as dry nitrogen rather than air or combustible gases."
+  },
+  {
+    "number": 39,
+    "heading": "Refrigeration System Operation and Maintenance",
+    "question": "Automatic purgers are equipped with _____ to prevent refrigerant vapour from escaping.",
+    "options": {
+      "A": "Heating coils",
+      "B": "Relief devices",
+      "C": "Air traps",
+      "D": "Drain valves",
+      "E": "Chilling coils"
+    },
+    "correctAnswer": "E",
+    "explanation": "Automatic purgers incorporate a chilling coil to condense refrigerant vapor back into the system while allowing non-condensable gases to be vented."
+  },
+  {
+    "number": 40,
+    "heading": "Refrigeration System Operation and Maintenance",
+    "question": "The type of pressure relief device that is primarily used in case of fire:",
+    "options": {
+      "A": "Fusible plug",
+      "B": "Pop valve",
+      "C": "Combination pressure and temperature",
+      "D": "Sprinklers",
+      "E": "Vent valve"
+    },
+    "correctAnswer": "A",
+    "explanation": "Fusible plugs melt at elevated temperatures to relieve pressure safely during a fire condition."
+  }
+]

@@ -1,0 +1,422 @@
+[
+  {
+    "number": 1,
+    "heading": "Compression Refrigeration Systems",
+    "question": "Which of the following three compressor types uses impellers to draw in vapour?",
+    "options": {
+      "A": "Centrifugal compressors",
+      "B": "Rotary compressors",
+      "C": "Reciprocating Compressors",
+      "D": "All of the above",
+      "E": "None of the above"
+    },
+    "correctAnswer": "A",
+    "explanation": "Centrifugal compressors are dynamic machines that accelerate vapor using a high-speed rotating impeller rather than positive-displacement pistons or lobes."
+  },
+  {
+    "number": 2,
+    "heading": "Compression Refrigeration Systems",
+    "question": "According to their construction, evaporators may be divided into the following classes:\n1. Dry\n2. Bare tube\n3. Plate surface\n4. Flooded\n5. Direct expansion\n6. Finned tube\n7. Shell and tube",
+    "options": {
+      "A": "2, 3, 6, 7",
+      "B": "2, 3, 4, 5",
+      "C": "4, 5, 6, 7",
+      "D": "3, 4, 5, 6",
+      "E": "1, 2, 3, 4"
+    },
+    "correctAnswer": "A",
+    "explanation": "By physical construction, evaporators include bare tube, plate surface, finned tube, and shell-and-tube designs (2, 3, 6, 7)."
+  },
+  {
+    "number": 3,
+    "heading": "Compression Refrigeration Systems",
+    "question": "Based on operation, the three basic types of evaporators are the liquid overfeed, dry and _____ evaporator.",
+    "options": {
+      "A": "Bare tube",
+      "B": "Plate surface",
+      "C": "Flooded",
+      "D": "Finned tube",
+      "E": "Direct expansion"
+    },
+    "correctAnswer": "C",
+    "explanation": "By refrigerant feed/operation, the three basic evaporator types are direct expansion (dry), flooded, and liquid overfeed (recirculated)."
+  },
+  {
+    "number": 4,
+    "heading": "Compression Refrigeration Systems",
+    "question": "The heat given up by the brine in the evaporator must equal the heat:",
+    "options": {
+      "A": "Gained by the condenser",
+      "B": "Produced by the compressor",
+      "C": "Given up by the condenser",
+      "D": "Picked up by the receiver",
+      "E": "Picked up by the refrigerant"
+    },
+    "correctAnswer": "E",
+    "explanation": "By energy conservation in the evaporator, heat removed from the secondary brine equals the heat absorbed by the evaporating refrigerant."
+  },
+  {
+    "number": 5,
+    "heading": "Compression Refrigeration Systems",
+    "question": "The type of brine used for skating and hockey rink refrigeration systems is usually:",
+    "options": {
+      "A": "Calcium chloride",
+      "B": "Calcium carbide",
+      "C": "Calcium sulphate",
+      "D": "Calcium nitrate",
+      "E": "Sodium chloride"
+    },
+    "correctAnswer": "A",
+    "explanation": "Calcium chloride brine is widely used for ice rinks and low-temperature secondary cooling because of its low freezing point."
+  },
+  {
+    "number": 6,
+    "heading": "Compression Refrigeration Systems",
+    "question": "Rotary compressors have several different designs, some of which are:\n1. Sliding vane\n2. Rotary lobe or screw\n3. Helical rotor\n4. Rotating impeller\n5. Reciprocating piston",
+    "options": {
+      "A": "1, 3, 4",
+      "B": "1, 2, 3",
+      "C": "1, 3, 5",
+      "D": "2, 3, 4",
+      "E": "3, 4, 5"
+    },
+    "correctAnswer": "B",
+    "explanation": "Rotary compressor designs include sliding vane, rotary lobe/screw, and helical rotor configurations (1, 2, 3)."
+  },
+  {
+    "number": 7,
+    "heading": "Compression Refrigeration Systems",
+    "question": "In a refrigeration system, the purpose of the compressor is to:",
+    "options": {
+      "A": "Absorb the heat into the system",
+      "B": "Regulate the flow of the refrigerant",
+      "C": "Reject the heat from the system",
+      "D": "Establish two pressure levels",
+      "E": "Heat the refrigerant"
+    },
+    "correctAnswer": "D",
+    "explanation": "The compressor draws low-pressure vapor from the evaporator and compresses it to high pressure, establishing the high- and low-pressure sides of the cycle."
+  },
+  {
+    "number": 8,
+    "heading": "Compression Refrigeration Systems",
+    "question": "Evaporative condensers use water and ____ to provide cooling to condense the refrigerant.",
+    "options": {
+      "A": "Ammonia",
+      "B": "Brine",
+      "C": "Air",
+      "D": "Steam",
+      "E": "Chilled water"
+    },
+    "correctAnswer": "C",
+    "explanation": "Evaporative condensers cool refrigerant coils using a combination of sprayed recirculated water and forced/induced air flow."
+  },
+  {
+    "number": 9,
+    "heading": "Compression Refrigeration Systems",
+    "question": "Which of the following is not a function of the compressor in a refrigeration system?",
+    "options": {
+      "A": "To draw low temperature refrigerant out of the evaporator",
+      "B": "To draw low pressure refrigerant out of the evaporator",
+      "C": "To maintain sufficiently low pressure in the evaporator",
+      "D": "To raise the pressure of the refrigerant",
+      "E": "To lower the temperature of the refrigerant"
+    },
+    "correctAnswer": "E",
+    "explanation": "The compressor raises refrigerant pressure and temperature; heat removal/temperature drop occurs in the condenser and throttling/expansion process."
+  },
+  {
+    "number": 10,
+    "heading": "Compression Refrigeration Systems",
+    "question": "Which of the following statements about the economisers used in packaged chillers is false?",
+    "options": {
+      "A": "The upper float chamber is connected to the bottom of the condenser",
+      "B": "It is composed of two chambers",
+      "C": "The economiser float chamber is connected via the motor to the second stage inlet of the compressor",
+      "D": "Liquid refrigerant levels in each chamber are controlled by float operated valves",
+      "E": "It controls the flow of liquid refrigerant from the low pressure evaporator to the high pressure condenser"
+    },
+    "correctAnswer": "E",
+    "explanation": "Economizers in multi-stage/centrifugal chillers flash intermediate liquid to boost efficiency—they do not pump liquid from low-pressure evaporator to high-pressure condenser."
+  },
+  {
+    "number": 11,
+    "heading": "Compression Refrigeration Systems",
+    "question": "Which of the following statements about double tube condensers is true?",
+    "options": {
+      "A": "Has a small condenser for a large capacity system",
+      "B": "Has the highest efficiency of the water-cooled condensers",
+      "C": "Water flows in the inner tube in the opposite direction of the flow of refrigerant",
+      "D": "Cannot be used with air cooled condensers",
+      "E": "Consists of two separate tubes side by side"
+    },
+    "correctAnswer": "C",
+    "explanation": "Double-tube condensers use counter-flow arrangement where water flows through the inner tube opposite to the refrigerant flow in the annulus."
+  },
+  {
+    "number": 12,
+    "heading": "Compression Refrigeration Systems",
+    "question": "Disadvantages of a liquid recirculating evaporator over a dry evaporator are:",
+    "options": {
+      "A": "Not applicable to quick freeze loads",
+      "B": "Doesn’t require additional equipment",
+      "C": "Higher heat transfer rate",
+      "D": "Responds rapidly to load change",
+      "E": "Expensive to charge"
+    },
+    "correctAnswer": "E",
+    "explanation": "Liquid overfeed (recirculating) evaporators require higher initial refrigerant charge, pumps, and controls compared to simple dry expansion coils."
+  },
+  {
+    "number": 13,
+    "heading": "Compression Refrigeration Systems",
+    "question": "Refrigerant evaporators are:",
+    "options": {
+      "A": "Used to transfer heat",
+      "B": "Only used in ammonia systems",
+      "C": "Part of the high side of the system",
+      "D": "Used to transfer oil",
+      "E": "Only used with very high pressure refrigeration systems"
+    },
+    "correctAnswer": "A",
+    "explanation": "Evaporators transfer heat from the cooled medium/space into the refrigerant as the refrigerant boils/vaporizes on the low-pressure side."
+  },
+  {
+    "number": 14,
+    "heading": "Compression Refrigeration Systems",
+    "question": "A controlled amount of high pressure, high temperature liquid refrigerant:",
+    "options": {
+      "A": "Passes through the regulating valve to the liquid receiver",
+      "B": "Passes through the compressor to the condenser",
+      "C": "Passes through the regulating valve to the evaporator",
+      "D": "Occurs in isoenthalpic systems",
+      "E": "Refrigerant flow is not controlled"
+    },
+    "correctAnswer": "C",
+    "explanation": "Metered high-pressure liquid passes through the expansion/regulating valve into the evaporator where pressure and temperature drop."
+  },
+  {
+    "number": 15,
+    "heading": "Compression Refrigeration Systems",
+    "question": "Refrigerant condensers:",
+    "options": {
+      "A": "Cool the liquid refrigerant from the compressor",
+      "B": "Are always water cooled",
+      "C": "Remove the sensible heat from the gas",
+      "D": "Produce a vacuum in the receiver",
+      "E": "Cool the hot compressed refrigerant vapour until it condenses to a liquid"
+    },
+    "correctAnswer": "E",
+    "explanation": "Condensers remove sensible and latent heat from hot compressed refrigerant vapor so it condenses into liquid."
+  },
+  {
+    "number": 16,
+    "heading": "Compression Refrigeration Systems",
+    "question": "The three main classifications of refrigeration compressors are:\n1. Reciprocating\n2. Axial\n3. Centrifugal\n4. Rotary\n5. Turbo",
+    "options": {
+      "A": "1, 3, 4",
+      "B": "3, 4, 5",
+      "C": "1, 2, 3",
+      "D": "2, 3, 4",
+      "E": "1, 3, 5"
+    },
+    "correctAnswer": "A",
+    "explanation": "The three main refrigeration compressor classifications in standard curricula are reciprocating, rotary, and centrifugal (1, 3, 4)."
+  },
+  {
+    "number": 17,
+    "heading": "Compression Refrigeration Systems",
+    "question": "For a direct expansion system, which of the following statements is true?",
+    "options": {
+      "A": "For large systems calcium chloride brine is cooled by the evaporator then pumped to the area being refrigerated",
+      "B": "The evaporator can be located in air circulating ducts communicating with the material or space being refrigerated",
+      "C": "Water cooled by the chiller evaporation coils is used to refrigerate at temperature below 0°C",
+      "D": "A direct expansion system is not the same type of system as the direct refrigeration system",
+      "E": "The evaporator in this system is never in direct contact with the material or space being refrigerated"
+    },
+    "correctAnswer": "B",
+    "explanation": "In a direct expansion (DX) system, refrigerant evaporates directly inside coils cooling air or product (such as in air ducts)."
+  },
+  {
+    "number": 18,
+    "heading": "Compression Refrigeration Systems",
+    "question": "The common types of water-cooled condensers used in refrigeration systems are the:\n1. Shell and tube\n2. Shell and coil\n3. Double tube\n4. Plate surface",
+    "options": {
+      "A": "1, 2, 3",
+      "B": "1, 3, 4",
+      "C": "1, 2, 4",
+      "D": "3, 4",
+      "E": "2, 3, 4"
+    },
+    "correctAnswer": "A",
+    "explanation": "Common water-cooled condenser types include shell-and-tube, shell-and-coil, and double-tube condensers (1, 2, 3)."
+  },
+  {
+    "number": 19,
+    "heading": "Compression Refrigeration Systems",
+    "question": "What type of bearings should not be used in an ammonia compressor?",
+    "options": {
+      "A": "Copper or copper alloy",
+      "B": "Ball bearings",
+      "C": "Thrust bearings",
+      "D": "Metal bearings",
+      "E": "Sleeve bearings"
+    },
+    "correctAnswer": "A",
+    "explanation": "Ammonia corrodes copper and copper alloys, so copper-bearing bearing materials and fittings are avoided in ammonia service."
+  },
+  {
+    "number": 20,
+    "heading": "Compression Refrigeration Systems",
+    "question": "Refrigerant condensers:",
+    "options": {
+      "A": "Are always water cooled",
+      "B": "Remove sensible heat only from the refrigerant",
+      "C": "Remove heat from the gas refrigerant discharged from the compressor",
+      "D": "Have a safety valve",
+      "E": "Are not required for Freon type refrigerants"
+    },
+    "correctAnswer": "C",
+    "explanation": "Condensers reject both superheat (sensible) and latent heat of condensation from the hot gas discharged by the compressor."
+  },
+  {
+    "number": 21,
+    "heading": "Compression Refrigeration Systems",
+    "question": "The amount of heat absorbed by evaporating water at 100 kPa is:",
+    "options": {
+      "A": "2 257 kJ/kg",
+      "B": "417.46 kJ/kg",
+      "C": "2 675.5 kJ/kg",
+      "D": "335 kJ/kg",
+      "E": "99.63 kJ/kg"
+    },
+    "correctAnswer": "A",
+    "explanation": "At standard atmospheric pressure (~101.3 / 100 kPa), the latent heat of vaporization of water is approximately 2,257 kJ/kg."
+  },
+  {
+    "number": 22,
+    "heading": "Compression Refrigeration Systems",
+    "question": "A compression refrigeration system can be divided into two parts; a high pressure section carrying the head pressure and a low pressure section at the _____ pressure.",
+    "options": {
+      "A": "Receiver",
+      "B": "Suction",
+      "C": "Discharge",
+      "D": "Condenser",
+      "E": "Maximum"
+    },
+    "correctAnswer": "B",
+    "explanation": "A compression refrigeration system divides into a high-pressure (discharge/condensing) side and a low-pressure (suction/evaporator) side."
+  },
+  {
+    "number": 23,
+    "heading": "Compression Refrigeration Systems",
+    "question": "Which of the following is a disadvantage of a factory assembled packaged refrigerant?",
+    "options": {
+      "A": "Components are designed to match each other",
+      "B": "Parts cannot be ordered and installed separately",
+      "C": "The unit is equipped with all the required auxiliary equipment",
+      "D": "Space requirements are minimised",
+      "E": "The unit is more compact"
+    },
+    "correctAnswer": "B",
+    "explanation": "Factory-assembled packaged chillers are compact and pre-matched, but individual internal components are not ordered or field-erected separately."
+  },
+  {
+    "number": 24,
+    "heading": "Compression Refrigeration Systems",
+    "question": "An evaporator that contains only a small amount of liquid refrigerant at any time is what type of evaporator?",
+    "options": {
+      "A": "Dry evaporator",
+      "B": "A multi coil evaporator",
+      "C": "Flooded evaporator",
+      "D": "All of the above",
+      "E": "None of the above"
+    },
+    "correctAnswer": "A",
+    "explanation": "A dry (direct expansion) evaporator holds only a small charge of liquid refrigerant at any time, vaporizing it as it passes through."
+  },
+  {
+    "number": 25,
+    "heading": "Compression Refrigeration Systems",
+    "question": "The main difference between dry evaporators and flooded evaporator is:",
+    "options": {
+      "A": "The dry evaporator cannot cool liquids",
+      "B": "The field maintenance availability of the types",
+      "C": "The size of the evaporator",
+      "D": "The method of refrigerant circulation",
+      "E": "The type of refrigerant used"
+    },
+    "correctAnswer": "D",
+    "explanation": "Dry vs. flooded evaporators differ primarily in how refrigerant is fed and circulated through the heat-transfer tubes."
+  },
+  {
+    "number": 26,
+    "heading": "Compression Refrigeration Systems",
+    "question": "Which of the following statements about a system that circulates warm brine back to a brine tank is true?",
+    "options": {
+      "A": "The evaporator in the system is located in direct contact with the material being refrigerated",
+      "B": "The condenser in the system is located in direct contact with the material being refrigerated",
+      "C": "The brine or water is the refrigerant",
+      "D": "The evaporator cools the brine",
+      "E": "The system is a direct refrigeration system"
+    },
+    "correctAnswer": "D",
+    "explanation": "In an indirect brine system, the evaporator cools the brine/secondary fluid, which circulates to remove heat from the load."
+  },
+  {
+    "number": 27,
+    "heading": "Compression Refrigeration Systems",
+    "question": "Air-cooled HVAC condensers of large capacity are found mainly in which of the following locations?",
+    "options": {
+      "A": "Closed rooms with low air circulation",
+      "B": "Warm dry rooms",
+      "C": "Mechanical rooms",
+      "D": "Roof tops",
+      "E": "Cold rooms with low air circulation"
+    },
+    "correctAnswer": "D",
+    "explanation": "Large air-cooled condensers are typically placed outdoors on rooftops where unobstructed airflow and heat rejection are available."
+  },
+  {
+    "number": 28,
+    "heading": "Compression Refrigeration Systems",
+    "question": "The design pressure of the high side is dependant on:",
+    "options": {
+      "A": "Temperature of the condensing medium",
+      "B": "Pressure of the condensing medium",
+      "C": "Temperature of the vapourizing medium",
+      "D": "The pressure of the evaporator",
+      "E": "Flow of refrigerant"
+    },
+    "correctAnswer": "A",
+    "explanation": "High-side condensing pressure depends on the temperature of the cooling/condensing medium (air or water) and refrigerant properties."
+  },
+  {
+    "number": 29,
+    "heading": "Compression Refrigeration Systems",
+    "question": "The amount of water used in an evaporative condenser is only a small percentage of that used in a water-cooled condenser of the same capacity. This is due primarily to what?",
+    "options": {
+      "A": "Water being recirculated",
+      "B": "The evaporating condensers spray refrigerated water onto condensing coil",
+      "C": "Water evaporating requires a large amount of latent heat",
+      "D": "Evaporating condensers also use air to cool the refrigerant",
+      "E": "None of the above"
+    },
+    "correctAnswer": "C",
+    "explanation": "Evaporative condensers use very little water because evaporating water absorbs a large amount of latent heat for each kilogram evaporated."
+  },
+  {
+    "number": 30,
+    "heading": "Compression Refrigeration Systems",
+    "question": "In the evaporator:",
+    "options": {
+      "A": "The surrounding medium evaporates",
+      "B": "The refrigerant is condensed",
+      "C": "The refrigerant absorbs heat from the surrounding medium",
+      "D": "The refrigerant absorbs heat from the compressor cooling system",
+      "E": "The refrigerant rejects heat to the cooling tower"
+    },
+    "correctAnswer": "C",
+    "explanation": "Inside the evaporator, liquid refrigerant absorbs heat from the surrounding air, water, or brine and boils into vapor."
+  }
+]

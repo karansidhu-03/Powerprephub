@@ -1,0 +1,282 @@
+[
+  {
+    "number": 1,
+    "heading": "Conditioning the Air",
+    "question": "Dew point can be best defined as the:",
+    "options": {
+      "A": "Temperature that air will begin to evaporate moisture",
+      "B": "Absolute temperature at which air upon cooling will vaporize moisture",
+      "C": "Temperature at which air upon cooling becomes saturated and will begin to condense out water vapour below this temperature",
+      "D": "Absolute temperature at which air upon heating will evaporate moisture",
+      "E": "Atmospheric pressure at which air will condense moisture"
+    },
+    "correctAnswer": "C",
+    "explanation": "Dew point is the temperature at which moist air cooled at constant pressure reaches 100% saturation and begins condensing water vapor into liquid dew."
+  },
+  {
+    "number": 2,
+    "heading": "Conditioning the Air",
+    "question": "Wet-bulb temperature is:",
+    "options": {
+      "A": "The temperature indicated by a thermometer having it's bulb covered by a water-wetted wick or cloth and the bulb is exposed to a rapidly moving stream of air",
+      "B": "Not required to find the relative humidity",
+      "C": "The dew point temperature",
+      "D": "Always less than the dry-bulb temperature",
+      "E": "The same as the dry-bulb temperature if the relative humidity is less than 100%"
+    },
+    "correctAnswer": "A",
+    "explanation": "Wet-bulb temperature is measured using a thermometer whose bulb is wrapped in a moistened wick exposed to moving air, cooling via evaporative heat loss."
+  },
+  {
+    "number": 3,
+    "heading": "Conditioning the Air",
+    "question": "The comfort of human beings is affected by the atmospheric conditions that surround them, which of the following is not an atmospheric condition that affects comfort?",
+    "options": {
+      "A": "Saturation temperature",
+      "B": "Relative humidity",
+      "C": "Air movement",
+      "D": "Temperature",
+      "E": "Air cleanliness"
+    },
+    "correctAnswer": "A",
+    "explanation": "Saturation temperature (dew point) is a thermodynamic state property rather than a direct environmental comfort parameter like temperature, humidity, air movement, and cleanliness."
+  },
+  {
+    "number": 4,
+    "heading": "Conditioning the Air",
+    "question": "A measure of comfort that involves the combined effects of the dry bulb temperature, relative humidity and air movement is defined as:",
+    "options": {
+      "A": "Comfort zone",
+      "B": "Shock effect",
+      "C": "Effective temperature",
+      "D": "Psychrometric climate",
+      "E": "Comfort condition"
+    },
+    "correctAnswer": "C",
+    "explanation": "Effective temperature combines dry-bulb temperature, relative humidity, and air motion into a single perceived warmth/comfort index."
+  },
+  {
+    "number": 5,
+    "heading": "Conditioning the Air",
+    "question": "Dry-bulb temperature is:",
+    "options": {
+      "A": "The same as the wet-bulb temperature if the relative humidity is less than 100%",
+      "B": "Not required to find the relative humidity",
+      "C": "The dew point temperature",
+      "D": "The absolute temperature corresponding to the atmospheric pressure",
+      "E": "The temperature of the air measured with an ordinary thermometer"
+    },
+    "correctAnswer": "E",
+    "explanation": "Dry-bulb temperature is the standard ambient air temperature read by a regular thermometer shielded from radiation and moisture."
+  },
+  {
+    "number": 6,
+    "heading": "Conditioning the Air",
+    "question": "The difference between the wet and dry bulb readings is called the:",
+    "options": {
+      "A": "Relative humidity",
+      "B": "Correction factor",
+      "C": "Dew point",
+      "D": "Dry bulb depression",
+      "E": "Wet bulb depression"
+    },
+    "correctAnswer": "E",
+    "explanation": "The temperature difference between the dry-bulb and wet-bulb readings is defined as the wet-bulb depression."
+  },
+  {
+    "number": 7,
+    "heading": "Conditioning the Air",
+    "question": "A factor that does not influence human comfort is:",
+    "options": {
+      "A": "Air density",
+      "B": "Air quality",
+      "C": "Temperature",
+      "D": "Humidity",
+      "E": "Air movement"
+    },
+    "correctAnswer": "A",
+    "explanation": "Ambient air density variation does not directly govern perceived thermal comfort compared with air temperature, humidity, air velocity, and air quality."
+  },
+  {
+    "number": 8,
+    "heading": "Conditioning the Air",
+    "question": "What is wet-bulb depression?",
+    "options": {
+      "A": "Decrease in relative humidity",
+      "B": "The difference between the dry-bulb temperature and the wet-bulb temperature",
+      "C": "Decrease in absolute humidity",
+      "D": "The sum of the wet-bulb temperature and the dry-bulb temperature",
+      "E": "Lowering the thermometer bulb into water"
+    },
+    "correctAnswer": "B",
+    "explanation": "Wet-bulb depression equals dry-bulb temperature minus wet-bulb temperature and reflects evaporative cooling potential (and dryness of the air)."
+  },
+  {
+    "number": 9,
+    "heading": "Conditioning the Air",
+    "question": "The composition of dry air is generally taken to be:",
+    "options": {
+      "A": "21% oxygen and 79% carbon dioxide by volume",
+      "B": "24% oxygen and 76% nitrogen by volume",
+      "C": "23.2% oxygen and 76.8% nitrogen by volume",
+      "D": "21% oxygen and 79% nitrogen by weight",
+      "E": "23.2% oxygen and 76.8% nitrogen by mass"
+    },
+    "correctAnswer": "E",
+    "explanation": "By mass (weight), dry air is approximated as 23.2% oxygen and 76.8% nitrogen (whereas by volume it is roughly 21% oxygen and 78–79% nitrogen)."
+  },
+  {
+    "number": 10,
+    "heading": "Conditioning the Air",
+    "question": "A typical air handling unit will have all of these except:",
+    "options": {
+      "A": "Fan and filters",
+      "B": "Back flow preventer",
+      "C": "Dampers",
+      "D": "Humidifier",
+      "E": "Heating and cooling"
+    },
+    "correctAnswer": "B",
+    "explanation": "A backflow preventer is a plumbing/water check device, not an air-side component of a standard HVAC air handling unit."
+  },
+  {
+    "number": 11,
+    "heading": "Conditioning the Air",
+    "question": "Air that is fully saturated has a relative humidity of:",
+    "options": {
+      "A": "100%",
+      "B": "90%",
+      "C": "96.8%",
+      "D": "10%",
+      "E": "101%"
+    },
+    "correctAnswer": "A",
+    "explanation": "Saturated air holds the maximum possible water vapor for its temperature, corresponding to 100% relative humidity."
+  },
+  {
+    "number": 12,
+    "heading": "Conditioning the Air",
+    "question": "Absolute or specific humidity is:",
+    "options": {
+      "A": "The actual mass of moisture present in a specific amount of air",
+      "B": "The mass of moisture present in a specific amount of air at that absolute temperature",
+      "C": "The ratio of the mass of moisture contained in a specific amount of air to the maximum amount of moisture this specific amount of air can contain",
+      "D": "A specific amount of air saturated with moisture",
+      "E": "The maximum mass of moisture that a specific amount of air can hold"
+    },
+    "correctAnswer": "A",
+    "explanation": "Specific/absolute humidity is the actual mass of water vapor present in a given mass/volume of air."
+  },
+  {
+    "number": 13,
+    "heading": "Conditioning the Air",
+    "question": "The term \"relative humidity\" applies to the:",
+    "options": {
+      "A": "Amount of moisture in the air",
+      "B": "Amount of humidity in the air",
+      "C": "Weight of moisture in the air",
+      "D": "Dryness fraction of the air",
+      "E": "Percentage of moisture in the air as compared to the amount of moisture the air can hold at a specific temperature"
+    },
+    "correctAnswer": "E",
+    "explanation": "Relative humidity expresses the moisture contained in air as a percentage of the maximum moisture the air can hold at that same temperature."
+  },
+  {
+    "number": 14,
+    "heading": "Conditioning the Air",
+    "question": "Air conditioning involves:",
+    "options": {
+      "A": "Only the cooling of the air in a conditioned space",
+      "B": "Control of the air temperature, humidity, circulation, and removal of contaminants",
+      "C": "Only the control of humidity and temperature",
+      "D": "Only air purification",
+      "E": "Only the control of air temperature"
+    },
+    "correctAnswer": "B",
+    "explanation": "Full air conditioning encompasses controlling temperature, humidity, air circulation/distribution, and air cleanliness (contaminant removal)."
+  },
+  {
+    "number": 15,
+    "heading": "Conditioning the Air",
+    "question": "The main categories of air conditioning systems are Central, Combined and:",
+    "options": {
+      "A": "Roof top",
+      "B": "Cojoined",
+      "C": "Decentralized",
+      "D": "Unitary",
+      "E": "Separated"
+    },
+    "correctAnswer": "D",
+    "explanation": "HVAC air conditioning systems are broadly classified into Central, Unitary, and Combined systems."
+  },
+  {
+    "number": 16,
+    "heading": "Conditioning the Air",
+    "question": "This air handling unit will vary the ratio of recirculated to mixed air depending on the local weather.",
+    "options": {
+      "A": "Continuous makeup",
+      "B": "Mixed percentage",
+      "C": "Fixed percentage",
+      "D": "Full recirculation",
+      "E": "Constant flow"
+    },
+    "correctAnswer": "B",
+    "explanation": "Mixed-percentage air handling units modulate outdoor and recirculated return air ratios in response to outdoor weather/economizer conditions."
+  },
+  {
+    "number": 17,
+    "heading": "Conditioning the Air",
+    "question": "The outside temperature at -25°C is saturated (Air at -25°C holds a maximum of 0.0005 kg of moisture/kg of water). This air is drawn into the building and heated to 21°C (air at 21°C holds a maximum of 0.015 kg of moisture/kg of water). What is the relative humidity of the air inside?",
+    "options": {
+      "A": "4.5%",
+      "B": "3.3%",
+      "C": "0.5%",
+      "D": "10.6%",
+      "E": "0.015%"
+    },
+    "correctAnswer": "B",
+    "explanation": "RH = (0.0005 / 0.015) × 100% = 3.33% ≈ 3.3%."
+  },
+  {
+    "number": 18,
+    "heading": "Conditioning the Air",
+    "question": "Mixed air is:",
+    "options": {
+      "A": "A mixture of wet and dry air",
+      "B": "Stratified air",
+      "C": "A mixture of return and makeup air",
+      "D": "A mixture of hot and cold air",
+      "E": "Turbulent air"
+    },
+    "correctAnswer": "C",
+    "explanation": "Mixed air (MA) in an air handler is the blend of recirculated return air (RA) and incoming outdoor makeup air (OA)."
+  },
+  {
+    "number": 19,
+    "heading": "Conditioning the Air",
+    "question": "Shock effect is:",
+    "options": {
+      "A": "A constant effective temperature of 15°C",
+      "B": "More apparent in the winter",
+      "C": "A constant dry bulb temperature of 25°C",
+      "D": "A constant wet bulb temperature of 25°C",
+      "E": "The discomfort felt when a person moves from a much hotter space to a much cooler place or vice versa"
+    },
+    "correctAnswer": "E",
+    "explanation": "Shock effect describes the abrupt thermal discomfort experienced when moving rapidly between strongly contrasting indoor and outdoor temperatures/humidities."
+  },
+  {
+    "number": 20,
+    "heading": "Conditioning the Air",
+    "question": "Air used for ventilating purposes in an office building should be kept within a certain range of relative humidity as indicated below:",
+    "options": {
+      "A": "40 to 50%",
+      "B": "30 to 70%",
+      "C": "30 to 50%",
+      "D": "50 to 60%",
+      "E": "10 to 30%"
+    },
+    "correctAnswer": "B",
+    "explanation": "Indoor relative humidity for comfort and ventilation in offices is generally maintained within a broad acceptable band of about 30% to 70%."
+  }
+]
