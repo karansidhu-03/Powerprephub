@@ -166,7 +166,9 @@ import b8chp2 from "./Part B/Chp/BookB8/chp2.json";
 import b8chp3 from "./Part B/Chp/BookB8/chp3.json";
 
 // Part B — Book B10 chapters (chp1-chp3 and full book not yet provided)
-// Part B — Book B9 chapters (chp1 and full book not yet provided)
+// Part B — Book B9 full book + chapters
+import bookB9 from "./Part B/Chp/BookB9/bookb9.json";
+import b9chp1 from "./Part B/Chp/BookB9/chp1.json";
 import b9chp2 from "./Part B/Chp/BookB9/chp2.json";
 import b9chp3 from "./Part B/Chp/BookB9/chp3.json";
 import b9chp4 from "./Part B/Chp/BookB9/chp4.json";
@@ -1115,6 +1117,16 @@ const bookB8Chapters: Paper[] = [
 ];
 
 const bookB9Chapters: Paper[] = [
+  makePaper(
+    "b9-fullbook",
+    "Full Book B9 Exam",
+    toQuestions(bookB9 as unknown as RawNumberQuestion[], "Book B9 — Basic Concepts of Compression and Absorption Refrigeration"),
+  ),
+  makePaper(
+    "b9-chp1",
+    "Refrigeration Basics",
+    toQuestions(b9chp1 as unknown as RawNumberQuestion[]),
+  ),
   makePaper(
     "b9-chp2",
     "Compression Refrigeration Systems",
