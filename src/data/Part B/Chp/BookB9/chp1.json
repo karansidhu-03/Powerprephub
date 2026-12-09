@@ -1,0 +1,422 @@
+[
+  {
+    "number": 1,
+    "heading": "Refrigeration Basics",
+    "question": "Which column of the refrigeration tables lists the absolute pressure in kPa?",
+    "options": {
+      "A": "Column 3",
+      "B": "Column 5",
+      "C": "Column 1",
+      "D": "Column 4",
+      "E": "Column 2"
+    },
+    "correctAnswer": "E",
+    "explanation": "In standard power engineering refrigeration property tables, Column 2 lists saturation/absolute pressure in kPa alongside temperature in Column 1."
+  },
+  {
+    "number": 2,
+    "heading": "Refrigeration Basics",
+    "question": "The device installed between the liquid receiver and the evaporator to control flow is:",
+    "options": {
+      "A": "Relief valve",
+      "B": "Copper pipe",
+      "C": "Metering device",
+      "D": "Compressor",
+      "E": "Vent"
+    },
+    "correctAnswer": "C",
+    "explanation": "A metering (expansion) device sits between the liquid receiver/condenser and evaporator to meter refrigerant flow and drop pressure."
+  },
+  {
+    "number": 3,
+    "heading": "Refrigeration Basics",
+    "question": "The standard refrigeration cycle is used to compare refrigerants and machines operating under comparable conditions. These standard conditions are:",
+    "options": {
+      "A": "1 030 kPa and atmospheric pressure",
+      "B": "-30°C condensing and 15°C evaporating",
+      "C": "30 kPa and atmospheric temperature",
+      "D": "30 kPa and atmospheric pressure",
+      "E": "30°C condensing and -15°C evaporating"
+    },
+    "correctAnswer": "E",
+    "explanation": "Standard rating conditions for comparing refrigerants and refrigeration cycles are 30°C condensing temperature and -15°C evaporating temperature."
+  },
+  {
+    "number": 4,
+    "heading": "Refrigeration Basics",
+    "question": "Raising the condensing point (saturation temperature) of the refrigerant vapour above the temperature of the cooling medium is the function of the:",
+    "options": {
+      "A": "Condenser",
+      "B": "Compressor",
+      "C": "Absorber",
+      "D": "Refrigerant",
+      "E": "Evaporator"
+    },
+    "correctAnswer": "B",
+    "explanation": "The compressor raises refrigerant pressure and saturation temperature above the cooling medium's temperature so heat can be rejected in the condenser."
+  },
+  {
+    "number": 5,
+    "heading": "Refrigeration Basics",
+    "question": "Which of the following has the highest boiling point?",
+    "options": {
+      "A": "Freon 22",
+      "B": "R 134a",
+      "C": "Ammonia",
+      "D": "R 123",
+      "E": "Water"
+    },
+    "correctAnswer": "E",
+    "explanation": "At atmospheric pressure, water boils at 100°C—higher than R-123 (~27.8°C), ammonia (-33.3°C), R-134a (-26.1°C), or R-22 (-40.8°C)."
+  },
+  {
+    "number": 6,
+    "heading": "Refrigeration Basics",
+    "question": "R-744 (Carbon Dioxide) is non-toxic and non-flammable. Which of the following groups does it belong to?",
+    "options": {
+      "A": "Group A1",
+      "B": "Group A3",
+      "C": "Group B2",
+      "D": "Group A2",
+      "E": "Group B4"
+    },
+    "correctAnswer": "A",
+    "explanation": "ASHRAE/CSA B52 safety classification places non-toxic, non-flammable refrigerants like R-744 (CO2) in Group A1."
+  },
+  {
+    "number": 7,
+    "heading": "Refrigeration Basics",
+    "question": "Which of the following is not a thermodynamic property of a refrigerant?",
+    "options": {
+      "A": "Density",
+      "B": "Entropy",
+      "C": "Miscibility",
+      "D": "Volume",
+      "E": "Enthalpy"
+    },
+    "correctAnswer": "C",
+    "explanation": "Miscibility (ability to mix with lubricating oil) is a chemical/lubrication compatibility property rather than a pure thermodynamic state property."
+  },
+  {
+    "number": 8,
+    "heading": "Refrigeration Basics",
+    "question": "The compressor draws vapour at ____ and discharges it _____.",
+    "options": {
+      "A": "High temperature, low temperature",
+      "B": "Low pressure, low temperature",
+      "C": "Low flow, high flow",
+      "D": "Low pressure, high pressure",
+      "E": "Low temperature, low pressure"
+    },
+    "correctAnswer": "D",
+    "explanation": "The compressor draws low-pressure vapor from the evaporator and discharges high-pressure vapor to the condenser."
+  },
+  {
+    "number": 9,
+    "heading": "Refrigeration Basics",
+    "question": "The refrigerating effect of a refrigerant is:",
+    "options": {
+      "A": "Equal to its latent heat of vaporization",
+      "B": "Equal to its specific heat capacity",
+      "C": "Equal to its specific volume",
+      "D": "Greater than its latent heat of vaporization",
+      "E": "Less than its latent heat of vaporization"
+    },
+    "correctAnswer": "A",
+    "explanation": "Refrigerating effect (ideal/latent basis) corresponds to the heat absorbed during vaporization in the evaporator."
+  },
+  {
+    "number": 10,
+    "heading": "Refrigeration Basics",
+    "question": "In the vapour compression type of refrigeration system, the liquid refrigerant is changed to a gas in the:",
+    "options": {
+      "A": "Condenser",
+      "B": "Evaporator",
+      "C": "Charging drum",
+      "D": "Compressor",
+      "E": "Receiver"
+    },
+    "correctAnswer": "B",
+    "explanation": "In a vapor-compression cycle, liquid refrigerant absorbs heat and vaporizes (changes to a gas/vapor) inside the evaporator."
+  },
+  {
+    "number": 11,
+    "heading": "Refrigeration Basics",
+    "question": "When drawing a Pressure Enthalpy diagram for a compression refrigeration system, the four corner points correspond to:",
+    "options": {
+      "A": "Condenser and evaporator inlet and outlet",
+      "B": "Compressor inlet and outlet temperatures",
+      "C": "Compressor outlet and condenser inlet",
+      "D": "Compressor inlet and evaporator outlet",
+      "E": "Compressor power and flow rate"
+    },
+    "correctAnswer": "A",
+    "explanation": "On a pressure-enthalpy (P-h) diagram, the four main cycle vertices represent the inlets and outlets of the evaporator and condenser."
+  },
+  {
+    "number": 12,
+    "heading": "Refrigeration Basics",
+    "question": "The latent heat of fusion of ice is:",
+    "options": {
+      "A": "The sensible heat required for melting ice",
+      "B": "4.2 kJ per gram",
+      "C": "The latent heat required for evaporation of ice",
+      "D": "335 kJ per kg",
+      "E": "335 kJ per ton"
+    },
+    "correctAnswer": "D",
+    "explanation": "The latent heat of fusion of ice/water at 0°C is approximately 335 kJ/kg (334–335 kJ/kg)."
+  },
+  {
+    "number": 13,
+    "heading": "Refrigeration Basics",
+    "question": "Ammonia refrigerants:",
+    "options": {
+      "A": "Mix well with oil",
+      "B": "Have low latent heat capacity",
+      "C": "Are well suited for industrial refrigeration",
+      "D": "Are safe",
+      "E": "Are non toxic"
+    },
+    "correctAnswer": "C",
+    "explanation": "Ammonia (R-717) has a high latent heat of vaporization and is widely used in industrial refrigeration plants."
+  },
+  {
+    "number": 14,
+    "heading": "Refrigeration Basics",
+    "question": "The ideal commercial refrigerant should:",
+    "options": {
+      "A": "Have high condensing pressure",
+      "B": "Have a high boiling point",
+      "C": "Have a low latent heat capacity",
+      "D": "Be environmentally friendly",
+      "E": "Be the least costly"
+    },
+    "correctAnswer": "D",
+    "explanation": "Modern refrigerant selection prioritizes environmental compatibility (low ODP/GWP) along with safety and thermodynamic performance."
+  },
+  {
+    "number": 15,
+    "heading": "Refrigeration Basics",
+    "question": "In the case of a simple ice box, which of the following heat transfers is correct?",
+    "options": {
+      "A": "Air gives up latent heat; ice does not gain any heat",
+      "B": "Air gives up sensible heat; ice gains latent heat",
+      "C": "Air gives up latent heat; ice gains latent heat",
+      "D": "Air gives up sensible heat; ice gains sensible heat",
+      "E": "Air gives up sensible heat; ice does not gain any heat"
+    },
+    "correctAnswer": "B",
+    "explanation": "In an ice box, warm air cools by giving up sensible heat while ice melts at constant temperature by absorbing latent heat of fusion."
+  },
+  {
+    "number": 16,
+    "heading": "Refrigeration Basics",
+    "question": "A liquid evaporating is an example of a:",
+    "options": {
+      "A": "Loss of latent heat",
+      "B": "No change in heat content",
+      "C": "Gain of sensible heat",
+      "D": "Loss of sensible heat",
+      "E": "Gain of latent heat"
+    },
+    "correctAnswer": "E",
+    "explanation": "Evaporation at constant temperature involves absorbing latent heat of vaporization from the surroundings."
+  },
+  {
+    "number": 17,
+    "heading": "Refrigeration Basics",
+    "question": "The ratio of heat absorbed in the evaporator to compressor energy used is:",
+    "options": {
+      "A": "TR",
+      "B": "Pressure ratio",
+      "C": "NRE",
+      "D": "Compression ratio",
+      "E": "COP"
+    },
+    "correctAnswer": "E",
+    "explanation": "Coefficient of Performance (COP) is the ratio of useful refrigeration effect (heat removed in evaporator) to compressor work/energy input."
+  },
+  {
+    "number": 18,
+    "heading": "Refrigeration Basics",
+    "question": "R 134a refrigerant is:",
+    "options": {
+      "A": "Not miscible with polyolester oil",
+      "B": "Corrosive on aluminum",
+      "C": "Corrosive on copper",
+      "D": "A heat transferring medium",
+      "E": "Mostly used in packing plants"
+    },
+    "correctAnswer": "D",
+    "explanation": "R-134a is a refrigerant (heat-transfer medium) used in air conditioning and refrigeration systems."
+  },
+  {
+    "number": 19,
+    "heading": "Refrigeration Basics",
+    "question": "Which of the following characteristics is common in all of the Group B refrigerants?",
+    "options": {
+      "A": "Average flammability",
+      "B": "Low flammability",
+      "C": "Lower toxicity",
+      "D": "High flammability",
+      "E": "Higher toxicity"
+    },
+    "correctAnswer": "E",
+    "explanation": "In ASHRAE/CSA B52 refrigerant safety classifications, 'B' designates higher toxicity compared to 'A' (lower toxicity)."
+  },
+  {
+    "number": 20,
+    "heading": "Refrigeration Basics",
+    "question": "The refrigerant with the highest refrigerating effect per kg of any refrigerant is:",
+    "options": {
+      "A": "Propane",
+      "B": "Ammonia",
+      "C": "Water",
+      "D": "Freon 22",
+      "E": "Carbon dioxide"
+    },
+    "correctAnswer": "B",
+    "explanation": "Among common refrigerants (excluding water as a high-temp vapor medium), ammonia has the highest latent heat / refrigerating effect per kilogram."
+  },
+  {
+    "number": 21,
+    "heading": "Refrigeration Basics",
+    "question": "In a closed vessel, the boiling point of water can be raised by:",
+    "options": {
+      "A": "Lowering the pressure in the vessel",
+      "B": "Raising the pressure in the vessel",
+      "C": "Raising the level of the water in the vessel",
+      "D": "Lowering the level of the water in the vessel",
+      "E": "Raising the temperature in the vessel"
+    },
+    "correctAnswer": "B",
+    "explanation": "In a closed vessel, increasing pressure raises the saturation (boiling) temperature of water."
+  },
+  {
+    "number": 22,
+    "heading": "Refrigeration Basics",
+    "question": "Moisture in the refrigerant can lead to:",
+    "options": {
+      "A": "Ice formation",
+      "B": "Acid formation",
+      "C": "Corrosion",
+      "D": "Sludge formation",
+      "E": "All of these are correct"
+    },
+    "correctAnswer": "E",
+    "explanation": "Moisture in a refrigeration system can cause ice blockage, acid formation, corrosion, and oil/system sludge."
+  },
+  {
+    "number": 23,
+    "heading": "Refrigeration Basics",
+    "question": "A metering device that has a small bulb and monitors the evaporator superheat and controls the metering device is:",
+    "options": {
+      "A": "Safety valve",
+      "B": "Relief valve",
+      "C": "Blowdown valve",
+      "D": "Thermostatic expansion valve",
+      "E": "King valve"
+    },
+    "correctAnswer": "D",
+    "explanation": "A thermostatic expansion valve (TXV) uses a sensing bulb and capillary tube to regulate flow based on evaporator outlet superheat."
+  },
+  {
+    "number": 24,
+    "heading": "Refrigeration Basics",
+    "question": "After the high pressure liquid refrigerant leaves the condenser, it drains to the ____, then flows through the metering device to the _____.",
+    "options": {
+      "A": "Evaporator, condenser",
+      "B": "Receiver, evaporator",
+      "C": "Compressor, evaporator",
+      "D": "Compressor, condenser",
+      "E": "Receiver, compressor"
+    },
+    "correctAnswer": "B",
+    "explanation": "High-pressure liquid leaving the condenser flows into the liquid receiver and then through the metering device into the evaporator."
+  },
+  {
+    "number": 25,
+    "heading": "Refrigeration Basics",
+    "question": "Latent heat is removed from the refrigerant in the:",
+    "options": {
+      "A": "Evaporator",
+      "B": "Receiver",
+      "C": "Condenser",
+      "D": "Compressor",
+      "E": "Metering device"
+    },
+    "correctAnswer": "C",
+    "explanation": "In the condenser, hot vapor gives up sensible heat (desuperheating) and latent heat of condensation to become liquid."
+  },
+  {
+    "number": 26,
+    "heading": "Refrigeration Basics",
+    "question": "Calculate the Net Refrigerating Effect (NRE) of an ammonia refrigeration plant with a condenser temperature of 30°C and an evaporator temperature of -30°C.",
+    "options": {
+      "A": "1083 kJ/kg",
+      "B": "323 kJ/kg",
+      "C": "1050 kJ/kg",
+      "D": "1406 kJ/kg",
+      "E": "1103 kJ/kg"
+    },
+    "correctAnswer": "A",
+    "explanation": "Using standard ammonia property values (~30°C condensing vs. -30°C evaporating), Net Refrigerating Effect is approximately 1,083 kJ/kg."
+  },
+  {
+    "number": 27,
+    "heading": "Refrigeration Basics",
+    "question": "R-600 refrigerant belongs to the following group of refrigerants:",
+    "options": {
+      "A": "Group A3",
+      "B": "Group A2",
+      "C": "Group B2",
+      "D": "Group B1",
+      "E": "Group A1"
+    },
+    "correctAnswer": "A",
+    "explanation": "R-600 (butane) is a hydrocarbon refrigerant classified under Group A3 (lower toxicity, higher flammability)."
+  },
+  {
+    "number": 28,
+    "heading": "Refrigeration Basics",
+    "question": "Piping components and fittings that use copper or copper alloys should never be used with:",
+    "options": {
+      "A": "R 123",
+      "B": "R 744",
+      "C": "R 718",
+      "D": "R 717",
+      "E": "R 134a"
+    },
+    "correctAnswer": "D",
+    "explanation": "R-717 (ammonia) reacts chemically with copper and copper alloys and must not be used with copper piping or fittings."
+  },
+  {
+    "number": 29,
+    "heading": "Refrigeration Basics",
+    "question": "In actual systems there will be a gradual pressure drop through each side of the system due to:",
+    "options": {
+      "A": "The economiser",
+      "B": "Coefficients of expansion of system components",
+      "C": "Decomposition of refrigerants",
+      "D": "Superheating effects",
+      "E": "Friction in the evaporator, condenser, and piping"
+    },
+    "correctAnswer": "E",
+    "explanation": "Fluid friction along piping, valves, coils, and vessels causes gradual pressure drops around the refrigeration loop."
+  },
+  {
+    "number": 30,
+    "heading": "Refrigeration Basics",
+    "question": "The net refrigerating effect of a refrigerant is the amount of heat:",
+    "options": {
+      "A": "Discharged by the refrigerant in the evaporator",
+      "B": "Discharged by the condenser",
+      "C": "Absorbed by the refrigerant in the evaporator",
+      "D": "Absorbed by the refrigerant in the condenser",
+      "E": "Absorbed by the evaporator"
+    },
+    "correctAnswer": "C",
+    "explanation": "Net refrigerating effect (NRE) is the heat absorbed per kilogram of refrigerant in the evaporator."
+  }
+]

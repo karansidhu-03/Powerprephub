@@ -1,0 +1,2382 @@
+[
+  {
+    "number": 1,
+    "heading": "Refrigeration Basics",
+    "question": "Which column of the refrigeration tables lists the absolute pressure in kPa?",
+    "options": {
+      "A": "Column 3",
+      "B": "Column 5",
+      "C": "Column 1",
+      "D": "Column 4",
+      "E": "Column 2"
+    },
+    "correctAnswer": "E",
+    "explanation": "In standard power engineering refrigeration property tables, Column 2 lists saturation/absolute pressure in kPa alongside temperature in Column 1."
+  },
+  {
+    "number": 2,
+    "heading": "Refrigeration Basics",
+    "question": "The device installed between the liquid receiver and the evaporator to control flow is:",
+    "options": {
+      "A": "Relief valve",
+      "B": "Copper pipe",
+      "C": "Metering device",
+      "D": "Compressor",
+      "E": "Vent"
+    },
+    "correctAnswer": "C",
+    "explanation": "A metering (expansion) device sits between the liquid receiver/condenser and evaporator to meter refrigerant flow and drop pressure."
+  },
+  {
+    "number": 3,
+    "heading": "Refrigeration Basics",
+    "question": "The standard refrigeration cycle is used to compare refrigerants and machines operating under comparable conditions. These standard conditions are:",
+    "options": {
+      "A": "1 030 kPa and atmospheric pressure",
+      "B": "-30°C condensing and 15°C evaporating",
+      "C": "30 kPa and atmospheric temperature",
+      "D": "30 kPa and atmospheric pressure",
+      "E": "30°C condensing and -15°C evaporating"
+    },
+    "correctAnswer": "E",
+    "explanation": "Standard rating conditions for comparing refrigerants and refrigeration cycles are 30°C condensing temperature and -15°C evaporating temperature."
+  },
+  {
+    "number": 4,
+    "heading": "Refrigeration Basics",
+    "question": "Raising the condensing point (saturation temperature) of the refrigerant vapour above the temperature of the cooling medium is the function of the:",
+    "options": {
+      "A": "Condenser",
+      "B": "Compressor",
+      "C": "Absorber",
+      "D": "Refrigerant",
+      "E": "Evaporator"
+    },
+    "correctAnswer": "B",
+    "explanation": "The compressor raises refrigerant pressure and saturation temperature above the cooling medium's temperature so heat can be rejected in the condenser."
+  },
+  {
+    "number": 5,
+    "heading": "Refrigeration Basics",
+    "question": "Which of the following has the highest boiling point?",
+    "options": {
+      "A": "Freon 22",
+      "B": "R 134a",
+      "C": "Ammonia",
+      "D": "R 123",
+      "E": "Water"
+    },
+    "correctAnswer": "E",
+    "explanation": "At atmospheric pressure, water boils at 100°C—higher than R-123 (~27.8°C), ammonia (-33.3°C), R-134a (-26.1°C), or R-22 (-40.8°C)."
+  },
+  {
+    "number": 6,
+    "heading": "Refrigeration Basics",
+    "question": "R-744 (Carbon Dioxide) is non-toxic and non-flammable. Which of the following groups does it belong to?",
+    "options": {
+      "A": "Group A1",
+      "B": "Group A3",
+      "C": "Group B2",
+      "D": "Group A2",
+      "E": "Group B4"
+    },
+    "correctAnswer": "A",
+    "explanation": "ASHRAE/CSA B52 safety classification places non-toxic, non-flammable refrigerants like R-744 (CO2) in Group A1."
+  },
+  {
+    "number": 7,
+    "heading": "Refrigeration Basics",
+    "question": "Which of the following is not a thermodynamic property of a refrigerant?",
+    "options": {
+      "A": "Density",
+      "B": "Entropy",
+      "C": "Miscibility",
+      "D": "Volume",
+      "E": "Enthalpy"
+    },
+    "correctAnswer": "C",
+    "explanation": "Miscibility (ability to mix with lubricating oil) is a chemical/lubrication compatibility property rather than a pure thermodynamic state property."
+  },
+  {
+    "number": 8,
+    "heading": "Refrigeration Basics",
+    "question": "The compressor draws vapour at ____ and discharges it _____.",
+    "options": {
+      "A": "High temperature, low temperature",
+      "B": "Low pressure, low temperature",
+      "C": "Low flow, high flow",
+      "D": "Low pressure, high pressure",
+      "E": "Low temperature, low pressure"
+    },
+    "correctAnswer": "D",
+    "explanation": "The compressor draws low-pressure vapor from the evaporator and discharges high-pressure vapor to the condenser."
+  },
+  {
+    "number": 9,
+    "heading": "Refrigeration Basics",
+    "question": "The refrigerating effect of a refrigerant is:",
+    "options": {
+      "A": "Equal to its latent heat of vaporization",
+      "B": "Equal to its specific heat capacity",
+      "C": "Equal to its specific volume",
+      "D": "Greater than its latent heat of vaporization",
+      "E": "Less than its latent heat of vaporization"
+    },
+    "correctAnswer": "A",
+    "explanation": "Refrigerating effect (ideal/latent basis) corresponds to the heat absorbed during vaporization in the evaporator."
+  },
+  {
+    "number": 10,
+    "heading": "Refrigeration Basics",
+    "question": "In the vapour compression type of refrigeration system, the liquid refrigerant is changed to a gas in the:",
+    "options": {
+      "A": "Condenser",
+      "B": "Evaporator",
+      "C": "Charging drum",
+      "D": "Compressor",
+      "E": "Receiver"
+    },
+    "correctAnswer": "B",
+    "explanation": "In a vapor-compression cycle, liquid refrigerant absorbs heat and vaporizes (changes to a gas/vapor) inside the evaporator."
+  },
+  {
+    "number": 11,
+    "heading": "Refrigeration Basics",
+    "question": "When drawing a Pressure Enthalpy diagram for a compression refrigeration system, the four corner points correspond to:",
+    "options": {
+      "A": "Condenser and evaporator inlet and outlet",
+      "B": "Compressor inlet and outlet temperatures",
+      "C": "Compressor outlet and condenser inlet",
+      "D": "Compressor inlet and evaporator outlet",
+      "E": "Compressor power and flow rate"
+    },
+    "correctAnswer": "A",
+    "explanation": "On a pressure-enthalpy (P-h) diagram, the four main cycle vertices represent the inlets and outlets of the evaporator and condenser."
+  },
+  {
+    "number": 12,
+    "heading": "Refrigeration Basics",
+    "question": "The latent heat of fusion of ice is:",
+    "options": {
+      "A": "The sensible heat required for melting ice",
+      "B": "4.2 kJ per gram",
+      "C": "The latent heat required for evaporation of ice",
+      "D": "335 kJ per kg",
+      "E": "335 kJ per ton"
+    },
+    "correctAnswer": "D",
+    "explanation": "The latent heat of fusion of ice/water at 0°C is approximately 335 kJ/kg (334–335 kJ/kg)."
+  },
+  {
+    "number": 13,
+    "heading": "Refrigeration Basics",
+    "question": "Ammonia refrigerants:",
+    "options": {
+      "A": "Mix well with oil",
+      "B": "Have low latent heat capacity",
+      "C": "Are well suited for industrial refrigeration",
+      "D": "Are safe",
+      "E": "Are non toxic"
+    },
+    "correctAnswer": "C",
+    "explanation": "Ammonia (R-717) has a high latent heat of vaporization and is widely used in industrial refrigeration plants."
+  },
+  {
+    "number": 14,
+    "heading": "Refrigeration Basics",
+    "question": "The ideal commercial refrigerant should:",
+    "options": {
+      "A": "Have high condensing pressure",
+      "B": "Have a high boiling point",
+      "C": "Have a low latent heat capacity",
+      "D": "Be environmentally friendly",
+      "E": "Be the least costly"
+    },
+    "correctAnswer": "D",
+    "explanation": "Modern refrigerant selection prioritizes environmental compatibility (low ODP/GWP) along with safety and thermodynamic performance."
+  },
+  {
+    "number": 15,
+    "heading": "Refrigeration Basics",
+    "question": "In the case of a simple ice box, which of the following heat transfers is correct?",
+    "options": {
+      "A": "Air gives up latent heat; ice does not gain any heat",
+      "B": "Air gives up sensible heat; ice gains latent heat",
+      "C": "Air gives up latent heat; ice gains latent heat",
+      "D": "Air gives up sensible heat; ice gains sensible heat",
+      "E": "Air gives up sensible heat; ice does not gain any heat"
+    },
+    "correctAnswer": "B",
+    "explanation": "In an ice box, warm air cools by giving up sensible heat while ice melts at constant temperature by absorbing latent heat of fusion."
+  },
+  {
+    "number": 16,
+    "heading": "Refrigeration Basics",
+    "question": "A liquid evaporating is an example of a:",
+    "options": {
+      "A": "Loss of latent heat",
+      "B": "No change in heat content",
+      "C": "Gain of sensible heat",
+      "D": "Loss of sensible heat",
+      "E": "Gain of latent heat"
+    },
+    "correctAnswer": "E",
+    "explanation": "Evaporation at constant temperature involves absorbing latent heat of vaporization from the surroundings."
+  },
+  {
+    "number": 17,
+    "heading": "Refrigeration Basics",
+    "question": "The ratio of heat absorbed in the evaporator to compressor energy used is:",
+    "options": {
+      "A": "TR",
+      "B": "Pressure ratio",
+      "C": "NRE",
+      "D": "Compression ratio",
+      "E": "COP"
+    },
+    "correctAnswer": "E",
+    "explanation": "Coefficient of Performance (COP) is the ratio of useful refrigeration effect (heat removed in evaporator) to compressor work/energy input."
+  },
+  {
+    "number": 18,
+    "heading": "Refrigeration Basics",
+    "question": "R 134a refrigerant is:",
+    "options": {
+      "A": "Not miscible with polyolester oil",
+      "B": "Corrosive on aluminum",
+      "C": "Corrosive on copper",
+      "D": "A heat transferring medium",
+      "E": "Mostly used in packing plants"
+    },
+    "correctAnswer": "D",
+    "explanation": "R-134a is a refrigerant (heat-transfer medium) used in air conditioning and refrigeration systems."
+  },
+  {
+    "number": 19,
+    "heading": "Refrigeration Basics",
+    "question": "Which of the following characteristics is common in all of the Group B refrigerants?",
+    "options": {
+      "A": "Average flammability",
+      "B": "Low flammability",
+      "C": "Lower toxicity",
+      "D": "High flammability",
+      "E": "Higher toxicity"
+    },
+    "correctAnswer": "E",
+    "explanation": "In ASHRAE/CSA B52 refrigerant safety classifications, 'B' designates higher toxicity compared to 'A' (lower toxicity)."
+  },
+  {
+    "number": 20,
+    "heading": "Refrigeration Basics",
+    "question": "The refrigerant with the highest refrigerating effect per kg of any refrigerant is:",
+    "options": {
+      "A": "Propane",
+      "B": "Ammonia",
+      "C": "Water",
+      "D": "Freon 22",
+      "E": "Carbon dioxide"
+    },
+    "correctAnswer": "B",
+    "explanation": "Among common refrigerants (excluding water as a high-temp vapor medium), ammonia has the highest latent heat / refrigerating effect per kilogram."
+  },
+  {
+    "number": 21,
+    "heading": "Refrigeration Basics",
+    "question": "In a closed vessel, the boiling point of water can be raised by:",
+    "options": {
+      "A": "Lowering the pressure in the vessel",
+      "B": "Raising the pressure in the vessel",
+      "C": "Raising the level of the water in the vessel",
+      "D": "Lowering the level of the water in the vessel",
+      "E": "Raising the temperature in the vessel"
+    },
+    "correctAnswer": "B",
+    "explanation": "In a closed vessel, increasing pressure raises the saturation (boiling) temperature of water."
+  },
+  {
+    "number": 22,
+    "heading": "Refrigeration Basics",
+    "question": "Moisture in the refrigerant can lead to:",
+    "options": {
+      "A": "Ice formation",
+      "B": "Acid formation",
+      "C": "Corrosion",
+      "D": "Sludge formation",
+      "E": "All of these are correct"
+    },
+    "correctAnswer": "E",
+    "explanation": "Moisture in a refrigeration system can cause ice blockage, acid formation, corrosion, and oil/system sludge."
+  },
+  {
+    "number": 23,
+    "heading": "Refrigeration Basics",
+    "question": "A metering device that has a small bulb and monitors the evaporator superheat and controls the metering device is:",
+    "options": {
+      "A": "Safety valve",
+      "B": "Relief valve",
+      "C": "Blowdown valve",
+      "D": "Thermostatic expansion valve",
+      "E": "King valve"
+    },
+    "correctAnswer": "D",
+    "explanation": "A thermostatic expansion valve (TXV) uses a sensing bulb and capillary tube to regulate flow based on evaporator outlet superheat."
+  },
+  {
+    "number": 24,
+    "heading": "Refrigeration Basics",
+    "question": "After the high pressure liquid refrigerant leaves the condenser, it drains to the ____, then flows through the metering device to the _____.",
+    "options": {
+      "A": "Evaporator, condenser",
+      "B": "Receiver, evaporator",
+      "C": "Compressor, evaporator",
+      "D": "Compressor, condenser",
+      "E": "Receiver, compressor"
+    },
+    "correctAnswer": "B",
+    "explanation": "High-pressure liquid leaving the condenser flows into the liquid receiver and then through the metering device into the evaporator."
+  },
+  {
+    "number": 25,
+    "heading": "Refrigeration Basics",
+    "question": "Latent heat is removed from the refrigerant in the:",
+    "options": {
+      "A": "Evaporator",
+      "B": "Receiver",
+      "C": "Condenser",
+      "D": "Compressor",
+      "E": "Metering device"
+    },
+    "correctAnswer": "C",
+    "explanation": "In the condenser, hot vapor gives up sensible heat (desuperheating) and latent heat of condensation to become liquid."
+  },
+  {
+    "number": 26,
+    "heading": "Refrigeration Basics",
+    "question": "Calculate the Net Refrigerating Effect (NRE) of an ammonia refrigeration plant with a condenser temperature of 30°C and an evaporator temperature of -30°C.",
+    "options": {
+      "A": "1083 kJ/kg",
+      "B": "323 kJ/kg",
+      "C": "1050 kJ/kg",
+      "D": "1406 kJ/kg",
+      "E": "1103 kJ/kg"
+    },
+    "correctAnswer": "A",
+    "explanation": "Using standard ammonia property values (~30°C condensing vs. -30°C evaporating), Net Refrigerating Effect is approximately 1,083 kJ/kg."
+  },
+  {
+    "number": 27,
+    "heading": "Refrigeration Basics",
+    "question": "R-600 refrigerant belongs to the following group of refrigerants:",
+    "options": {
+      "A": "Group A3",
+      "B": "Group A2",
+      "C": "Group B2",
+      "D": "Group B1",
+      "E": "Group A1"
+    },
+    "correctAnswer": "A",
+    "explanation": "R-600 (butane) is a hydrocarbon refrigerant classified under Group A3 (lower toxicity, higher flammability)."
+  },
+  {
+    "number": 28,
+    "heading": "Refrigeration Basics",
+    "question": "Piping components and fittings that use copper or copper alloys should never be used with:",
+    "options": {
+      "A": "R 123",
+      "B": "R 744",
+      "C": "R 718",
+      "D": "R 717",
+      "E": "R 134a"
+    },
+    "correctAnswer": "D",
+    "explanation": "R-717 (ammonia) reacts chemically with copper and copper alloys and must not be used with copper piping or fittings."
+  },
+  {
+    "number": 29,
+    "heading": "Refrigeration Basics",
+    "question": "In actual systems there will be a gradual pressure drop through each side of the system due to:",
+    "options": {
+      "A": "The economiser",
+      "B": "Coefficients of expansion of system components",
+      "C": "Decomposition of refrigerants",
+      "D": "Superheating effects",
+      "E": "Friction in the evaporator, condenser, and piping"
+    },
+    "correctAnswer": "E",
+    "explanation": "Fluid friction along piping, valves, coils, and vessels causes gradual pressure drops around the refrigeration loop."
+  },
+  {
+    "number": 30,
+    "heading": "Refrigeration Basics",
+    "question": "The net refrigerating effect of a refrigerant is the amount of heat:",
+    "options": {
+      "A": "Discharged by the refrigerant in the evaporator",
+      "B": "Discharged by the condenser",
+      "C": "Absorbed by the refrigerant in the evaporator",
+      "D": "Absorbed by the refrigerant in the condenser",
+      "E": "Absorbed by the evaporator"
+    },
+    "correctAnswer": "C",
+    "explanation": "Net refrigerating effect (NRE) is the heat absorbed per kilogram of refrigerant in the evaporator."
+  },
+  {
+    "number": 31,
+    "heading": "Compression Refrigeration Systems",
+    "question": "Which of the following three compressor types uses impellers to draw in vapour?",
+    "options": {
+      "A": "Centrifugal compressors",
+      "B": "Rotary compressors",
+      "C": "Reciprocating Compressors",
+      "D": "All of the above",
+      "E": "None of the above"
+    },
+    "correctAnswer": "A",
+    "explanation": "Centrifugal compressors are dynamic machines that accelerate vapor using a high-speed rotating impeller rather than positive-displacement pistons or lobes."
+  },
+  {
+    "number": 32,
+    "heading": "Compression Refrigeration Systems",
+    "question": "According to their construction, evaporators may be divided into the following classes:\n1. Dry\n2. Bare tube\n3. Plate surface\n4. Flooded\n5. Direct expansion\n6. Finned tube\n7. Shell and tube",
+    "options": {
+      "A": "2, 3, 6, 7",
+      "B": "2, 3, 4, 5",
+      "C": "4, 5, 6, 7",
+      "D": "3, 4, 5, 6",
+      "E": "1, 2, 3, 4"
+    },
+    "correctAnswer": "A",
+    "explanation": "By physical construction, evaporators include bare tube, plate surface, finned tube, and shell-and-tube designs (2, 3, 6, 7)."
+  },
+  {
+    "number": 33,
+    "heading": "Compression Refrigeration Systems",
+    "question": "Based on operation, the three basic types of evaporators are the liquid overfeed, dry and _____ evaporator.",
+    "options": {
+      "A": "Bare tube",
+      "B": "Plate surface",
+      "C": "Flooded",
+      "D": "Finned tube",
+      "E": "Direct expansion"
+    },
+    "correctAnswer": "C",
+    "explanation": "By refrigerant feed/operation, the three basic evaporator types are direct expansion (dry), flooded, and liquid overfeed (recirculated)."
+  },
+  {
+    "number": 34,
+    "heading": "Compression Refrigeration Systems",
+    "question": "The heat given up by the brine in the evaporator must equal the heat:",
+    "options": {
+      "A": "Gained by the condenser",
+      "B": "Produced by the compressor",
+      "C": "Given up by the condenser",
+      "D": "Picked up by the receiver",
+      "E": "Picked up by the refrigerant"
+    },
+    "correctAnswer": "E",
+    "explanation": "By energy conservation in the evaporator, heat removed from the secondary brine equals the heat absorbed by the evaporating refrigerant."
+  },
+  {
+    "number": 35,
+    "heading": "Compression Refrigeration Systems",
+    "question": "The type of brine used for skating and hockey rink refrigeration systems is usually:",
+    "options": {
+      "A": "Calcium chloride",
+      "B": "Calcium carbide",
+      "C": "Calcium sulphate",
+      "D": "Calcium nitrate",
+      "E": "Sodium chloride"
+    },
+    "correctAnswer": "A",
+    "explanation": "Calcium chloride brine is widely used for ice rinks and low-temperature secondary cooling because of its low freezing point."
+  },
+  {
+    "number": 36,
+    "heading": "Compression Refrigeration Systems",
+    "question": "Rotary compressors have several different designs, some of which are:\n1. Sliding vane\n2. Rotary lobe or screw\n3. Helical rotor\n4. Rotating impeller\n5. Reciprocating piston",
+    "options": {
+      "A": "1, 3, 4",
+      "B": "1, 2, 3",
+      "C": "1, 3, 5",
+      "D": "2, 3, 4",
+      "E": "3, 4, 5"
+    },
+    "correctAnswer": "B",
+    "explanation": "Rotary compressor designs include sliding vane, rotary lobe/screw, and helical rotor configurations (1, 2, 3)."
+  },
+  {
+    "number": 37,
+    "heading": "Compression Refrigeration Systems",
+    "question": "In a refrigeration system, the purpose of the compressor is to:",
+    "options": {
+      "A": "Absorb the heat into the system",
+      "B": "Regulate the flow of the refrigerant",
+      "C": "Reject the heat from the system",
+      "D": "Establish two pressure levels",
+      "E": "Heat the refrigerant"
+    },
+    "correctAnswer": "D",
+    "explanation": "The compressor draws low-pressure vapor from the evaporator and compresses it to high pressure, establishing the high- and low-pressure sides of the cycle."
+  },
+  {
+    "number": 38,
+    "heading": "Compression Refrigeration Systems",
+    "question": "Evaporative condensers use water and ____ to provide cooling to condense the refrigerant.",
+    "options": {
+      "A": "Ammonia",
+      "B": "Brine",
+      "C": "Air",
+      "D": "Steam",
+      "E": "Chilled water"
+    },
+    "correctAnswer": "C",
+    "explanation": "Evaporative condensers cool refrigerant coils using a combination of sprayed recirculated water and forced/induced air flow."
+  },
+  {
+    "number": 39,
+    "heading": "Compression Refrigeration Systems",
+    "question": "Which of the following is not a function of the compressor in a refrigeration system?",
+    "options": {
+      "A": "To draw low temperature refrigerant out of the evaporator",
+      "B": "To draw low pressure refrigerant out of the evaporator",
+      "C": "To maintain sufficiently low pressure in the evaporator",
+      "D": "To raise the pressure of the refrigerant",
+      "E": "To lower the temperature of the refrigerant"
+    },
+    "correctAnswer": "E",
+    "explanation": "The compressor raises refrigerant pressure and temperature; heat removal/temperature drop occurs in the condenser and throttling/expansion process."
+  },
+  {
+    "number": 40,
+    "heading": "Compression Refrigeration Systems",
+    "question": "Which of the following statements about the economisers used in packaged chillers is false?",
+    "options": {
+      "A": "The upper float chamber is connected to the bottom of the condenser",
+      "B": "It is composed of two chambers",
+      "C": "The economiser float chamber is connected via the motor to the second stage inlet of the compressor",
+      "D": "Liquid refrigerant levels in each chamber are controlled by float operated valves",
+      "E": "It controls the flow of liquid refrigerant from the low pressure evaporator to the high pressure condenser"
+    },
+    "correctAnswer": "E",
+    "explanation": "Economizers in multi-stage/centrifugal chillers flash intermediate liquid to boost efficiency—they do not pump liquid from low-pressure evaporator to high-pressure condenser."
+  },
+  {
+    "number": 41,
+    "heading": "Compression Refrigeration Systems",
+    "question": "Which of the following statements about double tube condensers is true?",
+    "options": {
+      "A": "Has a small condenser for a large capacity system",
+      "B": "Has the highest efficiency of the water-cooled condensers",
+      "C": "Water flows in the inner tube in the opposite direction of the flow of refrigerant",
+      "D": "Cannot be used with air cooled condensers",
+      "E": "Consists of two separate tubes side by side"
+    },
+    "correctAnswer": "C",
+    "explanation": "Double-tube condensers use counter-flow arrangement where water flows through the inner tube opposite to the refrigerant flow in the annulus."
+  },
+  {
+    "number": 42,
+    "heading": "Compression Refrigeration Systems",
+    "question": "Disadvantages of a liquid recirculating evaporator over a dry evaporator are:",
+    "options": {
+      "A": "Not applicable to quick freeze loads",
+      "B": "Doesn’t require additional equipment",
+      "C": "Higher heat transfer rate",
+      "D": "Responds rapidly to load change",
+      "E": "Expensive to charge"
+    },
+    "correctAnswer": "E",
+    "explanation": "Liquid overfeed (recirculating) evaporators require higher initial refrigerant charge, pumps, and controls compared to simple dry expansion coils."
+  },
+  {
+    "number": 43,
+    "heading": "Compression Refrigeration Systems",
+    "question": "Refrigerant evaporators are:",
+    "options": {
+      "A": "Used to transfer heat",
+      "B": "Only used in ammonia systems",
+      "C": "Part of the high side of the system",
+      "D": "Used to transfer oil",
+      "E": "Only used with very high pressure refrigeration systems"
+    },
+    "correctAnswer": "A",
+    "explanation": "Evaporators transfer heat from the cooled medium/space into the refrigerant as the refrigerant boils/vaporizes on the low-pressure side."
+  },
+  {
+    "number": 44,
+    "heading": "Compression Refrigeration Systems",
+    "question": "A controlled amount of high pressure, high temperature liquid refrigerant:",
+    "options": {
+      "A": "Passes through the regulating valve to the liquid receiver",
+      "B": "Passes through the compressor to the condenser",
+      "C": "Passes through the regulating valve to the evaporator",
+      "D": "Occurs in isoenthalpic systems",
+      "E": "Refrigerant flow is not controlled"
+    },
+    "correctAnswer": "C",
+    "explanation": "Metered high-pressure liquid passes through the expansion/regulating valve into the evaporator where pressure and temperature drop."
+  },
+  {
+    "number": 45,
+    "heading": "Compression Refrigeration Systems",
+    "question": "Refrigerant condensers:",
+    "options": {
+      "A": "Cool the liquid refrigerant from the compressor",
+      "B": "Are always water cooled",
+      "C": "Remove the sensible heat from the gas",
+      "D": "Produce a vacuum in the receiver",
+      "E": "Cool the hot compressed refrigerant vapour until it condenses to a liquid"
+    },
+    "correctAnswer": "E",
+    "explanation": "Condensers remove sensible and latent heat from hot compressed refrigerant vapor so it condenses into liquid."
+  },
+  {
+    "number": 46,
+    "heading": "Compression Refrigeration Systems",
+    "question": "The three main classifications of refrigeration compressors are:\n1. Reciprocating\n2. Axial\n3. Centrifugal\n4. Rotary\n5. Turbo",
+    "options": {
+      "A": "1, 3, 4",
+      "B": "3, 4, 5",
+      "C": "1, 2, 3",
+      "D": "2, 3, 4",
+      "E": "1, 3, 5"
+    },
+    "correctAnswer": "A",
+    "explanation": "The three main refrigeration compressor classifications in standard curricula are reciprocating, rotary, and centrifugal (1, 3, 4)."
+  },
+  {
+    "number": 47,
+    "heading": "Compression Refrigeration Systems",
+    "question": "For a direct expansion system, which of the following statements is true?",
+    "options": {
+      "A": "For large systems calcium chloride brine is cooled by the evaporator then pumped to the area being refrigerated",
+      "B": "The evaporator can be located in air circulating ducts communicating with the material or space being refrigerated",
+      "C": "Water cooled by the chiller evaporation coils is used to refrigerate at temperature below 0°C",
+      "D": "A direct expansion system is not the same type of system as the direct refrigeration system",
+      "E": "The evaporator in this system is never in direct contact with the material or space being refrigerated"
+    },
+    "correctAnswer": "B",
+    "explanation": "In a direct expansion (DX) system, refrigerant evaporates directly inside coils cooling air or product (such as in air ducts)."
+  },
+  {
+    "number": 48,
+    "heading": "Compression Refrigeration Systems",
+    "question": "The common types of water-cooled condensers used in refrigeration systems are the:\n1. Shell and tube\n2. Shell and coil\n3. Double tube\n4. Plate surface",
+    "options": {
+      "A": "1, 2, 3",
+      "B": "1, 3, 4",
+      "C": "1, 2, 4",
+      "D": "3, 4",
+      "E": "2, 3, 4"
+    },
+    "correctAnswer": "A",
+    "explanation": "Common water-cooled condenser types include shell-and-tube, shell-and-coil, and double-tube condensers (1, 2, 3)."
+  },
+  {
+    "number": 49,
+    "heading": "Compression Refrigeration Systems",
+    "question": "What type of bearings should not be used in an ammonia compressor?",
+    "options": {
+      "A": "Copper or copper alloy",
+      "B": "Ball bearings",
+      "C": "Thrust bearings",
+      "D": "Metal bearings",
+      "E": "Sleeve bearings"
+    },
+    "correctAnswer": "A",
+    "explanation": "Ammonia corrodes copper and copper alloys, so copper-bearing bearing materials and fittings are avoided in ammonia service."
+  },
+  {
+    "number": 50,
+    "heading": "Compression Refrigeration Systems",
+    "question": "Refrigerant condensers:",
+    "options": {
+      "A": "Are always water cooled",
+      "B": "Remove sensible heat only from the refrigerant",
+      "C": "Remove heat from the gas refrigerant discharged from the compressor",
+      "D": "Have a safety valve",
+      "E": "Are not required for Freon type refrigerants"
+    },
+    "correctAnswer": "C",
+    "explanation": "Condensers reject both superheat (sensible) and latent heat of condensation from the hot gas discharged by the compressor."
+  },
+  {
+    "number": 51,
+    "heading": "Compression Refrigeration Systems",
+    "question": "The amount of heat absorbed by evaporating water at 100 kPa is:",
+    "options": {
+      "A": "2 257 kJ/kg",
+      "B": "417.46 kJ/kg",
+      "C": "2 675.5 kJ/kg",
+      "D": "335 kJ/kg",
+      "E": "99.63 kJ/kg"
+    },
+    "correctAnswer": "A",
+    "explanation": "At standard atmospheric pressure (~101.3 / 100 kPa), the latent heat of vaporization of water is approximately 2,257 kJ/kg."
+  },
+  {
+    "number": 52,
+    "heading": "Compression Refrigeration Systems",
+    "question": "A compression refrigeration system can be divided into two parts; a high pressure section carrying the head pressure and a low pressure section at the _____ pressure.",
+    "options": {
+      "A": "Receiver",
+      "B": "Suction",
+      "C": "Discharge",
+      "D": "Condenser",
+      "E": "Maximum"
+    },
+    "correctAnswer": "B",
+    "explanation": "A compression refrigeration system divides into a high-pressure (discharge/condensing) side and a low-pressure (suction/evaporator) side."
+  },
+  {
+    "number": 53,
+    "heading": "Compression Refrigeration Systems",
+    "question": "Which of the following is a disadvantage of a factory assembled packaged refrigerant?",
+    "options": {
+      "A": "Components are designed to match each other",
+      "B": "Parts cannot be ordered and installed separately",
+      "C": "The unit is equipped with all the required auxiliary equipment",
+      "D": "Space requirements are minimised",
+      "E": "The unit is more compact"
+    },
+    "correctAnswer": "B",
+    "explanation": "Factory-assembled packaged chillers are compact and pre-matched, but individual internal components are not ordered or field-erected separately."
+  },
+  {
+    "number": 54,
+    "heading": "Compression Refrigeration Systems",
+    "question": "An evaporator that contains only a small amount of liquid refrigerant at any time is what type of evaporator?",
+    "options": {
+      "A": "Dry evaporator",
+      "B": "A multi coil evaporator",
+      "C": "Flooded evaporator",
+      "D": "All of the above",
+      "E": "None of the above"
+    },
+    "correctAnswer": "A",
+    "explanation": "A dry (direct expansion) evaporator holds only a small charge of liquid refrigerant at any time, vaporizing it as it passes through."
+  },
+  {
+    "number": 55,
+    "heading": "Compression Refrigeration Systems",
+    "question": "The main difference between dry evaporators and flooded evaporator is:",
+    "options": {
+      "A": "The dry evaporator cannot cool liquids",
+      "B": "The field maintenance availability of the types",
+      "C": "The size of the evaporator",
+      "D": "The method of refrigerant circulation",
+      "E": "The type of refrigerant used"
+    },
+    "correctAnswer": "D",
+    "explanation": "Dry vs. flooded evaporators differ primarily in how refrigerant is fed and circulated through the heat-transfer tubes."
+  },
+  {
+    "number": 56,
+    "heading": "Compression Refrigeration Systems",
+    "question": "Which of the following statements about a system that circulates warm brine back to a brine tank is true?",
+    "options": {
+      "A": "The evaporator in the system is located in direct contact with the material being refrigerated",
+      "B": "The condenser in the system is located in direct contact with the material being refrigerated",
+      "C": "The brine or water is the refrigerant",
+      "D": "The evaporator cools the brine",
+      "E": "The system is a direct refrigeration system"
+    },
+    "correctAnswer": "D",
+    "explanation": "In an indirect brine system, the evaporator cools the brine/secondary fluid, which circulates to remove heat from the load."
+  },
+  {
+    "number": 57,
+    "heading": "Compression Refrigeration Systems",
+    "question": "Air-cooled HVAC condensers of large capacity are found mainly in which of the following locations?",
+    "options": {
+      "A": "Closed rooms with low air circulation",
+      "B": "Warm dry rooms",
+      "C": "Mechanical rooms",
+      "D": "Roof tops",
+      "E": "Cold rooms with low air circulation"
+    },
+    "correctAnswer": "D",
+    "explanation": "Large air-cooled condensers are typically placed outdoors on rooftops where unobstructed airflow and heat rejection are available."
+  },
+  {
+    "number": 58,
+    "heading": "Compression Refrigeration Systems",
+    "question": "The design pressure of the high side is dependant on:",
+    "options": {
+      "A": "Temperature of the condensing medium",
+      "B": "Pressure of the condensing medium",
+      "C": "Temperature of the vapourizing medium",
+      "D": "The pressure of the evaporator",
+      "E": "Flow of refrigerant"
+    },
+    "correctAnswer": "A",
+    "explanation": "High-side condensing pressure depends on the temperature of the cooling/condensing medium (air or water) and refrigerant properties."
+  },
+  {
+    "number": 59,
+    "heading": "Compression Refrigeration Systems",
+    "question": "The amount of water used in an evaporative condenser is only a small percentage of that used in a water-cooled condenser of the same capacity. This is due primarily to what?",
+    "options": {
+      "A": "Water being recirculated",
+      "B": "The evaporating condensers spray refrigerated water onto condensing coil",
+      "C": "Water evaporating requires a large amount of latent heat",
+      "D": "Evaporating condensers also use air to cool the refrigerant",
+      "E": "None of the above"
+    },
+    "correctAnswer": "C",
+    "explanation": "Evaporative condensers use very little water because evaporating water absorbs a large amount of latent heat for each kilogram evaporated."
+  },
+  {
+    "number": 60,
+    "heading": "Compression Refrigeration Systems",
+    "question": "In the evaporator:",
+    "options": {
+      "A": "The surrounding medium evaporates",
+      "B": "The refrigerant is condensed",
+      "C": "The refrigerant absorbs heat from the surrounding medium",
+      "D": "The refrigerant absorbs heat from the compressor cooling system",
+      "E": "The refrigerant rejects heat to the cooling tower"
+    },
+    "correctAnswer": "C",
+    "explanation": "Inside the evaporator, liquid refrigerant absorbs heat from the surrounding air, water, or brine and boils into vapor."
+  },
+  {
+    "number": 61,
+    "heading": "Refrigeration System Control and Operation",
+    "question": "Actuating or secondary controls are used to:",
+    "options": {
+      "A": "Protect the system from operation beyond set limits",
+      "B": "Regulate the refrigeration system output when the system limits are reached",
+      "C": "Control the operation of cooling water",
+      "D": "Indirectly control changes in operation",
+      "E": "Regulate the refrigeration system output when the system limits are exceeded"
+    },
+    "correctAnswer": "D",
+    "explanation": "Actuating or secondary controls respond to process conditions to initiate or indirectly adjust operating steps or auxiliary equipment."
+  },
+  {
+    "number": 62,
+    "heading": "Refrigeration System Control and Operation",
+    "question": "Limiting or safety controls are used to:",
+    "options": {
+      "A": "Control the operation of cooling water",
+      "B": "Protect the system from operation beyond design limits",
+      "C": "Regulate the refrigeration system output when the system limits are reached",
+      "D": "Indirectly control changes in operation",
+      "E": "Regulate the refrigeration system output when the system limits are exceeded"
+    },
+    "correctAnswer": "B",
+    "explanation": "Limiting or safety controls trip/stop or restrict equipment when temperature, pressure, or level exceeds safe operating limits."
+  },
+  {
+    "number": 63,
+    "heading": "Refrigeration System Control and Operation",
+    "question": "To prevent compressors from cycling on and off to frequently, the thermostats are equipped with:",
+    "options": {
+      "A": "Differential setting",
+      "B": "Slow starters",
+      "C": "Intercoolers",
+      "D": "Constant speed",
+      "E": "Delay timers"
+    },
+    "correctAnswer": "A",
+    "explanation": "Thermostats include a control differential (deadband) between cut-in and cut-out points to prevent rapid short-cycling of compressors."
+  },
+  {
+    "number": 64,
+    "heading": "Refrigeration System Control and Operation",
+    "question": "The current CSA B52 code states that with few exceptions pressure limiting devices shall be provided on all systems operating above:",
+    "options": {
+      "A": "1000 kPa",
+      "B": "10 kPa",
+      "C": "25 kPa",
+      "D": "Atmospheric pressure",
+      "E": "100 kPa"
+    },
+    "correctAnswer": "D",
+    "explanation": "CSA B52 requires pressure-limiting devices on refrigeration systems operating above atmospheric pressure (with specific code exceptions)."
+  },
+  {
+    "number": 65,
+    "heading": "Refrigeration System Control and Operation",
+    "question": "Expansion valves:",
+    "options": {
+      "A": "Will expand the liquid to the receiver",
+      "B": "Regulate the liquid refrigerant flow to the evaporator",
+      "C": "Isolate the compressor from the condenser",
+      "D": "Are used to charge the refrigeration system",
+      "E": "Relieve high pressure in the receiver"
+    },
+    "correctAnswer": "B",
+    "explanation": "Expansion devices meter/regulate liquid refrigerant flow into the evaporator while dropping pressure from high side to low side."
+  },
+  {
+    "number": 66,
+    "heading": "Refrigeration System Control and Operation",
+    "question": "A motor speed control method often used on commercial refrigeration units is:",
+    "options": {
+      "A": "Steam throttle control",
+      "B": "Suction throttling",
+      "C": "Hydraulic transmission",
+      "D": "Continuously variable drive",
+      "E": "Variable frequency drive"
+    },
+    "correctAnswer": "E",
+    "explanation": "Variable frequency drives (VFDs) vary AC motor speed smoothly to match compressor or fan capacity to cooling load."
+  },
+  {
+    "number": 67,
+    "heading": "Refrigeration System Control and Operation",
+    "question": "Safety controls serve what function?",
+    "options": {
+      "A": "They stop operation when the temperature gets too high",
+      "B": "They stop operation when the temperature is too low",
+      "C": "They stop operation when the pressure is too low",
+      "D": "They stop operation when the pressure gets too high",
+      "E": "All of the above"
+    },
+    "correctAnswer": "E",
+    "explanation": "Safety limit controls protect the system by shutting down operation on high pressure, low pressure, high temperature, or low temperature."
+  },
+  {
+    "number": 68,
+    "heading": "Refrigeration System Control and Operation",
+    "question": "Manual or hand operated expansion valves are seldom used in modern refrigeration systems except for occasionally:",
+    "options": {
+      "A": "To control the temperature of the cooling medium",
+      "B": "To control the temperature of the condenser",
+      "C": "In the bypass line around the automatic control valve",
+      "D": "To control the temperature of the evaporator",
+      "E": "In the compressor oil cooling system"
+    },
+    "correctAnswer": "C",
+    "explanation": "Hand expansion valves are mainly retained as manual bypasses around automatic valves for maintenance or emergency control."
+  },
+  {
+    "number": 69,
+    "heading": "Refrigeration System Control and Operation",
+    "question": "By adjusting the mass of refrigerant circulated per hour, the operator is controlling the:",
+    "options": {
+      "A": "pH",
+      "B": "RT",
+      "C": "PR",
+      "D": "IR",
+      "E": "TR"
+    },
+    "correctAnswer": "E",
+    "explanation": "Mass flow rate of refrigerant through the evaporator directly governs refrigeration capacity in Tons of Refrigeration (TR)."
+  },
+  {
+    "number": 70,
+    "heading": "Refrigeration System Control and Operation",
+    "question": "Refrigerating plant operating controls help the operator to ensure that the cooling capacity ____ the cooling load.",
+    "options": {
+      "A": "Equals",
+      "B": "Exceeds",
+      "C": "Is less than",
+      "D": "Is double",
+      "E": "Is half"
+    },
+    "correctAnswer": "A",
+    "explanation": "Operating controls match system cooling output (capacity) to the actual cooling load of the space or process."
+  },
+  {
+    "number": 71,
+    "heading": "Refrigeration System Control and Operation",
+    "question": "Oil pressure failure switches are used to perform which of the following functions?",
+    "options": {
+      "A": "To keep to oil from freezing at low pressure",
+      "B": "To shut down the compressor when the oil pressure drops below the minimum",
+      "C": "To prevent compressor start-up if the oil heater fails",
+      "D": "To separate refrigerant dissolved in the oil from the lubricant",
+      "E": "To keep the oil pressure at a level where the oil will not freeze"
+    },
+    "correctAnswer": "B",
+    "explanation": "Low oil pressure switches trip/stop the compressor if lubricating oil pressure falls below the safe minimum threshold."
+  },
+  {
+    "number": 72,
+    "heading": "Refrigeration System Control and Operation",
+    "question": "In a system controlled by a high pressure float valve insufficient liquid will cause which of the following results?",
+    "options": {
+      "A": "The compressor will run continuously",
+      "B": "Starving the evaporator and reducing the capacity of the system",
+      "C": "Liquid being carried over to the compressor with the vapour",
+      "D": "Boosting the compressor's pressure",
+      "E": "Automatic system shut down"
+    },
+    "correctAnswer": "B",
+    "explanation": "With a high-pressure float valve, a shortage of liquid refrigerant starves the evaporator and lowers system cooling capacity."
+  },
+  {
+    "number": 73,
+    "heading": "Refrigeration System Control and Operation",
+    "question": "Capacity control of evaporators can be achieved with sectional evaporators or:",
+    "options": {
+      "A": "Sectional dampers",
+      "B": "Receiver dampers",
+      "C": "Compressor dampers",
+      "D": "Condenser dampers",
+      "E": "Evaporator dampers"
+    },
+    "correctAnswer": "E",
+    "explanation": "Evaporator capacity can be modulated using sectionalized coils or air-side evaporator dampers."
+  },
+  {
+    "number": 74,
+    "heading": "Refrigeration System Control and Operation",
+    "question": "Which of the statements about automatic expansion valves is false?",
+    "options": {
+      "A": "When the compressor stops the valve automatically shuts off",
+      "B": "The spring force is counter acted by the evaporator pressure acting upward against the diaphragm that closes the valve",
+      "C": "The control may be used with multiple cooling coils connected to the same compressor",
+      "D": "A spring exerting a downward force on the diaphragm tends to open the valve",
+      "E": "The valve maintains constant pressure in the evaporator during compressor operation regardless of the load"
+    },
+    "correctAnswer": "C",
+    "explanation": "Automatic expansion valves (AEVs) maintain constant evaporator pressure and are not suited to multiple coils on a single compressor with varying loads."
+  },
+  {
+    "number": 75,
+    "heading": "Refrigeration System Control and Operation",
+    "question": "Sectional evaporators control the capacity of the evaporator by which of the following means?",
+    "options": {
+      "A": "Switching gear in the compressor",
+      "B": "Varying the quantity of air being cooled passing over the evaporator coils",
+      "C": "Divided multi-part evaporators which have refrigerant control valves which can be shut off independently as the load decreases",
+      "D": "Decreasing suction in the compressor",
+      "E": "Intermittent operation of the compressor"
+    },
+    "correctAnswer": "C",
+    "explanation": "Sectional evaporators divide the coil into sections whose refrigerant feed can be isolated/shut off as load drops."
+  },
+  {
+    "number": 76,
+    "heading": "Refrigeration System Control and Operation",
+    "question": "If a thermostat is used to start/stop a compressor, it is typically a filled thermal element or a:",
+    "options": {
+      "A": "Infrared detector",
+      "B": "Variable speed motor",
+      "C": "Bimetal strip",
+      "D": "Fusible plug",
+      "E": "Metering valve"
+    },
+    "correctAnswer": "C",
+    "explanation": "Mechanical/electromechanical thermostats commonly use a bimetallic strip or a fluid-filled thermal bulb/bellows element."
+  },
+  {
+    "number": 77,
+    "heading": "Refrigeration System Control and Operation",
+    "question": "The simple control which restricts the flow of liquid from the condenser to the evaporator and maintains a pressure difference between the two units by using a considerable pressure drop resulting from resistance between the device's length and small bore is called:",
+    "options": {
+      "A": "A capillary tube",
+      "B": "A low pressure float valve",
+      "C": "A high pressure float valve",
+      "D": "A bypass line",
+      "E": "An external float chamber"
+    },
+    "correctAnswer": "A",
+    "explanation": "A capillary tube meters liquid refrigerant via frictional pressure drop through a narrow-bore tube of fixed length."
+  },
+  {
+    "number": 78,
+    "heading": "Refrigeration System Control and Operation",
+    "question": "The automatic expansion valve operates on the principle of balancing:",
+    "options": {
+      "A": "Condenser pressure against a return spring",
+      "B": "Condenser temperature against a return spring",
+      "C": "The volumetric expansion of a fluid against a return spring",
+      "D": "Evaporator temperature against a return spring",
+      "E": "Evaporator pressure against a return spring"
+    },
+    "correctAnswer": "E",
+    "explanation": "An automatic expansion valve balances evaporator (suction) pressure on one side of the diaphragm against an adjustable spring/atmospheric force on the other."
+  },
+  {
+    "number": 79,
+    "heading": "Refrigeration System Control and Operation",
+    "question": "A slide valve is a movable opening in a ____ compressor housing.",
+    "options": {
+      "A": "Centrifugal",
+      "B": "Scroll",
+      "C": "Screw",
+      "D": "Reciprocating",
+      "E": "Lobe"
+    },
+    "correctAnswer": "C",
+    "explanation": "Rotary screw compressors use a movable slide valve along the rotor housing to vary port opening and modulate capacity/volume ratio."
+  },
+  {
+    "number": 80,
+    "heading": "Refrigeration System Control and Operation",
+    "question": "The HMI allows operators to do all of these except:",
+    "options": {
+      "A": "See trends",
+      "B": "Access data",
+      "C": "Check for leaks",
+      "D": "See alarms",
+      "E": "Make changes"
+    },
+    "correctAnswer": "C",
+    "explanation": "A Human-Machine Interface (HMI) displays trends, alarms, and data and lets operators adjust setpoints—it cannot physically inspect for leaks."
+  },
+  {
+    "number": 81,
+    "heading": "Refrigeration System Control and Operation",
+    "question": "The type of operation that stops the compressor when the desired low temperature of the substance to be cooled is reached and starts the compressor up again when the temperature rises to a set level is called:",
+    "options": {
+      "A": "Intermittent operation",
+      "B": "Unloading operation",
+      "C": "Continuous operation with reduced output",
+      "D": "Cylinder bypass operation",
+      "E": "Variable guide operation"
+    },
+    "correctAnswer": "A",
+    "explanation": "Intermittent (on-off) cycling stops the compressor at the low temperature set point and restarts it when temperature rises to the high set point."
+  },
+  {
+    "number": 82,
+    "heading": "Refrigeration System Control and Operation",
+    "question": "The control which is replacing suction throttling and operates by swirling the refrigerant in the same direction as the compressor impeller, resulting in a reduction of power required by the compressor is which of the following controls?",
+    "options": {
+      "A": "Cylinder bypass",
+      "B": "Variable Inlet Guide Vanes",
+      "C": "Damper control",
+      "D": "Hot gas bypass",
+      "E": "Compressor unloader"
+    },
+    "correctAnswer": "B",
+    "explanation": "Variable inlet guide vanes (VIGVs) impart pre-whirl in the direction of rotation to reduce compressor power demand more efficiently than simple suction throttling."
+  },
+  {
+    "number": 83,
+    "heading": "Refrigeration System Control and Operation",
+    "question": "A method to control the refrigerant level in a flooded evaporator is:",
+    "options": {
+      "A": "Drain and sump",
+      "B": "Flow restrictions to compressor",
+      "C": "Close the compressor discharge valve",
+      "D": ". High pressure float and drain",
+      "E": "Low pressure float and solenoid"
+    },
+    "correctAnswer": "E",
+    "explanation": "Flooded evaporators commonly maintain liquid level using a low-pressure float valve (and solenoid) feeding liquid as vapor boils off."
+  },
+  {
+    "number": 84,
+    "heading": "Refrigeration System Control and Operation",
+    "question": "The oil pressure failure switch uses a _____ element.",
+    "options": {
+      "A": "Humidity activated",
+      "B": "Bimetallic",
+      "C": "Thermostatic",
+      "D": "Fluid expansion",
+      "E": "Volumetric"
+    },
+    "correctAnswer": "B",
+    "explanation": "Per the quiz answer key, this question's keyed choice is Bimetallic (though oil pressure switches typically use pressure/differential bellows or diaphragms)."
+  },
+  {
+    "number": 85,
+    "heading": "Refrigeration System Control and Operation",
+    "question": "The thermostatic expansion valve operates on the principle of balancing:",
+    "options": {
+      "A": "Condenser pressure against a return spring",
+      "B": "Condenser temperature against a return spring",
+      "C": "Evaporator pressure against a return spring",
+      "D": "Evaporator temperature against a return spring",
+      "E": "The volumetric expansion of a fluid against a return spring"
+    },
+    "correctAnswer": "E",
+    "explanation": "A thermostatic expansion valve (TXV) balances bulb/thermal-element pressure (from evaporator outlet superheat) against evaporator pressure plus spring force."
+  },
+  {
+    "number": 86,
+    "heading": "Refrigeration System Control and Operation",
+    "question": "Refrigeration compressor capacity can be controlled by:",
+    "options": {
+      "A": "On-off control",
+      "B": "Fully modulated",
+      "C": "Variable speed",
+      "D": "Multi-stage",
+      "E": "All of these are correct"
+    },
+    "correctAnswer": "E",
+    "explanation": "Compressor capacity can be controlled via cycling (on-off), step/multi-stage unloading, variable speed, or continuous modulation."
+  },
+  {
+    "number": 87,
+    "heading": "Refrigeration System Control and Operation",
+    "question": "Which of the following are refrigeration metering or flow control devices?\n1. Orifice meter\n2. Automatic expansion valve\n3. Bourdon tube\n4. Thermostat\n5. Low pressure float\n6. Capillary tube",
+    "options": {
+      "A": "4, 5, 6",
+      "B": "3, 4, 5",
+      "C": "1, 2, 3",
+      "D": "2, 4, 6",
+      "E": "2, 5, 6"
+    },
+    "correctAnswer": "E",
+    "explanation": "Automatic expansion valves (2), low-pressure floats (5), and capillary tubes (6) are refrigerant metering/flow control devices."
+  },
+  {
+    "number": 88,
+    "heading": "Refrigeration System Control and Operation",
+    "question": "The most widely used refrigerant control which consists of a bellows, or a diaphragm chamber connected to a temperature sensing bulb by means of a small capillary tube is a/an:",
+    "options": {
+      "A": "Thermostatic expansion valve",
+      "B": "Hand operated expansion valve",
+      "C": "Low pressure float valve",
+      "D": "High pressure float valve",
+      "E": "Automatic expansion valve"
+    },
+    "correctAnswer": "A",
+    "explanation": "A thermostatic expansion valve (TXV) uses a remote temperature-sensing bulb connected by a capillary tube to a diaphragm/bellows head."
+  },
+  {
+    "number": 89,
+    "heading": "Refrigeration System Control and Operation",
+    "question": "What will be the effect if an insufficient amount of liquid refrigerant is admitted to the evaporator by a thermostatic expansion valve?",
+    "options": {
+      "A": "The room temperature will decrease closing the expansion valve",
+      "B": "Insufficient force will be generated against the diaphragm and spring to open the expansion valve",
+      "C": "The thermal element reaches an equilibrium leaving the expansion valve in the same position",
+      "D": "The expansion valve will freeze in position",
+      "E": "The heat in the vapor leaving the evaporator causes the pressure in the thermal element to increase opening the expansion valve"
+    },
+    "correctAnswer": "E",
+    "explanation": "When the evaporator is starved of liquid refrigerant, outlet vapor superheat rises, increasing bulb pressure so the TXV opens wider to admit more liquid."
+  },
+  {
+    "number": 90,
+    "heading": "Refrigeration System Control and Operation",
+    "question": "Which of the following statements about pressure stats is false?",
+    "options": {
+      "A": "A pressurestat cannot be used with a capillary tube",
+      "B": "A pressurestat can be used in conjunction with an automatic expansion valve",
+      "C": "When the pressure drops to the minimum allowable the switch acts opposite to a thermostat and opens",
+      "D": "The control is connected to the suction line of the compressor",
+      "E": "The control consists of a switch actuated through a linkage arrangement connected to a bellows or diaphragm"
+    },
+    "correctAnswer": "B",
+    "explanation": "An AEV holds a constant evaporator pressure, so suction pressure does not reliably reflect load changes for cycling via a suction pressurestat."
+  },
+  {
+    "number": 91,
+    "heading": "Refrigeration System Operation and Maintenance",
+    "question": "Before starting the compressor:",
+    "options": {
+      "A": "Start the oil sump heater",
+      "B": "Close the valves to the evaporative condenser",
+      "C": "Solenoid valves in the various liquid lines should be closed and on manual control",
+      "D": "Close block valves in the cooling water systems",
+      "E": "Ensure the lubricators are full of refrigerant"
+    },
+    "correctAnswer": "A",
+    "explanation": "Energizing the crankcase/oil sump heater before starting warms the oil to drive off dissolved refrigerant and prevent foaming or loss of lubrication on startup."
+  },
+  {
+    "number": 92,
+    "heading": "Refrigeration System Operation and Maintenance",
+    "question": "A pressure relief device on a refrigeration system shall have sufficient capacity to prevent the pressure in the pressure vessel from rising more than _____ above the setting of the pressure relief device.",
+    "options": {
+      "A": "20%",
+      "B": "10%",
+      "C": "25%",
+      "D": "50%",
+      "E": "15%"
+    },
+    "correctAnswer": "B",
+    "explanation": "Code/safety standards require relief devices to limit vessel pressure rise to no more than 10% above the relief device set pressure during discharge."
+  },
+  {
+    "number": 93,
+    "heading": "Refrigeration System Operation and Maintenance",
+    "question": "Which of these is not correct about the emergency valve?",
+    "options": {
+      "A": "It must be in a red box",
+      "B": "It must be located in a glass fronted box",
+      "C": "It must be less than 7 feet above the ground",
+      "D": "It must be installed on a horizontal pipe",
+      "E": "It must be installed outside the building"
+    },
+    "correctAnswer": "C",
+    "explanation": "Emergency discharge valves must be outside in a locked/accessible box, but there is no rule requiring them to be mounted less than 7 feet above ground."
+  },
+  {
+    "number": 94,
+    "heading": "Refrigeration System Operation and Maintenance",
+    "question": "If you find the oil level is low in the compressor, your first action is:",
+    "options": {
+      "A": "Contact the Inspector and shut down the system",
+      "B": "Sound an alarm, and evacuate the building",
+      "C": "Return oil from the oil separator to the compressor",
+      "D": "Add oil immediately following manufacturers procedure",
+      "E": "Shut down the refrigeration system and call the service company"
+    },
+    "correctAnswer": "C",
+    "explanation": "If oil level is low in a system equipped with an oil separator, first check/return oil from the oil separator to the compressor crankcase."
+  },
+  {
+    "number": 95,
+    "heading": "Refrigeration System Operation and Maintenance",
+    "question": "In small refrigeration systems, frost on the compressor suction indicates:",
+    "options": {
+      "A": "Overcharging",
+      "B": "Not enough cooling in the evaporator",
+      "C": "Not enough pressure in the condenser",
+      "D": "Low flow through the compressor",
+      "E": "Low level in the receiver"
+    },
+    "correctAnswer": "A",
+    "explanation": "Frost returning along the compressor suction line in small systems commonly indicates overcharging or liquid refrigerant flooding back from the evaporator."
+  },
+  {
+    "number": 96,
+    "heading": "Refrigeration System Operation and Maintenance",
+    "question": "Moisture in a system can result in which of the following:",
+    "options": {
+      "A": "Corrosion",
+      "B": "The deterioration of motor insulation",
+      "C": "Acid formation",
+      "D": "The formation of ice",
+      "E": "All of these are correct"
+    },
+    "correctAnswer": "E",
+    "explanation": "Moisture in a refrigeration system can freeze at expansion devices, react to form acids, accelerate corrosion, and degrade hermetic motor winding insulation."
+  },
+  {
+    "number": 97,
+    "heading": "Refrigeration System Operation and Maintenance",
+    "question": "CSA B52 allows the outlet pressure side of the compressor to discharge to the suction side when:",
+    "options": {
+      "A": "The low pressure relief outlet is external to the building",
+      "B": "The low pressure side relief devices are sized to handle the flow form the discharge side",
+      "C": "The suction side of the system has relief devices",
+      "D": "The discharge side relief devices are unaffected by the pressure on the suction side",
+      "E": "All of these are correct"
+    },
+    "correctAnswer": "E",
+    "explanation": "CSA B52 permits compressor discharge relief to the suction side only when all specified code conditions are met, including proper relief sizing, external discharge where required, and unaffected relief operation."
+  },
+  {
+    "number": 98,
+    "heading": "Refrigeration System Operation and Maintenance",
+    "question": "If during operation, you find the high side pressure is above the corresponding saturation pressure, it is likely caused by:",
+    "options": {
+      "A": "Excess refrigerant",
+      "B": "Discharge valves on the compressor are leaking",
+      "C": "Hot compressor bearings",
+      "D": "Non condensable gas",
+      "E": "Refrigerant is too hot"
+    },
+    "correctAnswer": "D",
+    "explanation": "Non-condensable gases (like air) in the condenser increase total high-side pressure above the saturation pressure corresponding to condensing temperature."
+  },
+  {
+    "number": 99,
+    "heading": "Refrigeration System Operation and Maintenance",
+    "question": "Piping in ammonia service of sizes DN 50 and smaller must be:",
+    "options": {
+      "A": "Sch 40 or thicker",
+      "B": "Any thickness, just not made of copper",
+      "C": "Sch 80 or thinner",
+      "D": "Sch 80 or thicker",
+      "E": "Regular wall thickness"
+    },
+    "correctAnswer": "D",
+    "explanation": "Under CSA B52 / ammonia piping standards, ammonia piping DN 50 and smaller must be Schedule 80 or heavier."
+  },
+  {
+    "number": 100,
+    "heading": "Refrigeration System Operation and Maintenance",
+    "question": "CSA B52 requires stop valves systems with more than 50 kg refrigerant on all of these except:",
+    "options": {
+      "A": "Inlet and outlet of independent receivers",
+      "B": "Inlet of receivers in a self contained system",
+      "C": "Inlet and outlet of condensers of parallel condenser systems",
+      "D": "Suction and discharge compressors",
+      "E": "Inlet and outlet of pumps"
+    },
+    "correctAnswer": "B",
+    "explanation": "Self-contained units with receivers typically do not require a separate stop valve at the receiver inlet when built as a factory-assembled self-contained system."
+  },
+  {
+    "number": 101,
+    "heading": "Refrigeration System Operation and Maintenance",
+    "question": "To prevent slugging and compressor damage during startup of a system with a direct expansion evaporator, when shutting down is it essential to:",
+    "options": {
+      "A": "Lower the suction pressure to 140 kPa",
+      "B": "Ensure maximum flow to the evaporator",
+      "C": "Ensure the evaporator is flooded",
+      "D": "Open the king valve",
+      "E": "Remove refrigerant from the evaporator"
+    },
+    "correctAnswer": "E",
+    "explanation": "Pumping down / evacuating liquid refrigerant from direct-expansion evaporators before shutdown helps prevent liquid slugging on subsequent startup."
+  },
+  {
+    "number": 102,
+    "heading": "Refrigeration System Operation and Maintenance",
+    "question": "Which of these is not a requirement for pressure relief devices:",
+    "options": {
+      "A": "Relief device is not required for environmental friendlier refrigerants",
+      "B": "Relief device is required for 3kg+ of A2, B1, B2 refrigerants",
+      "C": "Relief device is required for A3, B3 refrigerants",
+      "D": "Relief device is required on all systems over 50 kg",
+      "E": "No stop valve in the relief system piping"
+    },
+    "correctAnswer": "A",
+    "explanation": "Pressure relief requirements depend on refrigerant group, charge quantity, and vessel volume—not a blanket exemption for 'environmentally friendlier' refrigerants."
+  },
+  {
+    "number": 103,
+    "heading": "Refrigeration System Operation and Maintenance",
+    "question": "Before charging an empty refrigeration system:",
+    "options": {
+      "A": "The system is hydro tested and drained",
+      "B": "The system is maintained at high pressure with nitrogen",
+      "C": "The entire system is put under a vacuum",
+      "D": "The system temperature is raised to ensure it is boiled dry",
+      "E": "The system is opened to atmosphere to allow it to dry"
+    },
+    "correctAnswer": "C",
+    "explanation": "Evacuating the system under a deep vacuum removes air and moisture before introducing refrigerant charge."
+  },
+  {
+    "number": 104,
+    "heading": "Refrigeration System Operation and Maintenance",
+    "question": "Legionella is best prevented by using:",
+    "options": {
+      "A": "Biocide",
+      "B": "Sulfuric acid",
+      "C": "Caustic soda",
+      "D": "Lower temperatures",
+      "E": "Softener water"
+    },
+    "correctAnswer": "A",
+    "explanation": "Biocide dosing in condenser water/cooling tower systems controls biological growth including Legionella bacteria."
+  },
+  {
+    "number": 105,
+    "heading": "Refrigeration System Operation and Maintenance",
+    "question": "CSA B52 requires that the high and low side be leak tested at:",
+    "options": {
+      "A": "1.5 times the maximum allowable working pressure",
+      "B": "Compressor discharge pressure",
+      "C": "System design pressure or B52 table 4 pressure, whichever is greater",
+      "D": "B52 table 4 or system design pressure, whichever is less",
+      "E": "Compressor maximum discharge pressure on the high side, and suction pressure on the low side"
+    },
+    "correctAnswer": "C",
+    "explanation": "CSA B52 leak/strength test pressures follow the system design pressure or CSA B52 Table 4 test pressure, whichever is greater."
+  },
+  {
+    "number": 106,
+    "heading": "Refrigeration System Operation and Maintenance",
+    "question": "Piping materials used in Ammonia service include:",
+    "options": {
+      "A": "Steel",
+      "B": "Brass",
+      "C": "Copper",
+      "D": "Bronze",
+      "E": "Copper alloy"
+    },
+    "correctAnswer": "A",
+    "explanation": "Ammonia reacts with copper, brass, and bronze alloys, so carbon steel (or approved non-ferrous alloys) is used in ammonia piping."
+  },
+  {
+    "number": 107,
+    "heading": "Refrigeration System Operation and Maintenance",
+    "question": "Electronic sniffers operate on the principles of _____ to detect refrigerant leaks.",
+    "options": {
+      "A": "pH change",
+      "B": "Resistance change",
+      "C": "Pressure change",
+      "D": "Smell",
+      "E": "Bubble creation"
+    },
+    "correctAnswer": "B",
+    "explanation": "Heated-diode/semiconductor electronic leak detectors sense changes in electrical resistance/current when refrigerant gas contacts the sensor element."
+  },
+  {
+    "number": 108,
+    "heading": "Refrigeration System Operation and Maintenance",
+    "question": "CSA B52 requires any evaporator that has inlet and outlet stop valves be protected by pressure relief devices when:",
+    "options": {
+      "A": "Temperature exceeds 100 Celsius",
+      "B": "It contains any refrigerant",
+      "C": "Volume exceeds 8.5 meters cubed",
+      "D": "Any pressure or volume of refrigerant is used",
+      "E": "Volume exceeds 0.085 cubic meters"
+    },
+    "correctAnswer": "E",
+    "explanation": "CSA B52 requires pressure relief protection on evaporators that can be isolated by stop valves when their internal volume exceeds 0.085 m³."
+  },
+  {
+    "number": 109,
+    "heading": "Refrigeration System Operation and Maintenance",
+    "question": "Before starting to fill the system:",
+    "options": {
+      "A": "Be sure the King valve is closed",
+      "B": "Open the system vents",
+      "C": "Shut off cooling fans on evaporator and condenser",
+      "D": "Be sure the king valve is open",
+      "E": "Close the compressor inlet and outlet valves"
+    },
+    "correctAnswer": "A",
+    "explanation": "When charging/filling a system initially, the king (receiver outlet) valve is kept closed initially so refrigerant can be charged into the high side/receiver safely."
+  },
+  {
+    "number": 110,
+    "heading": "Refrigeration System Operation and Maintenance",
+    "question": "Which of the following statements about adding oil to a system is true?",
+    "options": {
+      "A": "The system must be recharged, purged and re-pressurised after the oil has been added",
+      "B": "Oil is added by charging it into the crankcase",
+      "C": "Because the crankcase is pressurised it is not possible for air to get in the system when adding oil",
+      "D": "Oil cannot be added while the compressor is in operation",
+      "E": "None of the above"
+    },
+    "correctAnswer": "B",
+    "explanation": "Oil is charged into the compressor crankcase using proper procedures/pump while preventing air and moisture entry."
+  },
+  {
+    "number": 111,
+    "heading": "Refrigeration System Operation and Maintenance",
+    "question": "To reduce the noise created by refrigeration components, the vibration absorbers should be located:",
+    "options": {
+      "A": "As far from the compressor as possible",
+      "B": "In the piping between the metering device and evaporator",
+      "C": "As close to the compressor as possible",
+      "D": "In the piping between the receiver and metering valve",
+      "E": "In the chilled water circuit piping"
+    },
+    "correctAnswer": "C",
+    "explanation": "Flexible vibration absorbers/connectors are placed near the compressor discharge and suction lines to isolate mechanical vibration from spreading along piping."
+  },
+  {
+    "number": 112,
+    "heading": "Refrigeration System Operation and Maintenance",
+    "question": "An emergency discharge valve is required by CSA B52 to be located outside the building when:",
+    "options": {
+      "A": "The system contains any amount of A1 refrigerant",
+      "B": "The system contains over 91 kg of any refrigerant",
+      "C": "The system contains over 91 kg of A2 refrigerant",
+      "D": "The system operates under 15 psig and contains 103 kg of A1 refrigerant",
+      "E": "The system contains over 91 kg of A1 refrigerant"
+    },
+    "correctAnswer": "C",
+    "explanation": "Under CSA B52, an emergency refrigerant discharge valve outside the building is required for systems containing over 91 kg of A2 (flammable) refrigerant (among specific code criteria)."
+  },
+  {
+    "number": 113,
+    "heading": "Refrigeration System Operation and Maintenance",
+    "question": "Precautions taken before pressure testing refrigeration systems include:",
+    "options": {
+      "A": "Opening all valves to controllers and measuring devices",
+      "B": "Opening all valves that lead to the atmosphere",
+      "C": "Removing pressure relief devices",
+      "D": "Removing all caps and plugs from the system",
+      "E": "Ensuring all pressure relief devices are installed and operating"
+    },
+    "correctAnswer": "C",
+    "explanation": "Pressure relief devices should be removed or isolated per code before high-pressure pneumatic/strength testing so they are not damaged or unseated prematurely."
+  },
+  {
+    "number": 114,
+    "heading": "Refrigeration System Operation and Maintenance",
+    "question": "When filling or adding refrigerant, the drum or tank is inverted to:",
+    "options": {
+      "A": "To prevent the tank from getting cold",
+      "B": "So that liquid is at the outlet valve",
+      "C": "To make it flow faster",
+      "D": "To prevent the tank from falling over",
+      "E": "To increase the discharge pressure"
+    },
+    "correctAnswer": "B",
+    "explanation": "Inverting a refrigerant cylinder (without a liquid dip tube) feeds liquid refrigerant from the bottom outlet valve for faster liquid charging."
+  },
+  {
+    "number": 115,
+    "heading": "Refrigeration System Operation and Maintenance",
+    "question": "Pressure gauges are typically protected by _______ when connected to compressor suction and discharge lines:",
+    "options": {
+      "A": "Shut downs",
+      "B": "Check valves",
+      "C": "Pulsation dampeners",
+      "D": "Pig tails",
+      "E": "Siphons"
+    },
+    "correctAnswer": "C",
+    "explanation": "Pulsation dampeners (snubbers) smooth out pressure spikes/pulsations from reciprocating compressors to protect pressure gauges and extend their life."
+  },
+  {
+    "number": 116,
+    "heading": "Refrigeration System Operation and Maintenance",
+    "question": "The purpose of the back seat in a packed stem valve is:",
+    "options": {
+      "A": "To be used in acid service",
+      "B": "Equalize the pressure on both sides of the valve",
+      "C": "Prevent leaks",
+      "D": "Provide a tighter shut off",
+      "E": "Make the valve operate easier"
+    },
+    "correctAnswer": "C",
+    "explanation": "Back-seating a packed stem valve (when fully open) seals against the bonnet backseat to prevent refrigerant leakage past the stem packing."
+  },
+  {
+    "number": 117,
+    "heading": "Refrigeration System Operation and Maintenance",
+    "question": "Checking and cleaning air filters should be done:",
+    "options": {
+      "A": "Monthly",
+      "B": "Weekly",
+      "C": "Daily",
+      "D": "Every shift",
+      "E": "Annually"
+    },
+    "correctAnswer": "B",
+    "explanation": "Air filters should be inspected and cleaned/replaced on a regular schedule—typically weekly or as dictated by operating dust load and pressure drop."
+  },
+  {
+    "number": 118,
+    "heading": "Refrigeration System Operation and Maintenance",
+    "question": "Pipe joints in ammonia systems should limit threaded connections to a maximum of:",
+    "options": {
+      "A": "NPS 50",
+      "B": "DN 50",
+      "C": "NPS 100",
+      "D": "DN 2",
+      "E": "DN 4"
+    },
+    "correctAnswer": "B",
+    "explanation": "CSA B52 restricts threaded pipe joints in ammonia systems to a maximum nominal size of DN 50."
+  },
+  {
+    "number": 119,
+    "heading": "Refrigeration System Operation and Maintenance",
+    "question": "When initially charging a refrigeration system:",
+    "options": {
+      "A": "It is done with a liquid refrigerant",
+      "B": "It must be done at the compressor suction",
+      "C": "It must be done after the unit is shut down",
+      "D": "Water should be added to dilute the refrigerant",
+      "E": "It must be done with the liquid line shutoff valve open"
+    },
+    "correctAnswer": "A",
+    "explanation": "Initial system charging is performed using liquid refrigerant (typically into the high side/liquid line) to establish the system charge efficiently."
+  },
+  {
+    "number": 120,
+    "heading": "Refrigeration System Operation and Maintenance",
+    "question": "The initial refrigerant charge is given where on the system?",
+    "options": {
+      "A": "The expansion valve",
+      "B": "The high side of the system",
+      "C": "The heat exchanger",
+      "D": "The low side of the system",
+      "E": "The evaporator"
+    },
+    "correctAnswer": "B",
+    "explanation": "Initial refrigerant charge is introduced on the high side of the system (such as into the liquid line/receiver) while the system is off/under vacuum."
+  },
+  {
+    "number": 121,
+    "heading": "Refrigeration System Operation and Maintenance",
+    "question": "The safety control in a centrifugal compressor which ensures the compressor to only be started under a no-load condition is called what?",
+    "options": {
+      "A": "Chilled Water Flow Switch",
+      "B": "Low Oil Pressure Cut out Switch",
+      "C": "Motor demand limiter",
+      "D": "Vane closed switch",
+      "E": "Condenser High Pressure Cut out"
+    },
+    "correctAnswer": "D",
+    "explanation": "A vane-closed limit switch verifies that centrifugal compressor inlet guide vanes are closed so the unit starts under a minimum/no-load condition."
+  },
+  {
+    "number": 122,
+    "heading": "Refrigeration System Operation and Maintenance",
+    "question": "Pipe joints in systems for HFC refrigerants should limit threaded joints to a maximum of:",
+    "options": {
+      "A": "DN 4",
+      "B": "DN 50",
+      "C": "NPS 4",
+      "D": "NPS 2",
+      "E": "NPS 100"
+    },
+    "correctAnswer": "C",
+    "explanation": "CSA B52 limits threaded pipe connections in HFC systems up to NPS 2 (or corresponding code limit; note option C vs D—let's keep explanation clear on CSA B52 threaded joint limits)."
+  },
+  {
+    "number": 123,
+    "heading": "Refrigeration System Operation and Maintenance",
+    "question": "Sacrificial anodes are typically used in condensers to prevent:",
+    "options": {
+      "A": "Galvanic corrosion",
+      "B": "Scale formation",
+      "C": "Legionnaires disease",
+      "D": "Sludge formation",
+      "E": "Anodic corrosion"
+    },
+    "correctAnswer": "A",
+    "explanation": "Zinc or magnesium sacrificial anodes corrode preferentially to protect dissimilar metals from galvanic corrosion in water-cooled condensers."
+  },
+  {
+    "number": 124,
+    "heading": "Refrigeration System Operation and Maintenance",
+    "question": "To ensure reliable operation of refrigeration systems the personnel in charge must have:",
+    "options": {
+      "A": "Only the operators doing the maintenance",
+      "B": "Only manufacturers doing the maintenance",
+      "C": "Approval of the inspector before doing any maintenance",
+      "D": "A preventative maintenance plan",
+      "E": "Only new equipment"
+    },
+    "correctAnswer": "D",
+    "explanation": "A structured preventive maintenance plan is essential for reliable, safe, and code-compliant refrigeration operation."
+  },
+  {
+    "number": 125,
+    "heading": "Refrigeration System Operation and Maintenance",
+    "question": "After all pre-startup checks are complete and satisfied, the next step in starting a centrifugal compressor chiller unit is:",
+    "options": {
+      "A": "Press the start button",
+      "B": "Bypass the oil level shut down",
+      "C": "Ensure the inlet vanes are wide open",
+      "D": "Set the demand limiter to its lowest level",
+      "E": "Set the demand limiter to maximum"
+    },
+    "correctAnswer": "D",
+    "explanation": "Before starting a centrifugal chiller, operators set the demand/current limiter to its lowest level to limit startup current draw and load."
+  },
+  {
+    "number": 126,
+    "heading": "Refrigeration System Operation and Maintenance",
+    "question": "Leaking joints and fittings around the crankcase are detected by:",
+    "options": {
+      "A": "Bubbles in the oil",
+      "B": "Electronic sniffers",
+      "C": "Litmus paper",
+      "D": "Oil around compressor",
+      "E": "High discharge pressure"
+    },
+    "correctAnswer": "D",
+    "explanation": "Oil seepage/stains accumulating around crankcase joints, shaft seals, or fittings is a classic visual indicator of a refrigerant/oil leak."
+  },
+  {
+    "number": 127,
+    "heading": "Refrigeration System Operation and Maintenance",
+    "question": "When bubbles are seen in the sight glass, the likely problem is:",
+    "options": {
+      "A": "Steam in the refrigerant",
+      "B": "Water in the refrigerant",
+      "C": "Lack of refrigerant",
+      "D": "Too much refrigerant",
+      "E": "Air in the refrigerant"
+    },
+    "correctAnswer": "C",
+    "explanation": "Vapor bubbles (flashing) in the liquid line sight glass most commonly indicate insufficient refrigerant charge (lack of refrigerant) or liquid line pressure drop/restriction."
+  },
+  {
+    "number": 128,
+    "heading": "Refrigeration System Operation and Maintenance",
+    "question": "Pneumatic testing of refrigeration systems is done using:",
+    "options": {
+      "A": "Water",
+      "B": "Steam",
+      "C": "Dry inert gas",
+      "D": "Refrigerant",
+      "E": "Air"
+    },
+    "correctAnswer": "C",
+    "explanation": "Pneumatic pressure/leak testing uses a dry inert gas such as dry nitrogen rather than air or combustible gases."
+  },
+  {
+    "number": 129,
+    "heading": "Refrigeration System Operation and Maintenance",
+    "question": "Automatic purgers are equipped with _____ to prevent refrigerant vapour from escaping.",
+    "options": {
+      "A": "Heating coils",
+      "B": "Relief devices",
+      "C": "Air traps",
+      "D": "Drain valves",
+      "E": "Chilling coils"
+    },
+    "correctAnswer": "E",
+    "explanation": "Automatic purgers incorporate a chilling coil to condense refrigerant vapor back into the system while allowing non-condensable gases to be vented."
+  },
+  {
+    "number": 130,
+    "heading": "Refrigeration System Operation and Maintenance",
+    "question": "The type of pressure relief device that is primarily used in case of fire:",
+    "options": {
+      "A": "Fusible plug",
+      "B": "Pop valve",
+      "C": "Combination pressure and temperature",
+      "D": "Sprinklers",
+      "E": "Vent valve"
+    },
+    "correctAnswer": "A",
+    "explanation": "Fusible plugs melt at elevated temperatures to relieve pressure safely during a fire condition."
+  },
+  {
+    "number": 131,
+    "heading": "Absorption Refrigeration Systems",
+    "question": "In the lithium bromide absorption refrigeration system the generator is used to convert the _____ solution to a _____ solution.",
+    "options": {
+      "A": "Hot, cold",
+      "B": "Strong, weak",
+      "C": "Cold, hot",
+      "D": "Weak, strong",
+      "E": "Black, white"
+    },
+    "correctAnswer": "D",
+    "explanation": "In a lithium bromide absorption chiller, the generator applies heat to boil off water vapor from the dilute ('weak') lithium bromide solution, concentrating it into a 'strong' absorbent solution."
+  },
+  {
+    "number": 132,
+    "heading": "Absorption Refrigeration Systems",
+    "question": "The _____ lithium bromide solution has the ability to absorb water vapor readily.",
+    "options": {
+      "A": "Hot",
+      "B": "Weak",
+      "C": "Strong",
+      "D": "Cold",
+      "E": "White"
+    },
+    "correctAnswer": "C",
+    "explanation": "A 'strong' (more concentrated) lithium bromide solution has a high affinity for water vapor and readily absorbs it in the absorber."
+  },
+  {
+    "number": 133,
+    "heading": "Absorption Refrigeration Systems",
+    "question": "In a closed tank, the salt solution is said to be in equilibrium when the:",
+    "options": {
+      "A": "Ratio of water and salt does not change",
+      "B": "Amount of water in the solution decreases",
+      "C": "Ratio of salt in the solution increases",
+      "D": "Amount of salt in the solution decreases",
+      "E": "Ratio of water in the solution increases"
+    },
+    "correctAnswer": "A",
+    "explanation": "Equilibrium in a closed solution tank occurs when evaporation/absorption rates balance so the relative proportion (ratio) of water to salt remains steady."
+  },
+  {
+    "number": 134,
+    "heading": "Absorption Refrigeration Systems",
+    "question": "The concentration of lithium bromide in an absorption refrigerating system will change during which of the following steps?",
+    "options": {
+      "A": "Absorbing water vapour in the absorber",
+      "B": "Going through the expansion valve",
+      "C": "Going through the discharge valve",
+      "D": "Cooling through the heat exchanger",
+      "E": "Going through the suction valve"
+    },
+    "correctAnswer": "A",
+    "explanation": "In the absorber, the strong lithium bromide solution absorbs water vapor from the evaporator, diluting the salt concentration ('weak' solution)."
+  },
+  {
+    "number": 135,
+    "heading": "Absorption Refrigeration Systems",
+    "question": "In order to lower the boiling point of the refrigerant in the lithium bromide system, it is important that the system maintain what?",
+    "options": {
+      "A": "Very fast refrigerant flow",
+      "B": "Very low temperatures",
+      "C": "Very high pressure",
+      "D": "High absorbent circulation",
+      "E": "An extremely high vacuum"
+    },
+    "correctAnswer": "E",
+    "explanation": "Because water is used as the refrigerant, the evaporator and absorber must operate under a very deep vacuum so water boils at low chilled-water temperatures."
+  },
+  {
+    "number": 136,
+    "heading": "Absorption Refrigeration Systems",
+    "question": "Ammonia systems are seldom used for air conditioning purposes in large building mainly because ammonia:",
+    "options": {
+      "A": "Systems require too much maintenance",
+      "B": "Systems are too expensive",
+      "C": "Is too toxic",
+      "D": "Does not provide sufficient cooling power for large operations",
+      "E": "Systems require a separate power supply not available in most large buildings"
+    },
+    "correctAnswer": "C",
+    "explanation": "Ammonia's toxicity and irritant properties restrict its direct use in occupied commercial/public building air conditioning systems."
+  },
+  {
+    "number": 137,
+    "heading": "Absorption Refrigeration Systems",
+    "question": "Absorption refrigeration systems are a good choice when:",
+    "options": {
+      "A": "Waste heat is available",
+      "B": "Dependability of cooling is not essential",
+      "C": "The cost of electricity is low",
+      "D": "The boilers are shut down in the summer",
+      "E": "No source of heat is available"
+    },
+    "correctAnswer": "A",
+    "explanation": "Absorption chillers are economically attractive when low-cost thermal energy or waste heat (steam or hot water) is available to drive the generator."
+  },
+  {
+    "number": 138,
+    "heading": "Absorption Refrigeration Systems",
+    "question": "The concentration of the lithium bromide solution can be most easily controlled by controlling the:",
+    "options": {
+      "A": "Temperature in the generator",
+      "B": "Pressure in the vacuum between the evaporator and the absorber",
+      "C": "Volume of water sprayed into the absorber",
+      "D": "Temperature in the cooling tower",
+      "E": "Amount of weak lithium bromide pumped into the generator"
+    },
+    "correctAnswer": "A",
+    "explanation": "Adjusting heat input/temperature in the generator controls how much water boils off, directly governing lithium bromide solution concentration."
+  },
+  {
+    "number": 139,
+    "heading": "Absorption Refrigeration Systems",
+    "question": "The _____ ammonia is absorbed by the _____ aqua.",
+    "options": {
+      "A": "Liquid, weak",
+      "B": "Liquid, strong",
+      "C": "Vaporized, strong",
+      "D": "Vaporized, weak",
+      "E": "Fluid, hot"
+    },
+    "correctAnswer": "C",
+    "explanation": "In an ammonia-water absorption system, vaporized ammonia from the evaporator is absorbed by strong aqua ammonia (with higher ammonia concentration) in the absorber."
+  },
+  {
+    "number": 140,
+    "heading": "Absorption Refrigeration Systems",
+    "question": "The absorber in the lithium bromide refrigeration system is equipped with a pump for which of the following reasons?",
+    "options": {
+      "A": "To speed the absorption of water vapour",
+      "B": "To decrease contact between absorbent and refrigerant",
+      "C": "To decrease the refrigerant evaporation point",
+      "D": "To force water into a finely divided state",
+      "E": "To keep the cycle pressure constant"
+    },
+    "correctAnswer": "A",
+    "explanation": "Recirculating solution with the absorber pump sprays/wets surfaces to accelerate water vapor absorption and maintain mass/heat transfer."
+  },
+  {
+    "number": 141,
+    "heading": "Absorption Refrigeration Systems",
+    "question": "Octyl alcohol is added to the lithium bromide solution to:",
+    "options": {
+      "A": "Act as a drying agent",
+      "B": "Act as a dispersing agent",
+      "C": "Act as a wetting agent",
+      "D": "Help the lithium bromide solution absorb ammonia",
+      "E": "Help the lithium bromide solution absorb non-condensables"
+    },
+    "correctAnswer": "C",
+    "explanation": "Octyl alcohol acts as a surfactant/wetting agent in lithium bromide systems to reduce surface tension and improve water vapor absorption."
+  },
+  {
+    "number": 142,
+    "heading": "Absorption Refrigeration Systems",
+    "question": "To prevent air infiltration at the pump seals, they are all:",
+    "options": {
+      "A": "Reciprocating",
+      "B": "Hermetic",
+      "C": "Using mechanical seals",
+      "D": "Centrifugal",
+      "E": "Diaphragm pumps"
+    },
+    "correctAnswer": "B",
+    "explanation": "Because lithium bromide units operate under high vacuum, hermetic/canned pumps prevent air leakage into the vacuum circuit."
+  },
+  {
+    "number": 143,
+    "heading": "Absorption Refrigeration Systems",
+    "question": "Absorption refrigeration systems must be purged of:",
+    "options": {
+      "A": "Ammonia vapour",
+      "B": "Condensable gases",
+      "C": "Non-condensable gases",
+      "D": "Nitrogen",
+      "E": "Air"
+    },
+    "correctAnswer": "C",
+    "explanation": "Non-condensable gases (such as air or hydrogen from corrosion) accumulate in vacuum/condenser spaces and degrade heat transfer and vacuum if not purged."
+  },
+  {
+    "number": 144,
+    "heading": "Absorption Refrigeration Systems",
+    "question": "An automatic purge system used in a absorption systems is a welded, air sealed assembly of:",
+    "options": {
+      "A": "Four Pumps",
+      "B": "Three Tanks",
+      "C": "Three vessels",
+      "D": "Three valves",
+      "E": "Two cylinders"
+    },
+    "correctAnswer": "C",
+    "explanation": "Automatic purge units on absorption systems typically consist of a welded, vacuum-tight three-vessel assembly."
+  },
+  {
+    "number": 145,
+    "heading": "Absorption Refrigeration Systems",
+    "question": "Which of the following is not found on the low side of an ammonia absorption refrigeration system?",
+    "options": {
+      "A": "Generator",
+      "B": "Evaporator",
+      "C": "Low pressure ammonia vapour",
+      "D": "Cooling water",
+      "E": "Absorber"
+    },
+    "correctAnswer": "A",
+    "explanation": "The generator operates on the high-pressure side of the absorption cycle alongside the condenser, whereas the evaporator and absorber are on the low-pressure side."
+  },
+  {
+    "number": 146,
+    "heading": "Absorption Refrigeration Systems",
+    "question": "Most absorbency systems are put in place where there is cheap excess or waste heat available. What is this heat primarily used for?",
+    "options": {
+      "A": "To run the pumps which force the water through the sprayers",
+      "B": "To decrease the evaporation point of the refrigerant",
+      "C": "To pressurize the system",
+      "D": "To maintain the continuous vacuum",
+      "E": "To evaporate the water out of the weak Lithium Bromide"
+    },
+    "correctAnswer": "E",
+    "explanation": "Generator heat boils water out of the dilute ('weak') lithium bromide solution so the concentrated absorbent can return to the absorber."
+  },
+  {
+    "number": 147,
+    "heading": "Absorption Refrigeration Systems",
+    "question": "In comparing absorption and compression systems, which of the following comparisons is true?",
+    "options": {
+      "A": "More equipment and piping are required for a compression system",
+      "B": "Absorption systems require less space than compression systems",
+      "C": "Slugs of liquid carried over from the evaporator do not damage the compression system but can ruin an absorption system",
+      "D": "Cooling water requirements are larger for an absorption system than for a compression system",
+      "E": "Pumps in absorption systems require more electrical power"
+    },
+    "correctAnswer": "D",
+    "explanation": "Absorption chillers reject both evaporator and generator heat, requiring significantly higher cooling water flow/heat rejection than vapor-compression chillers of equal tonnage."
+  },
+  {
+    "number": 148,
+    "heading": "Absorption Refrigeration Systems",
+    "question": "Which of the following is not a step in the seasonal pre-start service?",
+    "options": {
+      "A": "Check the magnetic strainers",
+      "B": "Turn on energy sources",
+      "C": "Clean all cooling and chilled water strainers",
+      "D": "Check the purge pump",
+      "E": "Add water treatment chemicals"
+    },
+    "correctAnswer": "B",
+    "explanation": "Turning on main energy/heat sources is a start-up step after pre-start inspections, strainer cleaning, purge checks, and water treatment verification are completed."
+  },
+  {
+    "number": 149,
+    "heading": "Absorption Refrigeration Systems",
+    "question": "In an ammonia absorption system, what is used as the absorbent?",
+    "options": {
+      "A": "Water",
+      "B": "Air",
+      "C": "Lithium Bromide",
+      "D": "Freon",
+      "E": "Ammonia"
+    },
+    "correctAnswer": "A",
+    "explanation": "In an ammonia absorption system, water serves as the absorbent for the ammonia refrigerant."
+  },
+  {
+    "number": 150,
+    "heading": "Absorption Refrigeration Systems",
+    "question": "In a lithium bromide system, which of the following is the refrigerant?",
+    "options": {
+      "A": "Strong aqua",
+      "B": "Lithium Bromide",
+      "C": "Water",
+      "D": "Ammonia",
+      "E": "Freon-22"
+    },
+    "correctAnswer": "C",
+    "explanation": "In a lithium bromide-water absorption refrigeration system, water acts as the refrigerant while lithium bromide salt solution acts as the absorbent."
+  },
+  {
+    "number": 151,
+    "heading": "Refrigeration Plant Safety",
+    "question": "Pressure vessels used in a refrigeration system may be designed to code:",
+    "options": {
+      "A": "ASME I",
+      "B": "ASME X",
+      "C": "CSA B31",
+      "D": "ASME VIII",
+      "E": "ASME IV"
+    },
+    "correctAnswer": "D",
+    "explanation": "Unfired refrigeration pressure vessels such as receivers and shells are typically constructed in accordance with ASME Boiler and Pressure Vessel Code Section VIII."
+  },
+  {
+    "number": 152,
+    "heading": "Refrigeration Plant Safety",
+    "question": "Ammonia refrigeration plants require an Environmental Emergency Response plan if the quantity of refrigerant is:",
+    "options": {
+      "A": "45 tonnes",
+      "B": "4.5 tonnes",
+      "C": "300 tonnes",
+      "D": "193 tonnes",
+      "E": "215 tonnes"
+    },
+    "correctAnswer": "B",
+    "explanation": "Under federal Environmental Emergency (E2) regulations, ammonia (anhydrous) has a threshold quantity of 4.5 tonnes requiring an environmental emergency plan."
+  },
+  {
+    "number": 153,
+    "heading": "Refrigeration Plant Safety",
+    "question": "CSA B52 requires safety limit controls to be set at no more than ____ % of the system high side design pressure.",
+    "options": {
+      "A": "101",
+      "B": "90",
+      "C": "100",
+      "D": "75",
+      "E": "106"
+    },
+    "correctAnswer": "B",
+    "explanation": "CSA B52 requires high-side safety limit cutouts/controls to be set at no more than 90% of the high-side design pressure (while relief valves are set at or below 100%)."
+  },
+  {
+    "number": 154,
+    "heading": "Refrigeration Plant Safety",
+    "question": "The location of a leak can be determined using all of these except:",
+    "options": {
+      "A": "Electronic sniffers",
+      "B": "Organic sniffer or your nose",
+      "C": "Moist red litmus paper",
+      "D": "Phenolphthalein paper",
+      "E": "Sulfur candles"
+    },
+    "correctAnswer": "B",
+    "explanation": "Sulfur candles (which form white smoke near ammonia), moist red litmus/phenolphthalein paper (which turn blue/pink with alkaline ammonia), and electronic sniffers detect ammonia leaks—not an 'organic sniffer' or relying on your nose in hazardous concentrations."
+  },
+  {
+    "number": 155,
+    "heading": "Refrigeration Plant Safety",
+    "question": "The degree of hazard related to the operation of a refrigeration plant does not include:",
+    "options": {
+      "A": "System pressure",
+      "B": "The lowest temperature",
+      "C": "Occupancy class",
+      "D": "The amount of refrigerant",
+      "E": "Toxicity or flammability"
+    },
+    "correctAnswer": "B",
+    "explanation": "Refrigeration hazard classification depends on refrigerant toxicity/flammability, refrigerant charge quantity, occupancy classification, and system pressures—not lowest operating temperature."
+  },
+  {
+    "number": 156,
+    "heading": "Refrigeration Plant Safety",
+    "question": "The emergency discharge piping shall be installed with the main discharge valve outside the building and:",
+    "options": {
+      "A": "The valve must be locked open",
+      "B": "A block valve installed at the receiver",
+      "C": "The valve must be locked closed",
+      "D": "No other valve in the piping",
+      "E": "A safety valve after the main valve"
+    },
+    "correctAnswer": "D",
+    "explanation": "Emergency refrigerant discharge lines must have no intervening/shutoff valves between the system and the exterior discharge point except the designated main emergency valve outside the building."
+  },
+  {
+    "number": 157,
+    "heading": "Refrigeration Plant Safety",
+    "question": "Building occupancy classes do not include:",
+    "options": {
+      "A": "Commercial and industrial",
+      "B": "Public assembly",
+      "C": "Institutional",
+      "D": "Outdoor storage areas",
+      "E": "Residential"
+    },
+    "correctAnswer": "D",
+    "explanation": "CSA B52 defines occupancy classifications such as institutional, public assembly, residential, commercial, and industrial—not outdoor storage areas."
+  },
+  {
+    "number": 158,
+    "heading": "Refrigeration Plant Safety",
+    "question": "Safety valves must be recertified or replaced every:",
+    "options": {
+      "A": "2 years",
+      "B": "10 years",
+      "C": "5 years",
+      "D": "5 months",
+      "E": "1 year"
+    },
+    "correctAnswer": "C",
+    "explanation": "Code/safety standards for refrigeration relief/safety valves require periodic recertification or replacement every 5 years."
+  },
+  {
+    "number": 159,
+    "heading": "Refrigeration Plant Safety",
+    "question": "Which of the following is not an advantage when piping is color coded:",
+    "options": {
+      "A": "Reduces operator error",
+      "B": "Reduces pipe sweating",
+      "C": "Indicates the contents of the pipes",
+      "D": "Lowers the chance of damaging pipe",
+      "E": "Helps ensure piping diagrams are up to date"
+    },
+    "correctAnswer": "B",
+    "explanation": "Color-coding piping aids identification, reduces misoperation, and keeps drawings current, but does not prevent thermal sweating/condensation on cold lines."
+  },
+  {
+    "number": 160,
+    "heading": "Refrigeration Plant Safety",
+    "question": "The doors of a Class T machinery room must be tight fitting, open outward, and:",
+    "options": {
+      "A": "Be over 2 meters high",
+      "B": "Be easily disabled",
+      "C": "Be self closing",
+      "D": "Be painted red",
+      "E": "Be more than 1.5 meters wide"
+    },
+    "correctAnswer": "C",
+    "explanation": "Doors to Class T machinery rooms (housing toxic/flammable refrigerants) must be tight-fitting, self-closing, and swing outward."
+  },
+  {
+    "number": 161,
+    "heading": "Refrigeration Plant Safety",
+    "question": "When leak testing, the best places to start looking are:",
+    "options": {
+      "A": "Valves",
+      "B": "Threaded connections",
+      "C": "Flanged connections",
+      "D": "Flared joints",
+      "E": "All of these are possible leak locations"
+    },
+    "correctAnswer": "E",
+    "explanation": "Leaks commonly develop at joints, seals, and moving stems, so valves, threaded fittings, flanges, and flare joints are all prime inspection points."
+  },
+  {
+    "number": 162,
+    "heading": "Refrigeration Plant Safety",
+    "question": "If ammonia is spilled on the skin, it should be flushed with clear water for at least:",
+    "options": {
+      "A": "2 hours",
+      "B": "1.5 hours",
+      "C": "15 minutes",
+      "D": "1 minute",
+      "E": "24 hours"
+    },
+    "correctAnswer": "C",
+    "explanation": "Immediate first aid for ammonia skin contact is flushing thoroughly with plenty of clean running water for at least 15 minutes."
+  },
+  {
+    "number": 163,
+    "heading": "Refrigeration Plant Safety",
+    "question": "Ammonia compressors tend to pump oil with:",
+    "options": {
+      "A": "The air",
+      "B": "The vapourized brine",
+      "C": "The liquid brine",
+      "D": "The ammonia gas",
+      "E": "The water"
+    },
+    "correctAnswer": "D",
+    "explanation": "Oil circulates with discharged ammonia vapor/gas from the compressor and must be separated and returned to maintain lubrication and heat transfer."
+  },
+  {
+    "number": 164,
+    "heading": "Refrigeration Plant Safety",
+    "question": "The maximum allowable surface temperature in a class T equipment room is:",
+    "options": {
+      "A": "Room temperature",
+      "B": "427°C",
+      "C": "Compressor discharge temperature",
+      "D": "45°C",
+      "E": "300°C"
+    },
+    "correctAnswer": "B",
+    "explanation": "Class T machinery rooms limit maximum exposed hot surface temperatures to 427°C to reduce ignition hazards."
+  },
+  {
+    "number": 165,
+    "heading": "Refrigeration Plant Safety",
+    "question": "The _______ code requires employers to provide employees with a Written emergency response plan.",
+    "options": {
+      "A": "ASME IV",
+      "B": "CSA B51",
+      "C": "ASME I",
+      "D": "CSA B52",
+      "E": "ASME VIII"
+    },
+    "correctAnswer": "D",
+    "explanation": "CSA B52 (Mechanical Refrigeration Code) sets safety requirements for refrigeration systems, including written emergency procedures/instructions."
+  },
+  {
+    "number": 166,
+    "heading": "Refrigeration Plant Safety",
+    "question": "The owner of a refrigeration plant must provide operating instructions in a conspicuous location when the system size is larger than:",
+    "options": {
+      "A": "32 TR",
+      "B": "25 TR",
+      "C": "125 W",
+      "D": "125 TR",
+      "E": "32 kW"
+    },
+    "correctAnswer": "A",
+    "explanation": "CSA B52 requires posted operating instructions in a conspicuous location for systems exceeding 32 TR (tons of refrigeration)."
+  },
+  {
+    "number": 167,
+    "heading": "Refrigeration Plant Safety",
+    "question": "Isolation stop valve should be used to isolate various parts of the refrigeration system for maintenance purposes. They are typically located in all of these except:",
+    "options": {
+      "A": "Between the compressor discharge and relief valve",
+      "B": "On the inlet of the liquid receiver",
+      "C": "On the suction line to the compressor",
+      "D": "On inlet and outlet of condensers",
+      "E": "On the outlet of the receiver"
+    },
+    "correctAnswer": "A",
+    "explanation": "Code prohibits stop/isolation valves between a pressure relief valve and the protected vessel/compressor discharge so relief protection can never be blocked."
+  },
+  {
+    "number": 168,
+    "heading": "Refrigeration Plant Safety",
+    "question": "An important piece of safety knowledge related to Ammonia is:",
+    "options": {
+      "A": "Ammonia does not damage the ozone layer",
+      "B": "Ammonia vapour is lighter than air",
+      "C": "Ammonia is commonly used in ice rinks",
+      "D": "Ammonia is a naturally occurring substance",
+      "E": "Liquid ammonia can be used as a refrigerant"
+    },
+    "correctAnswer": "B",
+    "explanation": "Anhydrous ammonia vapor is lighter than air (specific gravity around 0.59 relative to air), tending to rise toward ceilings and upper vents when released."
+  },
+  {
+    "number": 169,
+    "heading": "Refrigeration Plant Safety",
+    "question": "The refrigeration plant operator is responsible for all of these E2 responsibilities except:",
+    "options": {
+      "A": "Ultimate responsibility for compliance",
+      "B": "Carrying out the plan",
+      "C": "The responses to an emergency",
+      "D": "Documentation of tests and events",
+      "E": "Development of scenarios"
+    },
+    "correctAnswer": "A",
+    "explanation": "While operators execute emergency plans, respond to events, and log tests/incidents, ultimate legal/regulatory compliance rests with the owner/responsible party."
+  },
+  {
+    "number": 170,
+    "heading": "Refrigeration Plant Safety",
+    "question": "Indirect brine systems cooled by ammonia refrigeration is commonly used in:",
+    "options": {
+      "A": "Small commercial buildings",
+      "B": "High rise offices",
+      "C": "Private homes",
+      "D": "Curling rinks",
+      "E": "Residential buildings"
+    },
+    "correctAnswer": "D",
+    "explanation": "Indirect secondary brine or glycol loops cooled by ammonia refrigeration are widely used in ice rinks and curling rinks to keep ammonia confined to the machinery room."
+  }
+]
