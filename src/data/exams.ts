@@ -166,6 +166,18 @@ import b8chp2 from "./Part B/Chp/BookB8/chp2.json";
 import b8chp3 from "./Part B/Chp/BookB8/chp3.json";
 
 // Part B — Book B10 chapters (chp1-chp3 and full book not yet provided)
+// Part B — Book B9 chapters (chp1 and full book not yet provided)
+import b9chp2 from "./Part B/Chp/BookB9/chp2.json";
+import b9chp3 from "./Part B/Chp/BookB9/chp3.json";
+import b9chp4 from "./Part B/Chp/BookB9/chp4.json";
+import b9chp5 from "./Part B/Chp/BookB9/chp5.json";
+import b9chp6 from "./Part B/Chp/BookB9/chp6.json";
+
+// Part B — Book B10 full book + chapters
+import bookB10 from "./Part B/Chp/BookB10/bookb10.json";
+import b10chp1 from "./Part B/Chp/BookB10/chp1.json";
+import b10chp2 from "./Part B/Chp/BookB10/chp2.json";
+import b10chp3 from "./Part B/Chp/BookB10/chp3.json";
 import b10chp4 from "./Part B/Chp/BookB10/chp4.json";
 import b10chp5 from "./Part B/Chp/BookB10/chp5.json";
 import b10chp6 from "./Part B/Chp/BookB10/chp6.json";
@@ -1102,7 +1114,55 @@ const bookB8Chapters: Paper[] = [
   ),
 ];
 
+const bookB9Chapters: Paper[] = [
+  makePaper(
+    "b9-chp2",
+    "Compression Refrigeration Systems",
+    toQuestions(b9chp2 as unknown as RawNumberQuestion[]),
+  ),
+  makePaper(
+    "b9-chp3",
+    "Refrigeration System Control and Operation",
+    toQuestions(b9chp3 as unknown as RawNumberQuestion[]),
+  ),
+  makePaper(
+    "b9-chp4",
+    "Refrigeration System Operation and Maintenance",
+    toQuestions(b9chp4 as unknown as RawNumberQuestion[]),
+  ),
+  makePaper(
+    "b9-chp5",
+    "Absorption Refrigeration Systems",
+    toQuestions(b9chp5 as unknown as RawNumberQuestion[]),
+  ),
+  makePaper(
+    "b9-chp6",
+    "Refrigeration Plant Safety",
+    toQuestions(b9chp6 as unknown as RawNumberQuestion[]),
+  ),
+];
+
 const bookB10Chapters: Paper[] = [
+  makePaper(
+    "b10-fullbook",
+    "Full Book B10 Exam",
+    toQuestions(bookB10 as unknown as RawNumberQuestion[], "Book B10 — HVAC Fundamentals for Facility Operators"),
+  ),
+  makePaper(
+    "b10-chp1",
+    "Conditioning the Air",
+    toQuestions(b10chp1 as unknown as RawNumberQuestion[]),
+  ),
+  makePaper(
+    "b10-chp2",
+    "Humidification",
+    toQuestions(b10chp2 as unknown as RawNumberQuestion[]),
+  ),
+  makePaper(
+    "b10-chp3",
+    "Fans for Air Distribution Systems",
+    toQuestions(b10chp3 as unknown as RawNumberQuestion[]),
+  ),
   makePaper(
     "b10-chp4",
     "Ventilation and Air Filters",
@@ -1336,6 +1396,12 @@ export const exams: Exam[] = [
         label: "Book B8 — Building Systems",
         description: `${chapterCount(bookB8Chapters)} questions across ${bookB8Chapters.length} chapters`,
         papers: bookB8Chapters,
+      },
+      {
+        id: "book-b9",
+        label: "Book B9 — Basic Concepts of Compression and Absorption Refrigeration",
+        description: `${chapterCount(bookB9Chapters)} questions across ${bookB9Chapters.length} chapters`,
+        papers: bookB9Chapters,
       },
       {
         id: "book-b10",
